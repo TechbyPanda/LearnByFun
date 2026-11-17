@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-7",
+  "name": "Economy – Law of Demand & Law of Supply (Level 7)",
+  "tags": ["economy", "level-7"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "elasticity", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "With reference to the law of demand, consider the following statements:\n1. All inferior goods violate the law of demand.\n2. A Giffen good must be an inferior good.\n3. For a normal good, both the income effect and the substitution effect of a price fall raise its quantity demanded.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: for most inferior goods the substitution effect outweighs the negative income effect, so they still obey the law of demand. (Trap: 'all'; only Giffen goods violate it.)\nStatement 2 is correct: an upward-sloping demand curve needs a negative income effect, which only an inferior good has. (This 'must' is true.)\nStatement 3 is correct: a price fall makes the good relatively cheaper and raises real income; for a normal good both push quantity demanded up.\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "Consider the following events in a market where tea is an inferior good for its buyers:\n1. A fall in the price of coffee\n2. A rise in the price of sugar\n3. A rise in the incomes of the buyers\nHow many of the above will cause a decrease (leftward shift) in the demand for tea?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Event 1 causes a decrease: coffee is a substitute, so a cheaper coffee draws buyers away from tea.\nEvent 2 causes a decrease: sugar is a complement, so costlier sugar lowers demand for tea.\nEvent 3 causes a decrease: for an inferior good, demand falls as income rises. (Trap: for a normal good it would be an increase.)\nSo all three events cause a decrease in demand."
+    },
+    {
+      "question": "Arrange the following in increasing order of the value of price elasticity of demand:\n1. Perfectly inelastic demand\n2. Unitary elastic demand\n3. Relatively inelastic demand\n4. Perfectly elastic demand\nSelect the correct answer using the code given below.",
+      "options": ["1-3-2-4", "3-1-2-4", "1-2-3-4", "3-2-1-4"],
+      "answer": 0,
+      "explanation": "Perfectly inelastic demand has elasticity zero.\nRelatively inelastic demand has elasticity between zero and one.\nUnitary elastic demand has elasticity exactly one.\nPerfectly elastic demand has infinite elasticity.\n(Trap: relatively inelastic lies above zero, so it comes after perfectly inelastic.)\nSo the correct order is 1-3-2-4."
+    },
+    {
+      "question": "With reference to income and cross elasticity of demand, consider the following statements:\n1. The cross price elasticity of demand between two unrelated goods is zero.\n2. Income elasticity of demand is negative only for Giffen goods.\n3. The income elasticity of demand of a normal good can be less than one.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: a change in the price of an unrelated good does not affect demand for the other good.\nStatement 2 is incorrect: income elasticity is negative for all inferior goods, of which Giffen goods are only a special case. (Trap: 'only'.)\nStatement 3 is correct: normal goods that are necessities have income elasticity between zero and one.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Which of the following would shift the current supply curve of sugar to the left, other things remaining the same?\n1. A rise in the price of sugarcane paid by mills\n2. A rise in the price of ethanol, which mills can also produce from sugarcane\n3. A per-unit excise tax on sugar\n4. An expectation among producers that sugar prices will rise sharply next season\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": 3,
+      "explanation": "Item 1 is correct: a costlier input raises the cost of production.\nItem 2 is correct: when another good that uses the same resources becomes more profitable, producers move resources to it and supply less sugar.\nItem 3 is correct: a per-unit tax raises cost per unit.\nItem 4 is correct: producers expecting higher prices later hold back stocks now, reducing current supply.\n(Trap: items 2 and 4 are not cost changes, yet they are determinants of supply.)\nSo the answer is 1, 2, 3 and 4."
+    },
+    {
+      "question": "With reference to exceptions to the law of demand, consider the following statements:\n1. When a shortage is expected, households may buy more of a good even while its price is rising.\n2. The law of demand may not hold for prestige goods bought as status symbols.\n3. Necessities like salt always have a perfectly vertical demand curve.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: expectation of a further price rise or scarcity leads to panic buying at higher prices.\nStatement 2 is correct: for Veblen goods, a higher price adds to their snob value, so demand may rise.\nStatement 3 is incorrect: necessities have inelastic demand, not zero elasticity; some reduction in quantity still occurs when price rises. (Trap: 'always' and 'perfectly'.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the elasticity of supply, consider the following statements:\n1. Elasticity of supply of most goods is greater in the long run than in the short run.\n2. In the very short period, the supply of a perishable good like fresh fish brought to the market is nearly fixed.\n3. A horizontal supply curve represents perfectly elastic supply.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: over a longer period firms can expand capacity and new firms can enter.\nStatement 2 is correct: in the market period, the day's catch cannot be increased, so supply is almost perfectly inelastic.\nStatement 3 is correct: a horizontal supply curve means sellers will supply any quantity at one price, so elasticity is infinite.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to government price controls, consider the following statements:\n1. A binding price ceiling creates excess demand and can lead to black marketing.\n2. Rationing through fair price shops is one way of dealing with the shortage created by a price ceiling.\n3. A price floor is binding only when it is fixed below the equilibrium price.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: at a price below equilibrium, buyers want more than sellers offer, and some pay above the ceiling illegally.\nStatement 2 is correct: ration cards and fair price shops share the limited supply among consumers.\nStatement 3 is incorrect: a price floor binds only when fixed above equilibrium. (Trap: the 'below' condition applies to a price ceiling.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the incidence of a per-unit tax on a good, consider the following statements:\n1. If demand is perfectly inelastic, the entire burden of the tax falls on buyers.\n2. If supply is perfectly elastic, the entire burden of the tax falls on buyers.\n3. The person legally liable to pay the tax to the government always bears its final burden.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: buyers do not reduce their purchases, so price rises by the full tax.\nStatement 2 is correct: sellers will not accept a lower net price, so the market price rises by the full tax and buyers bear it all.\nStatement 3 is incorrect: the final burden (incidence) depends on the relative elasticities of demand and supply, not on who pays the tax legally. (Trap: legal impact is not economic incidence.)\nSo only two statements are correct."
+    },
+    {
+      "question": "With reference to an increase in demand for a good, other things remaining the same, consider the following statements:\n1. With an upward-sloping supply curve, both the equilibrium price and quantity rise.\n2. With a perfectly inelastic supply, only the equilibrium price rises.\n3. With a perfectly elastic supply, both the equilibrium price and quantity rise.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the rightward shift of demand moves equilibrium up along the supply curve.\nStatement 2 is correct: a vertical supply curve fixes quantity, so only price rises. (This 'only' is true.)\nStatement 3 is incorrect: with a horizontal supply curve, the price stays the same and only quantity rises. (Trap: the effects of the two extreme supply curves are swapped.)\nSo statements 1 and 2 only are correct."
+    }
+  ]
+}

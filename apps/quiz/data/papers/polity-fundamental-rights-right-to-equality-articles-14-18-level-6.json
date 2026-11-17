@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-6",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 6)",
+  "tags": ["polity", "level-6"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-14", "article-16", "reservation"],
+  "questions": [
+    {
+      "question": "With reference to Article 14 of the Constitution of India, consider the following statements:\n1. 'Equality before law' is a negative concept derived from the British Constitution.\n2. 'Equal protection of the laws' is a positive concept derived from the American Constitution.\n3. Equality before law admits no exception for any person under the Constitution.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: it means no special privileges for anyone, a British idea.\nStatement 2 is correct: it means equal treatment in equal circumstances, an American idea.\nStatement 3 is incorrect: Article 361 (President and Governors), Article 105/194 (legislators' privileges) and others are exceptions. (Trap: 'no exception')\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to exceptions to equality before law, consider the following statements:\n1. No Member of Parliament is liable to proceedings in any court for anything said in Parliament.\n2. Foreign sovereigns and ambassadors enjoy immunity from criminal and civil proceedings in India.\n3. Article 31C protects laws giving effect to all the Directive Principles from challenge under Article 14.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: this is the privilege under Article 105(2).\nStatement 2 is correct: this immunity under international law is an exception to Article 14.\nStatement 3 is incorrect: the 42nd Amendment's extension to all Directive Principles was struck down in Minerva Mills (1980); the protection covers only Article 39(b) and (c). (Trap: 'all the Directive Principles')\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Consider the following statements regarding Article 15:\n1. Article 15(2) covers access to wells, tanks, bathing ghats, roads and places of public resort maintained wholly or partly out of State funds or dedicated to public use.\n2. Article 15 prohibits discrimination on the ground of descent.\n3. The rights under Article 15 are available to foreigners also.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: this is Article 15(2)(b).\nStatement 2 is incorrect: descent is a ground only in Article 16(2), not in Article 15. (Trap: Articles 15 and 16 list different grounds)\nStatement 3 is incorrect: Article 15 applies only to citizens.\nSo statement 1 only is correct."
+    },
+    {
+      "question": "Which of the following are grounds on which discrimination in public employment is prohibited under Article 16(2)?\n1. Descent\n2. Place of birth\n3. Residence\n4. Sex\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "2 and 4 only", "1, 2 and 4 only", "1, 2, 3 and 4"],
+      "answer": 3,
+      "explanation": "Descent is correct: it is listed in Article 16(2) though not in Article 15(1).\nPlace of birth is correct: it is listed in both Articles.\nResidence is correct: it is listed in Article 16(2), subject to Parliament's power under 16(3).\nSex is correct: it is listed in Article 16(2).\nSo all four, 1, 2, 3 and 4, are correct."
+    },
+    {
+      "question": "Consider the following statements regarding Article 18:\n1. It prohibits the State from conferring any title other than a military or academic distinction.\n2. No person holding an office of profit or trust under the State can accept any present, emolument or office from a foreign State without the President's consent.\n3. Article 18 itself prescribes a penalty for its violation.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1 and 3 only"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: this is Article 18(1).\nStatement 2 is correct: this is Article 18(4).\nStatement 3 is incorrect: Article 18 is only a directive and prescribes no penalty. (Trap: a prohibition without a penalty clause)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 16(4A) was inserted by the 77th Amendment Act, 1995 to undo the Indra Sawhney bar on reservation in promotions.\n2. Article 16(4A) allows reservation in promotion for Other Backward Classes also.\n3. Under Article 16(4B), carried-forward vacancies are not counted with the vacancies of the year in which they are filled for the 50% ceiling.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the 77th Amendment added 16(4A) after Indra Sawhney ruled out reservation in promotions.\nStatement 2 is incorrect: 16(4A) is only for Scheduled Castes and Scheduled Tribes. (Trap: OBCs are covered by 16(4), not 16(4A))\nStatement 3 is correct: 16(4B), added by the 81st Amendment, treats them as a separate class of vacancies.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nCase – Holding\n1. Champakam Dorairajan (1951) – Communal order on college admissions struck down\n2. M. Nagaraj (2006) – Upheld the 77th, 81st, 82nd and 85th Amendments subject to conditions\n3. Jarnail Singh (2018) – Creamy layer exclusion does not apply to SCs and STs in promotions\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: the Madras Communal G.O. was struck down, which led to Article 15(4).\nPair 2 is correctly matched: Nagaraj upheld these amendments, subject to conditions such as data on inadequate representation and administrative efficiency.\nPair 3 is incorrectly matched: Jarnail Singh held that the creamy layer exclusion can be applied to SCs and STs in promotions. (Trap: the opposite holding)\nSo pairs 1 and 2 only are correctly matched."
+    },
+    {
+      "question": "Consider the following statements regarding Article 17:\n1. It abolishes untouchability and forbids its practice in any form.\n2. The right under it is available against private individuals as well.\n3. Only Parliament can make laws prescribing punishment for untouchability.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: this is the text of Article 17.\nStatement 2 is correct: Article 17 binds private persons, not only the State.\nStatement 3 is correct: Article 35 gives this power to Parliament alone. (Trap: 'only' here is true)\nSo all three statements, 1, 2 and 3, are correct."
+    },
+    {
+      "question": "Which judgment upheld Article 15(5) as it applies to private unaided educational institutions?",
+      "options": ["Pramati Educational and Cultural Trust (2014)", "T.M.A. Pai Foundation (2002)", "P.A. Inamdar (2005)", "Ashoka Kumar Thakur (2008)"],
+      "answer": 0,
+      "explanation": "Pramati Educational and Cultural Trust (2014) is correct: a Constitution Bench upheld 15(5) for private unaided institutions.\nT.M.A. Pai Foundation (2002) is incorrect: it dealt with the rights of private and minority institutions, before 15(5) existed.\nP.A. Inamdar (2005) is incorrect: it held that the State cannot impose reservation on private unaided institutions, which led to the 93rd Amendment.\nAshoka Kumar Thakur (2008) is incorrect: it upheld the 93rd Amendment for State-run and aided institutions but left private unaided institutions open. (Trap: the earlier, partial ruling)\nSo the answer is Pramati Educational and Cultural Trust (2014)."
+    },
+    {
+      "question": "With reference to reservation for the Economically Weaker Sections (EWS), consider the following statements:\n1. Articles 15(6) and 16(6) were inserted by the 103rd Amendment Act, 2019.\n2. EWS reservation can be up to 10%, in addition to existing reservations.\n3. The Supreme Court struck down EWS reservation in Janhit Abhiyan (2022).\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the 103rd Amendment added both clauses.\nStatement 2 is correct: the cap of 10% is over and above existing reservations.\nStatement 3 is incorrect: the Court upheld the 103rd Amendment by a 3:2 majority. (Trap: upheld, not struck down)\nSo statements 1 and 2 only are correct."
+    }
+  ]
+}

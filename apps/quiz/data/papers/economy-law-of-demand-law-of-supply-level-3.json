@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-3",
+  "name": "Economy – Law of Demand & Law of Supply (Level 3)",
+  "tags": ["economy", "level-3"],
+  "subtags": ["demand-and-supply", "elasticity", "law-of-demand", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "A demand curve along which the total expenditure on the good stays the same at every price has the shape of a:",
+      "options": ["Downward-sloping straight line", "Vertical straight line", "Horizontal straight line", "Rectangular hyperbola"],
+      "answer": 3,
+      "explanation": "Rectangular hyperbola is correct: price multiplied by quantity is constant along it, so elasticity is one at every point.\nDownward-sloping straight line is incorrect: elasticity varies along it, so total expenditure changes.\nVertical straight line is incorrect: it shows perfectly inelastic demand; expenditure rises with price.\nHorizontal straight line is incorrect: it shows perfectly elastic demand.\nSo the answer is Rectangular hyperbola."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched? (Type of good – Income elasticity of demand)",
+      "options": ["Luxury good – Between zero and one", "Inferior good – Negative", "Necessity – Greater than one", "Normal good – Negative"],
+      "answer": 1,
+      "explanation": "Inferior good – Negative is correctly matched: demand falls as income rises.\nLuxury good – Between zero and one is incorrect: a luxury has income elasticity greater than one.\nNecessity – Greater than one is incorrect: a necessity has income elasticity between zero and one.\nNormal good – Negative is incorrect: a normal good has positive income elasticity.\nSo the answer is Inferior good – Negative."
+    },
+    {
+      "question": "If a 10% fall in the price of a good raises its quantity demanded by 20%, the price elasticity of demand (in absolute value) is:",
+      "options": ["2", "0.5", "1", "20"],
+      "answer": 0,
+      "explanation": "2 is correct: elasticity = percentage change in quantity demanded / percentage change in price = 20 / 10 = 2.\n0.5 is incorrect: it inverts the formula (10 / 20).\n1 is incorrect: that would need equal percentage changes.\n20 is incorrect: it is only the percentage change in quantity.\nSo the answer is 2."
+    },
+    {
+      "question": "A perfectly elastic demand curve is:",
+      "options": ["Vertical", "Downward sloping", "Horizontal", "Upward sloping"],
+      "answer": 2,
+      "explanation": "Horizontal is correct: buyers will take any quantity at one price but nothing above it, so elasticity is infinite.\nVertical is incorrect: that is perfectly inelastic demand.\nDownward sloping is incorrect: that is ordinary demand with finite elasticity.\nUpward sloping is incorrect: that is an exception such as a Giffen good, not perfect elasticity.\nSo the answer is Horizontal."
+    },
+    {
+      "question": "Which one of the following helps explain why the demand curve slopes downwards?",
+      "options": ["Diminishing marginal utility", "Increasing marginal utility", "Diminishing returns to a factor", "Economies of scale"],
+      "answer": 0,
+      "explanation": "Diminishing marginal utility is correct: each extra unit gives less satisfaction, so a consumer buys more only at a lower price.\nIncreasing marginal utility is incorrect: it is the opposite of what consumers experience.\nDiminishing returns to a factor is incorrect: it is a production concept linked to cost and supply.\nEconomies of scale is incorrect: it concerns a firm's costs, not consumer demand.\nSo the answer is Diminishing marginal utility."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched? (Event – Effect on the demand curve for tea)",
+      "options": ["Fall in the price of tea – Rightward shift", "Rise in the price of coffee – Leftward shift", "Rise in the price of sugar – Rightward shift", "Rise in consumers' preference for tea – Rightward shift"],
+      "answer": 3,
+      "explanation": "Rise in consumers' preference for tea – Rightward shift is correctly matched: a change in tastes in favour of tea raises demand at every price.\nFall in the price of tea – Rightward shift is incorrect: a change in tea's own price causes a movement along the curve (extension), not a shift.\nRise in the price of coffee – Leftward shift is incorrect: coffee is a substitute, so demand for tea rises (rightward shift).\nRise in the price of sugar – Rightward shift is incorrect: sugar is a complement, so demand for tea falls (leftward shift).\nSo the answer is Rise in consumers' preference for tea – Rightward shift."
+    },
+    {
+      "question": "A Giffen good is a special type of:",
+      "options": ["Luxury good", "Inferior good", "Normal good", "Veblen good"],
+      "answer": 1,
+      "explanation": "Inferior good is correct: a Giffen good is an inferior good whose negative income effect is so strong that it outweighs the substitution effect, so demand rises with price.\nLuxury good and Normal good are incorrect: their demand rises with income, while a Giffen good's demand falls with income.\nVeblen good is incorrect: it is a prestige good, a different exception to the law of demand.\nSo the answer is Inferior good."
+    },
+    {
+      "question": "Under the total expenditure method, if total expenditure on a good rises when its price falls, its demand is:",
+      "options": ["Unitary elastic", "Inelastic", "Elastic", "Perfectly inelastic"],
+      "answer": 2,
+      "explanation": "Elastic is correct: quantity rises by a larger percentage than price falls, so expenditure rises.\nUnitary elastic is incorrect: expenditure would stay the same.\nInelastic is incorrect: expenditure would fall when price falls.\nPerfectly inelastic is incorrect: quantity would not change, so expenditure would fall in proportion to price.\nSo the answer is Elastic."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched? (Government price control – Result in the market)",
+      "options": ["Price ceiling below equilibrium – Surplus", "Price floor above equilibrium – Shortage", "Price ceiling above equilibrium – Black market", "Price floor above equilibrium – Excess supply"],
+      "answer": 3,
+      "explanation": "Price floor above equilibrium – Excess supply is correctly matched: at the higher price, sellers offer more than buyers want.\nPrice ceiling below equilibrium – Surplus is incorrect: it causes a shortage (excess demand).\nPrice floor above equilibrium – Shortage is incorrect: it causes a surplus.\nPrice ceiling above equilibrium – Black market is incorrect: a ceiling above equilibrium does not bind, so the market stays at equilibrium; black markets arise from ceilings below equilibrium.\nSo the answer is Price floor above equilibrium – Excess supply."
+    },
+    {
+      "question": "The price elasticity of supply at every point on a straight-line supply curve that passes through the origin is:",
+      "options": ["Equal to one", "Zero", "Infinite", "Less than one"],
+      "answer": 0,
+      "explanation": "Equal to one is correct: for any straight-line supply curve through the origin, price and quantity change in the same proportion, so elasticity is one (NCERT Class 12).\nZero is incorrect: that is a vertical supply curve.\nInfinite is incorrect: that is a horizontal supply curve.\nLess than one is incorrect: that holds for a straight line meeting the quantity axis at a positive value.\nSo the answer is Equal to one."
+    }
+  ]
+}

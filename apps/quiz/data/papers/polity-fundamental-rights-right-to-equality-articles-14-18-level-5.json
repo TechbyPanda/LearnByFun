@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-5",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 5)",
+  "tags": ["polity", "level-5"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-14", "article-16", "reservation"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Under Article 16(3), a State Legislature may prescribe residence within the State as a condition for employment under that State.\n2. Article 16(2) does not include 'descent' among the grounds on which discrimination in public employment is prohibited.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: only Parliament can prescribe a residence requirement under Article 16(3), not a State Legislature.\nStatement 2 is incorrect: Article 16(2) lists religion, race, caste, sex, descent, place of birth and residence.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 15(1) prohibits discrimination on grounds of religion, race, caste, sex, place of birth and residence.\n2. Article 16(5) permits a law requiring the holder of an office connected with a religious or denominational institution to belong to that religion or denomination.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: 'residence' is not a ground in Article 15(1); it appears only in Article 16(2).\nStatement 2 is correct: this is the exception in Article 16(5).\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 18(1) does not prohibit the State from conferring military or academic distinctions.\n2. Under Article 18(2), a citizen of India may accept a title from a foreign State with the consent of the President.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: military and academic distinctions are exempt from the ban.\nStatement 2 is incorrect: the bar on citizens in Article 18(2) is absolute; the President's consent applies to non-citizens holding office under Article 18(3).\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Article 15(4) was added to the Constitution to overcome the Supreme Court's judgment in:",
+      "options": ["Golaknath v. State of Punjab", "Kesavananda Bharati v. State of Kerala", "State of Madras v. Champakam Dorairajan", "A.K. Gopalan v. State of Madras"],
+      "answer": 2,
+      "explanation": "State of Madras v. Champakam Dorairajan is correct: the 1951 judgment struck down caste-based seat allocation, and the 1st Amendment added Article 15(4).\nGolaknath v. State of Punjab is incorrect: it (1967) held that Parliament could not amend Fundamental Rights.\nKesavananda Bharati v. State of Kerala is incorrect: it (1973) gave the basic structure doctrine.\nA.K. Gopalan v. State of Madras is incorrect: it (1950) dealt with preventive detention and Article 21.\nSo the answer is State of Madras v. Champakam Dorairajan."
+    },
+    {
+      "question": "Consider the following statements:\n1. Offences under the Protection of Civil Rights Act, 1955 are punishable only with fine and not with imprisonment.\n2. Article 17 forbids the practice of untouchability 'in any form'.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: offences under the Act are punishable with imprisonment as well as fine.\nStatement 2 is correct: Article 17 abolishes untouchability and forbids its practice in any form.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. In the Indra Sawhney case, the Supreme Court held that the 50% ceiling on reservations can never be exceeded under any circumstances.\n2. In Janhit Abhiyan (2022), the Supreme Court struck down EWS reservation because it took total reservation beyond 50%.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the Court allowed that the 50% rule may be relaxed in extraordinary situations, such as far-flung and remote areas.\nStatement 2 is incorrect: the Court upheld the 103rd Amendment by majority, holding that the 50% ceiling is not inflexible and does not bar EWS reservation.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following pairs (Amendment – Provision added) is correctly matched?",
+      "options": ["93rd Amendment, 2005 – Article 15(5)", "81st Amendment, 2000 – Article 16(4A)", "77th Amendment, 1995 – Article 16(4B)", "103rd Amendment, 2019 – Article 16(4A)"],
+      "answer": 0,
+      "explanation": "93rd Amendment, 2005 – Article 15(5) is correctly matched: it enabled reservation in educational institutions, including private ones.\n81st Amendment, 2000 – Article 16(4A) is incorrect: the 81st added 16(4B).\n77th Amendment, 1995 – Article 16(4B) is incorrect: the 77th added 16(4A).\n103rd Amendment, 2019 – Article 16(4A) is incorrect: the 103rd added 15(6) and 16(6).\nSo the answer is 93rd Amendment, 2005 – Article 15(5)."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 14 permits reasonable classification but prohibits class legislation.\n2. A valid classification must rest on an intelligible differentia that has a rational nexus with the object of the law.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 14 forbids class legislation but not reasonable classification of persons, objects and transactions.\nStatement 2 is correct: this is the two-part test of reasonable classification.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 15(2) prohibits restrictions on access to shops, public restaurants, hotels and places of public entertainment on prohibited grounds.\n2. Article 15(3) permits special provisions for women and children only in educational institutions.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: this is the content of Article 15(2)(a).\nStatement 2 is incorrect: Article 15(3) is not limited to education; it allows any special provision for women and children, such as reservation of seats in local bodies.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Which of the following cannot face criminal proceedings in any court during the term of office, as an exception to equality before law under Article 361?",
+      "options": ["Prime Minister", "President", "Chief Justice of India", "Speaker of Lok Sabha"],
+      "answer": 1,
+      "explanation": "President is correct: Article 361 bars criminal proceedings against the President and Governors during their term.\nPrime Minister is incorrect: the Prime Minister has no such immunity.\nChief Justice of India is incorrect: Article 361 does not cover judges.\nSpeaker of Lok Sabha is incorrect: the Speaker has no such personal immunity.\nSo the answer is President."
+    }
+  ]
+}

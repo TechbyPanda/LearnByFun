@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-4",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 4)",
+  "tags": ["polity", "level-4"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-15", "article-16", "article-17"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. The right under Article 14 is available to both citizens and foreigners.\n2. The rights under Articles 15 and 16 are available only to citizens.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 14 applies to 'any person'.\nStatement 2 is correct: Articles 15 and 16 are worded in terms of citizens.\nSo both statements are correct."
+    },
+    {
+      "question": "The concept of 'equality before law' in Article 14 is of which origin?",
+      "options": ["British", "American", "Australian", "Irish"],
+      "answer": 0,
+      "explanation": "British is correct: equality before law is part of Dicey's Rule of Law in Britain.\nAmerican is incorrect: the American concept is 'equal protection of the laws'.\nAustralian is incorrect: India took the Concurrent List idea from Australia.\nIrish is incorrect: India took the Directive Principles from Ireland.\nSo the answer is British."
+    },
+    {
+      "question": "Consider the following statements:\n1. Clause (5) of Article 15 was added by the 86th Constitutional Amendment Act.\n2. Clause (5) of Article 15 excludes minority educational institutions from its scope.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Article 15(5) was added by the 93rd Amendment Act, 2005; the 86th made education a Fundamental Right.\nStatement 2 is correct: 15(5) does not apply to minority educational institutions referred to in Article 30(1).\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Under Article 18(3), a person who is not a citizen of India but holds an office of profit or trust under the State needs whose consent to accept a title from a foreign State?",
+      "options": ["Prime Minister", "Parliament", "Chief Justice of India", "President"],
+      "answer": 3,
+      "explanation": "President is correct: Article 18(3) requires the consent of the President.\nPrime Minister is incorrect: the Constitution gives this to the President.\nParliament is incorrect: no parliamentary approval is required.\nChief Justice of India is incorrect: the CJI has no role here.\nSo the answer is President."
+    },
+    {
+      "question": "Consider the following statements:\n1. The right under Article 17 is available against private individuals as well as the State.\n2. The term 'untouchability' is defined in Article 17.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Article 17 applies to private persons too, and the State must protect this right.\nStatement 2 is incorrect: 'untouchability' is defined neither in the Constitution nor in the 1955 Act.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 16(4B), on carrying forward unfilled reserved vacancies, was added by the 81st Amendment Act, 2000.\n2. 'Consequential seniority' in promotions for SCs and STs was added to Article 16(4A) by the 85th Amendment Act, 2001.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the 81st Amendment inserted Article 16(4B).\nStatement 2 is correct: the 85th Amendment added consequential seniority to Article 16(4A).\nSo both statements are correct."
+    },
+    {
+      "question": "Which Article gives Parliament, and not the State Legislatures, the power to make laws prescribing punishment for acts declared offences under Part III, such as untouchability?",
+      "options": ["Article 32", "Article 35", "Article 33", "Article 34"],
+      "answer": 1,
+      "explanation": "Article 35 is correct: it gives Parliament alone the power to legislate on such offences.\nArticle 32 is incorrect: it is the right to constitutional remedies.\nArticle 33 is incorrect: it lets Parliament restrict rights of the armed forces.\nArticle 34 is incorrect: it deals with restrictions on rights while martial law is in force.\nSo the answer is Article 35."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Supreme Court in the Indra Sawhney case (1992) allowed reservation in promotions.\n2. The Indra Sawhney case rejected the 'creamy layer' concept for OBCs.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the Court held that reservation under Article 16(4) is confined to initial appointments and does not extend to promotions.\nStatement 2 is incorrect: the Court upheld OBC reservation subject to excluding the creamy layer.\nSo neither statement is correct."
+    },
+    {
+      "question": "In which case did the Supreme Court hold that national awards such as the Bharat Ratna and Padma awards are not 'titles' under Article 18?",
+      "options": ["Indra Sawhney case", "Maneka Gandhi case", "Balaji Raghavan case", "Kesavananda Bharati case"],
+      "answer": 2,
+      "explanation": "Balaji Raghavan case is correct: in 1995 the Court upheld these awards as not being titles.\nIndra Sawhney case is incorrect: it is about OBC reservation.\nManeka Gandhi case is incorrect: it is about personal liberty and Article 21.\nKesavananda Bharati case is incorrect: it gave the basic structure doctrine.\nSo the answer is Balaji Raghavan case."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 15(3) permits the State to make special provisions for women and children.\n2. Article 15(2) applies only to the State and not to private persons.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: this is the text of Article 15(3).\nStatement 2 is incorrect: Article 15(2), on access to shops, restaurants, wells and the like, binds private persons as well as the State.\nSo only statement 1 is correct."
+    }
+  ]
+}

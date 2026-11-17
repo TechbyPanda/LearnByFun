@@ -23,6 +23,13 @@ export const SYLLABUS: Record<string, Array<{ series: string; icon: string }>> =
     { series: "geography-agriculture-irrigation-in-india", icon: "🌾" },
     { series: "geography-minerals-energy-industries-of-india", icon: "⛏️" },
   ],
+  polity: [
+    { series: "polity-fundamental-rights-basics-articles-12-13", icon: "📜" },
+    { series: "polity-fundamental-rights-right-to-equality-articles-14-18", icon: "⚖️" },
+  ],
+  economy: [
+    { series: "economy-law-of-demand-law-of-supply", icon: "📈" },
+  ],
   history: [
     { series: "history-indus-valley-civilization", icon: "🏺" },
     { series: "history-early-later-vedic-period", icon: "🔥" },

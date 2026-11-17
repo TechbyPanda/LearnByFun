@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-2",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 2)",
+  "tags": ["polity", "level-2"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-14", "article-16", "reservation"],
+  "questions": [
+    {
+      "question": "Article 14 guarantees equality before law and which of the following within the territory of India?",
+      "options": ["Equal pay for equal work", "Equal protection of the laws", "Equal right to property", "Equal right to vote"],
+      "answer": 1,
+      "explanation": "Equal protection of the laws is correct: Article 14 says the State shall not deny to any person equality before the law or the equal protection of the laws.\nEqual pay for equal work is incorrect: it is a Directive Principle in Article 39(d).\nEqual right to property is incorrect: property is now a legal right under Article 300A.\nEqual right to vote is incorrect: adult suffrage is in Article 326.\nSo the answer is Equal protection of the laws."
+    },
+    {
+      "question": "Which Article provides for equality of opportunity in matters of public employment?",
+      "options": ["Article 14", "Article 15", "Article 17", "Article 16"],
+      "answer": 3,
+      "explanation": "Article 16 is correct: it guarantees equality of opportunity in public employment.\nArticle 14 is incorrect: it is the general guarantee of equality before law.\nArticle 15 is incorrect: it prohibits discrimination on certain grounds.\nArticle 17 is incorrect: it abolishes untouchability.\nSo the answer is Article 16."
+    },
+    {
+      "question": "Under Article 17, the enforcement of any disability arising out of untouchability is:",
+      "options": ["An offence punishable in accordance with law", "Only a civil wrong", "A matter left to State Governments", "A Directive Principle"],
+      "answer": 0,
+      "explanation": "An offence punishable in accordance with law is correct: these are the words of Article 17.\nOnly a civil wrong is incorrect: Article 17 makes it an offence.\nA matter left to State Governments is incorrect: the ban is in the Constitution itself.\nA Directive Principle is incorrect: Article 17 is an enforceable Fundamental Right.\nSo the answer is An offence punishable in accordance with law."
+    },
+    {
+      "question": "The right under Article 14 is available to:",
+      "options": ["Citizens only", "Foreigners only", "All persons, citizens and foreigners", "Government servants only"],
+      "answer": 2,
+      "explanation": "All persons, citizens and foreigners is correct: Article 14 uses the word 'any person'.\nCitizens only is incorrect: that is true of Articles 15 and 16, not 14.\nForeigners only is incorrect: citizens are equally covered.\nGovernment servants only is incorrect: Article 14 is not limited to any group.\nSo the answer is All persons, citizens and foreigners."
+    },
+    {
+      "question": "Article 15(3) allows the State to make special provisions for:",
+      "options": ["Ex-servicemen", "Senior citizens", "Women and children", "Industrial workers"],
+      "answer": 2,
+      "explanation": "Women and children is correct: Article 15(3) permits special provisions for women and children.\nEx-servicemen is incorrect: they are not named in Article 15(3).\nSenior citizens is incorrect: they are not named in Article 15(3).\nIndustrial workers is incorrect: they are not named in Article 15(3).\nSo the answer is Women and children."
+    },
+    {
+      "question": "Which Constitutional Amendment Act of 2019 provided up to 10% reservation for the Economically Weaker Sections (EWS)?",
+      "options": ["103rd Amendment Act", "42nd Amendment Act", "73rd Amendment Act", "86th Amendment Act"],
+      "answer": 0,
+      "explanation": "103rd Amendment Act is correct: it added Articles 15(6) and 16(6) for EWS reservation in 2019.\n42nd Amendment Act is incorrect: it is the 1976 'mini-Constitution' amendment.\n73rd Amendment Act is incorrect: it gave constitutional status to Panchayats.\n86th Amendment Act is incorrect: it made elementary education a Fundamental Right (Article 21A).\nSo the answer is 103rd Amendment Act."
+    },
+    {
+      "question": "Under Article 18, an Indian citizen cannot accept a title from:",
+      "options": ["His employer", "A foreign State", "His school", "A sports club"],
+      "answer": 1,
+      "explanation": "A foreign State is correct: Article 18(2) says no citizen of India shall accept any title from any foreign State.\nHis employer is incorrect: Article 18 is about titles from the State and foreign States.\nHis school is incorrect: academic distinctions are not banned.\nA sports club is incorrect: it is not a foreign State.\nSo the answer is A foreign State."
+    },
+    {
+      "question": "In 1976, the Untouchability (Offences) Act, 1955 was renamed as:",
+      "options": ["Prevention of Corruption Act", "Right to Information Act", "Dowry Prohibition Act", "Protection of Civil Rights Act"],
+      "answer": 3,
+      "explanation": "Protection of Civil Rights Act is correct: the 1955 Act was amended and renamed in 1976.\nPrevention of Corruption Act is incorrect: it deals with corruption by public servants.\nRight to Information Act is incorrect: it is a 2005 law on access to information.\nDowry Prohibition Act is incorrect: it is a 1961 law on dowry.\nSo the answer is Protection of Civil Rights Act."
+    },
+    {
+      "question": "Which clause allows the State to reserve government posts for backward classes not adequately represented in its services?",
+      "options": ["Article 16(4)", "Article 14", "Article 17", "Article 18(1)"],
+      "answer": 0,
+      "explanation": "Article 16(4) is correct: it enables reservation of appointments or posts for backward classes not adequately represented.\nArticle 14 is incorrect: it is the general equality clause.\nArticle 17 is incorrect: it abolishes untouchability.\nArticle 18(1) is incorrect: it abolishes titles.\nSo the answer is Article 16(4)."
+    },
+    {
+      "question": "The concept of 'Rule of Law', linked with equality before law in Article 14, was given by:",
+      "options": ["Montesquieu", "A.V. Dicey", "Karl Marx", "Mahatma Gandhi"],
+      "answer": 1,
+      "explanation": "A.V. Dicey is correct: the British jurist explained the Rule of Law, of which equality before law is a part.\nMontesquieu is incorrect: he is known for the separation of powers.\nKarl Marx is incorrect: he wrote on class struggle and communism.\nMahatma Gandhi is incorrect: he is not the author of this legal concept.\nSo the answer is A.V. Dicey."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-5",
+  "name": "Economy – Law of Demand & Law of Supply (Level 5)",
+  "tags": ["economy", "level-5"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "elasticity", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. For a Giffen good, the negative income effect of a price change is strong enough to outweigh the substitution effect.\n2. Every Giffen good is an inferior good, but not every inferior good is a Giffen good.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: when the price of a Giffen good falls, the rise in real income makes consumers buy less of it, and this outweighs the substitution effect, so demand moves with price.\nStatement 2 is correct: a Giffen good is always inferior, but most inferior goods still obey the law of demand because their substitution effect dominates.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. An increase in demand refers to a downward movement along the same demand curve.\n2. A fall in the price of a substitute good causes an extension of demand for the good.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: a downward movement along the curve is an extension of demand; an increase in demand is a rightward shift of the whole curve.\nStatement 2 is incorrect: a cheaper substitute pulls buyers away, causing a decrease in demand (leftward shift), not an extension, which only follows a fall in the good's own price.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The supply curve of labour may bend backwards at high wage rates because workers prefer more leisure.\n2. The supply of antiques can be increased in response to a rise in their price.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: beyond a certain wage, a worker may choose to work fewer hours, giving a backward-bending supply curve of labour, an exception to the law of supply.\nStatement 2 is incorrect: the stock of genuine antiques is fixed, so their supply cannot rise with price; this is another exception to the law of supply.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "The price of a good falls from Rs 10 to Rs 8 and the total expenditure of buyers on it remains exactly the same. The price elasticity of demand over this range is:",
+      "options": ["Greater than one", "Equal to one", "Less than one", "Zero"],
+      "answer": 1,
+      "explanation": "Equal to one is correct: under the total expenditure method, unchanged expenditure after a price change means unitary elastic demand.\nGreater than one is incorrect: expenditure would have risen when price fell.\nLess than one is incorrect: expenditure would have fallen when price fell.\nZero is incorrect: quantity would not change at all, so expenditure would have fallen by 20 per cent.\nSo the answer is Equal to one."
+    },
+    {
+      "question": "Consider the following statements:\n1. Demand for salt is price inelastic partly because it takes up a very small share of a consumer's income.\n2. A good with only one use tends to have more elastic demand than a good with many uses.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: when a good takes a tiny share of the budget, a price change hardly affects buyers, so demand is inelastic.\nStatement 2 is incorrect: a good with many uses (like electricity) has more elastic demand, since a lower price lets it be used in more ways and a higher price cuts many of its uses.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. A per-unit tax on a good shifts its supply curve to the left.\n2. A per-unit subsidy on the production of a good shifts its supply curve to the right.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: a per-unit tax raises the cost of each unit, so less is supplied at every price.\nStatement 2 is correct: a per-unit subsidy lowers the cost of production, so more is supplied at every price.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. When demand and supply both increase by the same amount, the equilibrium price rises.\n2. When demand increases and supply decreases at the same time, the equilibrium quantity must rise.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: if both curves shift right by the same amount, the equilibrium price stays the same and only quantity rises.\nStatement 2 is incorrect: price surely rises, but quantity may rise, fall or stay the same, depending on which shift is larger.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched? (Elasticity – Value)",
+      "options": ["Perfectly elastic demand – Zero", "Perfectly inelastic supply – Zero", "Unitary elastic demand – Infinity", "Vertical demand curve – Infinity"],
+      "answer": 1,
+      "explanation": "Perfectly inelastic supply – Zero is correctly matched: quantity supplied does not respond to price; the supply curve is vertical.\nPerfectly elastic demand – Zero is incorrect: its elasticity is infinity.\nUnitary elastic demand – Infinity is incorrect: its elasticity is one.\nVertical demand curve – Infinity is incorrect: a vertical demand curve has elasticity zero.\nSo the answer is Perfectly inelastic supply – Zero."
+    },
+    {
+      "question": "Consider the following statements:\n1. A price floor affects the market only if it is fixed above the equilibrium price.\n2. A binding price floor leads to excess supply in the market.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: a minimum price below equilibrium does not bind, because the market price is already higher.\nStatement 2 is correct: above equilibrium, sellers offer more than buyers want, creating a surplus.\nSo both statements are correct."
+    },
+    {
+      "question": "Which one of the following is NOT a likely outcome of a price ceiling fixed below the equilibrium price?",
+      "options": ["Emergence of black markets", "Need for rationing", "Excess demand", "Excess supply"],
+      "answer": 3,
+      "explanation": "Excess supply is correct as the outcome that does NOT occur: at the lower price sellers offer less, not more, than buyers want.\nEmergence of black markets is a likely outcome: some buyers pay more than the ceiling to get the scarce good.\nNeed for rationing is a likely outcome: the government often uses ration cards or fair price shops to share the limited supply.\nExcess demand is a likely outcome: quantity demanded exceeds quantity supplied.\nSo the answer is Excess supply."
+    }
+  ]
+}

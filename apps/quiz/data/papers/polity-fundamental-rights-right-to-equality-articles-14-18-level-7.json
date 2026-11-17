@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-7",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 7)",
+  "tags": ["polity", "level-7"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-15", "article-16", "reservation"],
+  "questions": [
+    {
+      "question": "With reference to Article 15 of the Constitution of India, consider the following statements:\n1. Clause (4) was added by the Constitution (First Amendment) Act, 1951.\n2. Clause (5) applies to all educational institutions, including minority educational institutions.\n3. Clause (3) can be used only for women and not for children.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the 1st Amendment added 15(4) after Champakam Dorairajan.\nStatement 2 is incorrect: 15(5) excludes minority educational institutions under Article 30(1). (Trap: 'all')\nStatement 3 is incorrect: 15(3) covers both women and children. (Trap: 'only')\nSo statement 1 only is correct."
+    },
+    {
+      "question": "Arrange the following insertions into the Constitution from earliest to latest:\n1. Article 16(4A)\n2. Article 16(4B)\n3. Article 15(5)\n4. Article 15(4)\nSelect the correct answer using the code given below.",
+      "options": ["1-4-2-3", "4-2-1-3", "4-1-3-2", "4-1-2-3"],
+      "answer": 3,
+      "explanation": "Article 15(4) came first: 1st Amendment, 1951.\nArticle 16(4A) came next: 77th Amendment, 1995.\nArticle 16(4B) followed: 81st Amendment, 2000.\nArticle 15(5) came last: 93rd Amendment, 2005. (Trap: clause numbers do not follow the order of insertion)\nSo the order is 4-1-2-3."
+    },
+    {
+      "question": "With reference to the judgment in Jarnail Singh v. Lachhmi Narain Gupta (2018), consider the following statements:\n1. It held that the State need not collect quantifiable data to show the backwardness of SCs and STs for reservation in promotion.\n2. It held that the creamy layer exclusion can be applied to SCs and STs in promotions.\n3. It declined to refer the M. Nagaraj judgment to a larger bench.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Court held that this part of Nagaraj was contrary to Indra Sawhney.\nStatement 2 is correct: the Court held that the creamy layer principle can apply to SCs and STs.\nStatement 3 is correct: the Constitution Bench held that Nagaraj need not be referred to a seven-judge bench.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. In Balaji Raghavan (1995), the Supreme Court held that national awards are not titles within the meaning of Article 18.\n2. The Court also held that awardees should not use such awards as prefixes or suffixes to their names.\n3. Article 18 abolishes all titles conferred by any authority, including academic distinctions conferred by universities.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Court upheld the Bharat Ratna and Padma awards.\nStatement 2 is correct: misuse as a prefix or suffix can lead to the award being forfeited.\nStatement 3 is incorrect: academic and military distinctions are expressly exempt under Article 18(1). (Trap: 'all titles')\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Which of the following rights under the Right to Equality are available only to citizens and not to foreigners?\n1. Equality before law\n2. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth\n3. Equality of opportunity in public employment\n4. Abolition of untouchability\nSelect the correct answer using the code given below.",
+      "options": ["1, 2 and 3 only", "2, 3 and 4 only", "1 and 4 only", "2 and 3 only"],
+      "answer": 3,
+      "explanation": "Item 1 is not citizens-only: Article 14 applies to any person.\nItem 2 is citizens-only: Article 15 protects citizens.\nItem 3 is citizens-only: Article 16 protects citizens.\nItem 4 is not citizens-only: Article 17 is not limited to citizens. (Trap: the citizens-only rights are Articles 15, 16, 19, 29 and 30)\nSo the answer is 2 and 3 only."
+    },
+    {
+      "question": "With reference to Article 16, consider the following statements:\n1. Article 16(4) permits reservation for any backward class of citizens that, in the State's opinion, is not adequately represented in its services.\n2. Article 16(4) is confined only to Scheduled Castes and Scheduled Tribes.\n3. State Legislatures may prescribe residence as a condition for all posts under the State.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: this is the text of Article 16(4).\nStatement 2 is incorrect: 'backward class of citizens' in 16(4) includes OBCs; it is 16(4A) that is limited to SCs and STs. (Trap: 'only')\nStatement 3 is incorrect: under 16(3) only Parliament can prescribe residence, and only for specified employment. (Trap: wrong body and 'all')\nSo statement 1 only is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. In Maneka Gandhi (1978), the Supreme Court held that Article 14 strikes at arbitrariness in State action and ensures fairness and equality of treatment.\n2. Under the reasonable classification test, a classification needs only an intelligible differentia; the object of the law is irrelevant.\n3. Dicey's Rule of Law includes the absence of arbitrary power.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Maneka Gandhi built on E.P. Royappa's view that equality is opposed to arbitrariness.\nStatement 2 is incorrect: the differentia must have a rational nexus with the object of the law. (Trap: 'only' and 'irrelevant')\nStatement 3 is correct: supremacy of law, the opposite of arbitrary power, is the first element of Dicey's Rule of Law.\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Constitution defines 'untouchability' in Article 366.\n2. The Protection of Civil Rights Act, 1955 also does not define 'untouchability'.\n3. Only Parliament, and not State Legislatures, can make laws prescribing punishment for untouchability.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is incorrect: the term is not defined anywhere in the Constitution, including the definitions in Article 366. (Trap: a definitions Article named to sound right)\nStatement 2 is correct: the Act does not define the term either.\nStatement 3 is correct: Article 35 gives this power to Parliament alone. (Trap: 'only' is true here)\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "With reference to the Indra Sawhney judgment (1992), consider the following statements:\n1. It upheld 27% reservation for OBCs, subject to excluding the creamy layer.\n2. It held that reservation can be made in promotions under Article 16(4).\n3. It upheld 10% reservation for the economically backward among castes not covered by any reservation.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: OBC reservation was upheld with the creamy layer excluded.\nStatement 2 is incorrect: the Court held that reservation under 16(4) is limited to initial appointments, which led to the 77th Amendment.\nStatement 3 is incorrect: the 1991 order for 10% reservation on economic criteria was struck down. (Trap: confusing it with the 2019 EWS quota)\nSo only one statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Article 46, a Directive Principle, directs the State to promote the educational and economic interests of weaker sections, especially SCs and STs.\n2. Like Article 15(4), Article 46 is enforceable in courts.\n3. The obligations under Article 15(2) can bind private persons, not only the State.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1 and 3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: this is the text of Article 46 in Part IV.\nStatement 2 is incorrect: under Article 37, Directive Principles are not enforceable in courts; Articles 15(4) and 16(4) are enabling provisions in Part III. (Trap: a true fact attached to the wrong provision)\nStatement 3 is correct: Article 15(2) covers access to shops, hotels, wells and the like.\nSo statements 1 and 3 only are correct."
+    }
+  ]
+}

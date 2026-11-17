@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-6",
+  "name": "Economy – Law of Demand & Law of Supply (Level 6)",
+  "tags": ["economy", "level-6"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "elasticity", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "With reference to the determinants of demand, consider the following statements:\n1. An expected rise in the future price of a good can raise its current demand.\n2. A rise in the price of a complementary good shifts the demand curve of a good to the right.\n3. A change in tastes in favour of a good shifts its demand curve to the right.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: buyers who expect prices to rise buy more now, so demand at every current price rises.\nStatement 2 is incorrect: a costlier complement reduces demand for the good, shifting its curve to the left. (Trap: the rightward shift happens for a rise in the price of a substitute.)\nStatement 3 is correct: tastes and preferences are a determinant of demand other than price.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "With reference to exceptions to the law of demand, consider the following statements:\n1. Consumers who judge quality by price may buy more of a good when its price rises.\n2. Veblen goods are, by definition, inferior goods.\n3. The demand curve of a Giffen good slopes upward.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: under the price-quality illusion, a higher price is taken as a sign of better quality, so demand may rise.\nStatement 2 is incorrect: Veblen goods are prestige goods bought for conspicuous consumption by the rich; they are not defined by an inverse link with income. (Trap: it is Giffen goods, not Veblen goods, that must be inferior.)\nStatement 3 is correct: for a Giffen good quantity demanded rises with price, so its demand curve slopes upward.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Which of the following would shift the supply curve of cotton cloth to the right?\n1. A fall in the price of raw cotton\n2. Adoption of better power looms\n3. Entry of new firms into the industry\n4. A rise in the price of cotton cloth\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2, 3 and 4 only", "1, 2, 3 and 4", "1, 2 and 3 only"],
+      "answer": 3,
+      "explanation": "Item 1 is correct: cheaper inputs lower cost and raise supply at every price.\nItem 2 is correct: better technology lowers cost per unit.\nItem 3 is correct: more firms raise market supply.\nItem 4 is incorrect: a rise in the good's own price causes an extension of supply along the same curve, not a shift. (Trap: own price moves you along the curve.)\nSo the answer is 1, 2 and 3 only."
+    },
+    {
+      "question": "With reference to the determinants of price elasticity of demand, consider the following statements:\n1. Demand for necessities tends to be less elastic than demand for luxuries.\n2. Price elasticity of demand is usually lower in the short run than in the long run.\n3. Goods that take up a large share of a consumer's income tend to have inelastic demand.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: necessities must be bought whatever the price, while luxuries can be postponed.\nStatement 2 is correct: in the short run consumers cannot easily change habits or find substitutes.\nStatement 3 is incorrect: a large budget share makes buyers sensitive to price, so demand tends to be elastic. (Trap: it is a small budget share, like salt, that makes demand inelastic.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to a downward-sloping straight-line demand curve, consider the following statements:\n1. Price elasticity of demand is the same at every point on it.\n2. Price elasticity of demand is equal to one at its mid-point.\n3. Price elasticity of demand is zero where it meets the quantity axis.\nWhich of the statements given above is/are correct?",
+      "options": ["2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the slope is constant, but elasticity varies along the line, from infinity at the price axis to zero at the quantity axis. (Trap: constant slope is not constant elasticity.)\nStatement 2 is correct: at the mid-point elasticity is one (NCERT Class 12 geometric method).\nStatement 3 is correct: at the quantity axis price is zero, so elasticity is zero.\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nType of good or goods – Sign or value of elasticity\n1. Inferior good – Negative income elasticity\n2. Complementary goods – Positive cross price elasticity\n3. Luxury good – Income elasticity greater than one\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 only", "2 and 3 only", "1, 2 and 3", "1 and 3 only"],
+      "answer": 3,
+      "explanation": "Pair 1 is correctly matched: demand for an inferior good falls as income rises.\nPair 2 is incorrectly matched: for complements, a rise in the price of one lowers demand for the other, so cross elasticity is negative. (Trap: positive cross elasticity belongs to substitutes.)\nPair 3 is correctly matched: demand for a luxury rises more than proportionately with income.\nSo pairs 1 and 3 only are correctly matched."
+    },
+    {
+      "question": "With reference to the total expenditure method of measuring price elasticity, consider the following statements:\n1. If demand is elastic, a fall in price raises total expenditure on the good.\n2. If demand is inelastic, a rise in price raises total expenditure on the good.\n3. If demand is unitary elastic, total expenditure moves in the same direction as price.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: with elastic demand, quantity rises proportionately more than price falls.\nStatement 2 is correct: with inelastic demand, quantity falls proportionately less than price rises.\nStatement 3 is incorrect: with unitary elasticity, total expenditure stays the same whatever the price change. (Trap: expenditure moves with price only when demand is inelastic.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to simultaneous shifts of demand and supply, consider the following statements:\n1. If demand decreases and supply increases, the equilibrium price will fall.\n2. If both demand and supply increase, the equilibrium quantity will rise.\n3. If both demand and supply decrease, the equilibrium price will always fall.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: both shifts push price down, though the change in quantity depends on the sizes of the shifts.\nStatement 2 is correct: both shifts push quantity up, though the change in price is uncertain.\nStatement 3 is incorrect: when both decrease, quantity surely falls but price may rise, fall or stay the same. (Trap: 'always'.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to exceptions to the law of supply, consider the following statements:\n1. Sellers of perishable goods may sell more even at a falling price rather than let the stock rot.\n2. The total supply of land in an economy is fixed, so its supply does not rise with its price.\n3. When sellers expect a further fall in price, they supply less in the present.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: perishables like vegetables must be disposed of quickly, so sellers may offer more even when prices fall.\nStatement 2 is correct: land is a gift of nature and its total quantity cannot be increased by a higher price.\nStatement 3 is incorrect: if sellers expect prices to fall further, they sell more now to avoid a bigger loss later. (Trap: it is an expected rise in price that makes sellers hold back supply.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "When a per-unit tax is imposed on a good, the larger share of its burden falls on the buyers when:",
+      "options": ["Demand is more elastic than supply", "Demand is less elastic than supply", "Supply is perfectly inelastic", "Demand is perfectly elastic"],
+      "answer": 1,
+      "explanation": "Demand is less elastic than supply is correct: the side of the market that is less able to adjust bears more of the tax; buyers who cannot cut purchases end up paying a higher price.\nDemand is more elastic than supply is incorrect: then sellers bear the larger share.\nSupply is perfectly inelastic is incorrect: then sellers bear the whole tax and the price paid by buyers does not change.\nDemand is perfectly elastic is incorrect: buyers will not pay a higher price, so sellers bear the whole tax.\nSo the answer is Demand is less elastic than supply."
+    }
+  ]
+}

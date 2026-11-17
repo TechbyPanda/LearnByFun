@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-4",
+  "name": "Economy – Law of Demand & Law of Supply (Level 4)",
+  "tags": ["economy", "level-4"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "elasticity", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. A change in the price of a good, other factors remaining constant, causes a movement along its demand curve.\n2. A rise in consumer income shifts the demand curve of an inferior good to the right.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: a change in own price leads to extension or contraction along the same curve.\nStatement 2 is incorrect: demand for an inferior good falls as income rises, so its curve shifts to the left.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The market demand curve is obtained by horizontally adding the individual demand curves of all buyers.\n2. An increase in the number of buyers in a market shifts the market demand curve to the right.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: at each price, the quantities demanded by all buyers are added, which is a horizontal summation.\nStatement 2 is correct: population or number of buyers is a determinant of market demand; more buyers raise demand at every price.\nSo both statements are correct."
+    },
+    {
+      "question": "If the price of petrol rises sharply, what happens to the demand for petrol-driven cars, other things remaining the same?",
+      "options": ["It increases (the curve shifts to the right)", "It decreases (the curve shifts to the left)", "It extends along the same curve", "It is not affected"],
+      "answer": 1,
+      "explanation": "It decreases (the curve shifts to the left) is correct: petrol and petrol cars are complements, so a rise in the price of petrol reduces demand for such cars at every car price.\nIt increases is incorrect: that would happen with a substitute, not a complement.\nIt extends along the same curve is incorrect: extension happens only when the car's own price falls.\nIt is not affected is incorrect: the goods are related, so demand changes.\nSo the answer is It decreases (the curve shifts to the left)."
+    },
+    {
+      "question": "Consider the following statements:\n1. The law of supply states an inverse relationship between the price of a good and its quantity supplied.\n2. An improvement in production technology shifts the supply curve of a good to the left.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the law of supply states a direct (positive) relationship; quantity supplied rises with price.\nStatement 2 is incorrect: better technology lowers the cost of production and shifts the supply curve to the right.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following would cause an increase in supply (a rightward shift of the supply curve) of wheat?",
+      "options": ["A rise in the market price of wheat", "A rise in the price of fertilisers", "A new tax per quintal of wheat", "Introduction of high-yielding seed varieties"],
+      "answer": 3,
+      "explanation": "Introduction of high-yielding seed varieties is correct: it is an improvement in technology that raises output at every price.\nA rise in the market price of wheat is incorrect: it causes an extension of supply along the same curve, not a shift.\nA rise in the price of fertilisers is incorrect: costlier inputs shift supply to the left.\nA new tax per quintal of wheat is incorrect: a per-unit tax raises cost and shifts supply to the left.\nSo the answer is Introduction of high-yielding seed varieties."
+    },
+    {
+      "question": "Consider the following statements:\n1. Demand for a good with many close substitutes tends to be inelastic.\n2. Demand for a good tends to become more elastic when a longer time period is considered.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: with many close substitutes, buyers switch easily when price rises, so demand is elastic.\nStatement 2 is correct: over a longer period, consumers find substitutes and change habits, so demand becomes more elastic.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Price elasticity of demand is unitary when the percentage change in quantity demanded is:",
+      "options": ["Equal to the percentage change in price", "Greater than the percentage change in price", "Less than the percentage change in price", "Zero whatever the change in price"],
+      "answer": 0,
+      "explanation": "Equal to the percentage change in price is correct: the ratio of the two percentages is then one.\nGreater than the percentage change in price is incorrect: that is elastic demand (elasticity above one).\nLess than the percentage change in price is incorrect: that is inelastic demand (elasticity below one).\nZero whatever the change in price is incorrect: that is perfectly inelastic demand.\nSo the answer is Equal to the percentage change in price."
+    },
+    {
+      "question": "Consider the following statements:\n1. The cross price elasticity of demand between two complementary goods is negative.\n2. The income elasticity of demand for an inferior good is negative.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: a rise in the price of one complement lowers demand for the other, so the two changes move in opposite directions.\nStatement 2 is correct: demand for an inferior good falls as income rises.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. When supply increases while demand stays the same, the equilibrium price falls and the equilibrium quantity rises.\n2. When demand increases while supply stays the same, the equilibrium price falls.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: a rightward shift of supply creates excess supply at the old price, so price falls and quantity rises.\nStatement 2 is incorrect: a rightward shift of demand creates excess demand at the old price, so the equilibrium price rises.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "A price ceiling fixed by the government below the equilibrium price is most likely to lead to:",
+      "options": ["A surplus of the good", "A shortage of the good", "A rightward shift of demand", "A rightward shift of supply"],
+      "answer": 1,
+      "explanation": "A shortage of the good is correct: at the lower price, quantity demanded exceeds quantity supplied.\nA surplus of the good is incorrect: a surplus follows a price floor above equilibrium.\nA rightward shift of demand is incorrect: a price control causes a movement along the curves, not a shift.\nA rightward shift of supply is incorrect: a lower price reduces quantity supplied along the same curve.\nSo the answer is A shortage of the good."
+    }
+  ]
+}

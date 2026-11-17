@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-1",
+  "name": "Economy – Law of Demand & Law of Supply (Level 1)",
+  "tags": ["economy", "level-1"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "According to the law of demand, when the price of a good rises, other things remaining the same, its quantity demanded:",
+      "options": ["Rises", "Doubles", "Falls", "Remains unchanged"],
+      "answer": 2,
+      "explanation": "Falls is correct: the law of demand states an inverse relationship between the price of a good and its quantity demanded, other things remaining the same.\nRises and Doubles are incorrect: they describe a direct relationship, which is the opposite of the law.\nRemains unchanged is incorrect: the law says quantity demanded responds to price.\nSo the answer is Falls."
+    },
+    {
+      "question": "The relationship between the price of a good and the quantity of it that sellers offer for sale, other things remaining the same, is described by the:",
+      "options": ["Law of supply", "Law of averages", "Law of motion", "Law of contract"],
+      "answer": 0,
+      "explanation": "Law of supply is correct: it states that, other things remaining the same, quantity supplied rises when price rises and falls when price falls.\nLaw of averages is incorrect: it is an idea from probability.\nLaw of motion is incorrect: it belongs to physics.\nLaw of contract is incorrect: it is a branch of law dealing with agreements.\nSo the answer is Law of supply."
+    },
+    {
+      "question": "Which Latin phrase, meaning 'other things remaining the same', is the assumption behind the law of demand?",
+      "options": ["Laissez faire", "Status quo", "Bona fide", "Ceteris paribus"],
+      "answer": 3,
+      "explanation": "Ceteris paribus is correct: it means 'other things remaining the same' and is assumed in the laws of demand and supply.\nLaissez faire is incorrect: it means 'let it be', a policy of non-interference by the state.\nStatus quo is incorrect: it means the existing state of affairs.\nBona fide is incorrect: it means 'in good faith'.\nSo the answer is Ceteris paribus."
+    },
+    {
+      "question": "Tea and coffee, which can be used in place of each other, are examples of:",
+      "options": ["Complementary goods", "Substitute goods", "Capital goods", "Public goods"],
+      "answer": 1,
+      "explanation": "Substitute goods is correct: goods that can be used in place of each other are substitutes.\nComplementary goods is incorrect: complements are used together, such as pen and ink.\nCapital goods is incorrect: these are used to produce other goods, such as machines.\nPublic goods is incorrect: these are goods like street lights that everyone can use together.\nSo the answer is Substitute goods."
+    },
+    {
+      "question": "A car and petrol, which are used together, are an example of:",
+      "options": ["Substitute goods", "Complementary goods", "Inferior goods", "Free goods"],
+      "answer": 1,
+      "explanation": "Complementary goods is correct: goods consumed together are complements.\nSubstitute goods is incorrect: substitutes are used in place of each other, not together.\nInferior goods is incorrect: this term relates demand to income, not to joint use.\nFree goods is incorrect: free goods, like air, have no price.\nSo the answer is Complementary goods."
+    },
+    {
+      "question": "In a market, the price at which quantity demanded equals quantity supplied is called the:",
+      "options": ["Maximum retail price", "Cost price", "Ceiling price", "Equilibrium price"],
+      "answer": 3,
+      "explanation": "Equilibrium price is correct: at this price the plans of buyers and sellers match, so quantity demanded equals quantity supplied.\nMaximum retail price is incorrect: it is the highest price printed on a packet.\nCost price is incorrect: it is the cost to the seller.\nCeiling price is incorrect: it is a maximum price fixed by the government.\nSo the answer is Equilibrium price."
+    },
+    {
+      "question": "A demand curve shows the relationship between the quantity demanded of a good and its:",
+      "options": ["Price", "Colour", "Weight", "Place of production"],
+      "answer": 0,
+      "explanation": "Price is correct: a demand curve shows how much of a good buyers want at each price.\nColour, Weight and Place of production are incorrect: they are features of the product, not what the demand curve plots against quantity.\nSo the answer is Price."
+    },
+    {
+      "question": "A good whose demand rises when the income of the consumer rises is called a:",
+      "options": ["Free good", "Public good", "Normal good", "Giffen good"],
+      "answer": 2,
+      "explanation": "Normal good is correct: demand for a normal good rises as income rises.\nFree good is incorrect: it is a good with no price, like air.\nPublic good is incorrect: it is a good used by everyone together, like a street light.\nGiffen good is incorrect: it is a special inferior good whose demand rises when its own price rises.\nSo the answer is Normal good."
+    },
+    {
+      "question": "When the quantity demanded of a good is greater than the quantity supplied at a given price, the situation is called:",
+      "options": ["Equilibrium", "Deflation", "Recession", "Excess demand"],
+      "answer": 3,
+      "explanation": "Excess demand is correct: buyers want more than sellers offer, so there is a shortage.\nEquilibrium is incorrect: at equilibrium quantity demanded equals quantity supplied.\nDeflation is incorrect: it is a fall in the general price level.\nRecession is incorrect: it is a fall in overall economic activity.\nSo the answer is Excess demand."
+    },
+    {
+      "question": "The total of the demands of all individual buyers of a good in a market is called:",
+      "options": ["Market demand", "Individual demand", "Joint supply", "Composite supply"],
+      "answer": 0,
+      "explanation": "Market demand is correct: it is the sum of the quantities demanded by all buyers at each price.\nIndividual demand is incorrect: it is the demand of a single buyer.\nJoint supply and Composite supply are incorrect: they are supply-side terms, not the adding up of buyers' demands.\nSo the answer is Market demand."
+    }
+  ]
+}

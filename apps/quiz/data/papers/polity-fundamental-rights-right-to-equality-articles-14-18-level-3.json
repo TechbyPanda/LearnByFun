@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-3",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 3)",
+  "tags": ["polity", "level-3"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-15", "article-16", "reservation"],
+  "questions": [
+    {
+      "question": "Clause (4) of Article 15, enabling special provisions for socially and educationally backward classes, was added by the:",
+      "options": ["7th Amendment Act, 1956", "42nd Amendment Act, 1976", "44th Amendment Act, 1978", "1st Amendment Act, 1951"],
+      "answer": 3,
+      "explanation": "1st Amendment Act, 1951 is correct: it added Article 15(4) after the Champakam Dorairajan judgment.\n7th Amendment Act, 1956 is incorrect: it reorganised States on linguistic lines.\n42nd Amendment Act, 1976 is incorrect: it added Fundamental Duties and other changes.\n44th Amendment Act, 1978 is incorrect: it removed the right to property from Part III.\nSo the answer is 1st Amendment Act, 1951."
+    },
+    {
+      "question": "The concept of 'equal protection of the laws' in Article 14 is taken from the Constitution of:",
+      "options": ["Britain", "USA", "Ireland", "Canada"],
+      "answer": 1,
+      "explanation": "USA is correct: 'equal protection of the laws' comes from the American Constitution.\nBritain is incorrect: 'equality before law' is the British concept.\nIreland is incorrect: India took the Directive Principles from Ireland.\nCanada is incorrect: India took the quasi-federal form with a strong Centre from Canada.\nSo the answer is USA."
+    },
+    {
+      "question": "The 50% ceiling on reservations was laid down by the Supreme Court in:",
+      "options": ["State of Madras v. Champakam Dorairajan", "Kesavananda Bharati v. State of Kerala", "Indra Sawhney v. Union of India", "Maneka Gandhi v. Union of India"],
+      "answer": 2,
+      "explanation": "Indra Sawhney v. Union of India is correct: the 1992 Mandal judgment fixed the 50% ceiling.\nState of Madras v. Champakam Dorairajan is incorrect: it struck down communal reservation in college seats in 1951.\nKesavananda Bharati v. State of Kerala is incorrect: it gave the basic structure doctrine.\nManeka Gandhi v. Union of India is incorrect: it widened Article 21 and linked Articles 14, 19 and 21.\nSo the answer is Indra Sawhney v. Union of India."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Article 16(4A) – Reservation in promotion for SCs and STs", "Article 15(5) – EWS reservation in public employment", "Article 18(2) – Consent of the President for non-citizens holding office", "Article 17 – Access to shops and public restaurants"],
+      "answer": 0,
+      "explanation": "Article 16(4A) – Reservation in promotion for SCs and STs is correctly matched.\nArticle 15(5) – EWS reservation in public employment is incorrect: 15(5) is about admission to educational institutions; EWS in jobs is 16(6).\nArticle 18(2) – Consent of the President for non-citizens holding office is incorrect: that is 18(3); 18(2) bars citizens from foreign titles.\nArticle 17 – Access to shops and public restaurants is incorrect: that is Article 15(2).\nSo the answer is Article 16(4A) – Reservation in promotion for SCs and STs."
+    },
+    {
+      "question": "Article 16(4A), providing reservation in promotion for SCs and STs, was inserted by the:",
+      "options": ["76th Amendment Act, 1994", "77th Amendment Act, 1995", "81st Amendment Act, 2000", "85th Amendment Act, 2001"],
+      "answer": 1,
+      "explanation": "77th Amendment Act, 1995 is correct: it inserted Article 16(4A).\n76th Amendment Act, 1994 is incorrect: it placed Tamil Nadu's 69% reservation law in the Ninth Schedule.\n81st Amendment Act, 2000 is incorrect: it added Article 16(4B) on carry forward of vacancies.\n85th Amendment Act, 2001 is incorrect: it added 'consequential seniority' to 16(4A).\nSo the answer is 77th Amendment Act, 1995."
+    },
+    {
+      "question": "The Untouchability (Offences) Act was enacted by Parliament in:",
+      "options": ["1950", "1952", "1976", "1955"],
+      "answer": 3,
+      "explanation": "1955 is correct: the Untouchability (Offences) Act was passed in 1955.\n1950 is incorrect: that is when the Constitution came into force.\n1952 is incorrect: no such Act was passed then.\n1976 is incorrect: that is when the Act was amended and renamed the Protection of Civil Rights Act.\nSo the answer is 1955."
+    },
+    {
+      "question": "Which one of the following pairs (Case – Holding) is correctly matched?",
+      "options": ["E.P. Royappa (1974) – Equality is antithetic to arbitrariness", "Champakam Dorairajan (1951) – Upheld communal reservation in colleges", "Indra Sawhney (1992) – Allowed reservation in promotions", "Balaji Raghavan (1995) – National awards are titles under Article 18"],
+      "answer": 0,
+      "explanation": "E.P. Royappa (1974) – Equality is antithetic to arbitrariness is correctly matched: it gave Article 14 its anti-arbitrariness dimension.\nChampakam Dorairajan (1951) – Upheld communal reservation is incorrect: the Court struck down the Madras communal order.\nIndra Sawhney (1992) – Allowed reservation in promotions is incorrect: it held that Article 16(4) does not permit reservation in promotions.\nBalaji Raghavan (1995) – National awards are titles is incorrect: the Court held they are not titles.\nSo the answer is E.P. Royappa (1974) – Equality is antithetic to arbitrariness."
+    },
+    {
+      "question": "Under Article 16(3), a residence requirement for certain public employment can be prescribed by:",
+      "options": ["The State Legislature", "The President", "Parliament", "The Governor"],
+      "answer": 2,
+      "explanation": "Parliament is correct: Article 16(3) lets only Parliament prescribe residence as a condition for certain employment.\nThe State Legislature is incorrect: it has no such power under 16(3).\nThe President is incorrect: the power is legislative, given to Parliament.\nThe Governor is incorrect: the Governor has no such power.\nSo the answer is Parliament."
+    },
+    {
+      "question": "The maximum reservation allowed for the Economically Weaker Sections under Articles 15(6) and 16(6) is:",
+      "options": ["5%", "8%", "12%", "10%"],
+      "answer": 3,
+      "explanation": "10% is correct: the 103rd Amendment allows EWS reservation up to a maximum of 10%, in addition to existing reservations.\n5% is incorrect: the ceiling is higher.\n8% is incorrect: the ceiling is 10%.\n12% is incorrect: the ceiling is lower.\nSo the answer is 10%."
+    },
+    {
+      "question": "The Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act was enacted in:",
+      "options": ["1989", "1976", "1993", "1955"],
+      "answer": 0,
+      "explanation": "1989 is correct: the SC/ST (Prevention of Atrocities) Act was passed in 1989.\n1976 is incorrect: that is the renaming of the 1955 Act as the Protection of Civil Rights Act.\n1993 is incorrect: no such Act was passed then.\n1955 is incorrect: that is the Untouchability (Offences) Act.\nSo the answer is 1989."
+    }
+  ]
+}

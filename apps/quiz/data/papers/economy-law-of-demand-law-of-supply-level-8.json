@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-8",
+  "name": "Economy – Law of Demand & Law of Supply (Level 8)",
+  "tags": ["economy", "level-8"],
+  "subtags": ["demand-and-supply", "market-equilibrium", "elasticity", "price-controls"],
+  "questions": [
+    {
+      "question": "With reference to Minimum Support Price (MSP)-type procurement of a crop, consider the following statements:\n1. When it is binding, it works as a price floor fixed above the market-clearing price.\n2. A binding price floor tends to create surplus stocks that the government has to buy and store.\n3. A binding price floor raises the quantity of the crop demanded by buyers in the open market.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: a support price matters only when it is above the price the market would set on its own.\nStatement 2 is correct: at the higher price, farmers offer more than private buyers want, so the government must procure the excess, adding to its stocks.\nStatement 3 is incorrect: a higher price causes a contraction of demand, so open-market buyers purchase less. (Trap: the floor raises quantity supplied, not quantity demanded.)\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: A sharp rise in onion prices after unseasonal rains damage the crop is a case of an increase in the demand for onions.\nStatement-II: Damage to the crop reduces the quantity offered for sale at every price, shifting the supply curve to the left.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 3,
+      "explanation": "Statement-I is incorrect: buyers' demand has not changed; the price rises because supply has fallen, and buyers move up along the same demand curve (contraction of demand). (Trap: a higher price is not the same as higher demand.)\nStatement-II is correct: crop damage is a supply-side shock that shifts the supply curve to the left.\nSo Statement-I is incorrect but Statement-II is correct."
+    },
+    {
+      "question": "Consider the following pairs:\nPolicy or event – Likely effect in the market\n1. Statutory minimum wage fixed above the market wage – Excess supply of labour\n2. Subsidy on fertilisers – Rightward shift of the supply curve of foodgrains\n3. Entry of many new firms into an industry – Rightward shift of the market supply curve\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: a minimum wage above equilibrium is a price floor in the labour market, so more people want work than employers hire.\nPair 2 is correctly matched: cheaper inputs lower the cost of growing foodgrains, so more is supplied at every price.\nPair 3 is correctly matched: market supply is the sum of the supplies of all firms, so more firms raise it.\nSo all three pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: A rise in the tax on petrol leads to only a small fall in the quantity of petrol consumed in the short run.\nStatement-II: The demand for petrol is relatively price inelastic in the short run because it has few close substitutes.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 0,
+      "explanation": "Statement-I is correct: vehicle owners must keep commuting, so the quantity of petrol bought falls only a little when the tax raises its price.\nStatement-II is correct: few substitutes and the time needed to change vehicles or habits make short-run demand inelastic.\nStatement-II explains Statement-I: inelastic demand is exactly why quantity responds only slightly to the price rise (and why such taxes yield steady revenue).\nSo both statements are correct and Statement-II is the correct explanation for Statement-I."
+    },
+    {
+      "question": "Consider the following statements:\n1. If the demand for a farm crop is price inelastic, a bumper harvest can lower the total revenue of farmers.\n2. Where LPG and kerosene are substitutes as cooking fuel, a fall in the price of LPG reduces the demand for kerosene.\n3. The demand for petrol tends to become more elastic over a long period as people shift to alternatives such as electric vehicles.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: with inelastic demand, a large rise in supply pushes the price down proportionately more than the quantity sold rises, so total revenue falls.\nStatement 2 is correct: a cheaper substitute draws buyers away, shifting the demand curve for kerosene to the left (positive cross elasticity).\nStatement 3 is correct: the longer the time period, the more substitutes buyers can adopt, so demand becomes more elastic.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nGood – Category\n1. Designer watches bought as a status symbol – Veblen good\n2. A coarse grain whose demand falls as incomes rise – Giffen good\n3. Petrol and petrol-driven cars – Complementary goods\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: prestige goods valued for conspicuous consumption are Veblen goods.\nPair 2 is incorrectly matched: a good whose demand falls with income is an inferior good; it is a Giffen good only if its demand also rises when its own price rises. (Trap: every Giffen good is inferior, but not every inferior good is Giffen.)\nPair 3 is correctly matched: the two are used together, so their cross price elasticity is negative.\nSo only two pairs are correctly matched."
+    },
+    {
+      "question": "In the context of buffer stocks of pulses held by the government, what is the main purpose of releasing these stocks into the open market when prices rise sharply?",
+      "options": ["To shift the market supply curve to the right and moderate the price", "To shift the market demand curve to the right", "To create excess demand in the market", "To raise the support price paid to farmers"],
+      "answer": 0,
+      "explanation": "To shift the market supply curve to the right and moderate the price is correct: adding stocks raises the quantity available at every price, which lowers the equilibrium price.\nTo shift the market demand curve to the right is incorrect: that would raise prices further.\nTo create excess demand in the market is incorrect: the release is meant to remove excess demand.\nTo raise the support price paid to farmers is incorrect: support prices relate to procurement, not to releasing stocks.\nSo the answer is To shift the market supply curve to the right and moderate the price."
+    },
+    {
+      "question": "Which of the following would be expected to raise the equilibrium price of onions in the domestic market, other things remaining the same?\n1. Unseasonal rain damaging the standing crop\n2. A ban on the export of onions\n3. Hoarding by traders who expect prices to rise further\n4. A rise in the incomes of consumers, onion being a normal good\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "1, 2 and 3 only", "2 and 4 only", "1, 3 and 4 only"],
+      "answer": 3,
+      "explanation": "Item 1 is correct: crop damage shifts domestic supply to the left.\nItem 2 is incorrect: an export ban keeps onions at home, raising domestic supply and lowering the domestic price. (Trap: export bans are used to cool prices, not raise them.)\nItem 3 is correct: hoarding withholds stocks from the market, reducing current supply.\nItem 4 is correct: for a normal good, higher income shifts demand to the right.\nSo the answer is 1, 3 and 4 only."
+    },
+    {
+      "question": "With reference to the market for an edible oil, other things remaining the same, consider the following statements:\n1. A cut in the import duty on the edible oil will tend to lower its domestic price.\n2. A rise in the price of the oilseeds used to make it will shift its supply curve to the right.\n3. A fall in the price of a substitute oil will reduce the demand for this oil.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: a lower duty makes imports cheaper, adding to domestic supply and lowering the price.\nStatement 2 is incorrect: costlier inputs raise production cost, shifting supply to the left. (Trap: the direction of the shift is reversed.)\nStatement 3 is correct: buyers switch to the cheaper substitute, so demand for this oil falls.\nSo only two statements are correct."
+    },
+    {
+      "question": "With reference to rent control that fixes house rents below the market level, consider the following statements:\n1. It increases the quantity of rental housing supplied over the long run.\n2. It creates an excess supply of rental housing.\n3. It can give rise to illegal side payments to landlords to obtain a house.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is incorrect: a lower rent reduces the return to landlords, so they build or let out fewer houses over time.\nStatement 2 is incorrect: a ceiling below equilibrium creates excess demand (shortage), not excess supply. (Trap: surplus follows a price floor, not a ceiling.)\nStatement 3 is correct: as with any binding price ceiling, a black market develops, with tenants paying extra under the table.\nSo only one statement is correct."
+    }
+  ]
+}

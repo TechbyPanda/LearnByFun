@@ -1,0 +1,68 @@
+{
+  "id": "economy-law-of-demand-law-of-supply-level-2",
+  "name": "Economy – Law of Demand & Law of Supply (Level 2)",
+  "tags": ["economy", "level-2"],
+  "subtags": ["demand-and-supply", "law-of-demand", "law-of-supply", "elasticity", "market-equilibrium"],
+  "questions": [
+    {
+      "question": "Which one of the following shifts the demand curve for a normal good to the right?",
+      "options": ["A fall in its own price", "A rise in consumer income", "A rise in the price of its complement", "A fall in the price of its substitute"],
+      "answer": 1,
+      "explanation": "A rise in consumer income is correct: for a normal good, higher income raises demand at every price, shifting the curve to the right.\nA fall in its own price is incorrect: it causes a movement along the same curve, not a shift.\nA rise in the price of its complement is incorrect: it reduces demand, shifting the curve to the left.\nA fall in the price of its substitute is incorrect: buyers switch to the cheaper substitute, so demand falls.\nSo the answer is A rise in consumer income."
+    },
+    {
+      "question": "A rise in the quantity demanded of a good caused only by a fall in its own price is called:",
+      "options": ["Increase in demand", "Decrease in demand", "Contraction of demand", "Extension of demand"],
+      "answer": 3,
+      "explanation": "Extension of demand is correct: a fall in own price causes a downward movement along the same demand curve, called extension.\nIncrease in demand is incorrect: it is a rightward shift caused by factors other than own price.\nDecrease in demand is incorrect: it is a leftward shift.\nContraction of demand is incorrect: it is an upward movement along the curve caused by a rise in own price.\nSo the answer is Extension of demand."
+    },
+    {
+      "question": "A good whose demand falls when the income of the consumer rises is called a/an:",
+      "options": ["Inferior good", "Normal good", "Luxury good", "Complementary good"],
+      "answer": 0,
+      "explanation": "Inferior good is correct: as income rises, consumers move away from such goods (for example coarse cereals) to better ones.\nNormal good is incorrect: its demand rises with income.\nLuxury good is incorrect: it is a normal good whose demand rises more than proportionately with income.\nComplementary good is incorrect: the term describes goods used together, not the response to income.\nSo the answer is Inferior good."
+    },
+    {
+      "question": "Goods bought mainly as status symbols, whose demand may rise when their price rises, are called:",
+      "options": ["Giffen goods", "Inferior goods", "Veblen goods", "Substitute goods"],
+      "answer": 2,
+      "explanation": "Veblen goods is correct: named after Thorstein Veblen, these prestige goods (such as diamonds) are valued for conspicuous consumption, so a higher price can raise demand.\nGiffen goods is incorrect: they are inferior goods bought by the poor, not status goods.\nInferior goods is incorrect: the term relates demand to income, not to prestige.\nSubstitute goods is incorrect: substitutes are goods used in place of each other.\nSo the answer is Veblen goods."
+    },
+    {
+      "question": "A rise in which of the following shifts the supply curve of a good to the left?",
+      "options": ["Level of technology used by firms", "Subsidy given per unit of output", "Prices of inputs used in production", "Number of firms in the market"],
+      "answer": 2,
+      "explanation": "Prices of inputs used in production is correct: costlier inputs raise the cost of production, so less is supplied at every price.\nLevel of technology used by firms is incorrect: better technology lowers cost and shifts supply to the right.\nSubsidy given per unit of output is incorrect: a larger subsidy lowers cost and shifts supply to the right.\nNumber of firms in the market is incorrect: more firms raise market supply.\nSo the answer is Prices of inputs used in production."
+    },
+    {
+      "question": "If the price elasticity of demand for a good is zero, its demand is:",
+      "options": ["Perfectly inelastic", "Perfectly elastic", "Unitary elastic", "Relatively elastic"],
+      "answer": 0,
+      "explanation": "Perfectly inelastic is correct: quantity demanded does not change at all when price changes; the demand curve is vertical.\nPerfectly elastic is incorrect: its elasticity is infinite and the curve is horizontal.\nUnitary elastic is incorrect: its elasticity is one.\nRelatively elastic is incorrect: its elasticity is greater than one.\nSo the answer is Perfectly inelastic."
+    },
+    {
+      "question": "What is the sign of the cross price elasticity of demand between two substitute goods?",
+      "options": ["Negative", "Zero", "Always equal to minus one", "Positive"],
+      "answer": 3,
+      "explanation": "Positive is correct: a rise in the price of one substitute raises the demand for the other, so both changes move in the same direction.\nNegative is incorrect: that is the sign for complementary goods.\nZero is incorrect: that is the case for unrelated goods.\nAlways equal to minus one is incorrect: there is no such fixed value.\nSo the answer is Positive."
+    },
+    {
+      "question": "Price elasticity of demand is the percentage change in quantity demanded divided by the percentage change in:",
+      "options": ["Income of the consumer", "Price of the good", "Price of a related good", "Quantity supplied"],
+      "answer": 1,
+      "explanation": "Price of the good is correct: price elasticity measures how quantity demanded responds to a change in the good's own price.\nIncome of the consumer is incorrect: that gives income elasticity of demand.\nPrice of a related good is incorrect: that gives cross price elasticity.\nQuantity supplied is incorrect: it is not part of any demand elasticity.\nSo the answer is Price of the good."
+    },
+    {
+      "question": "When the market price of a good is above its equilibrium price, the market has:",
+      "options": ["Excess supply", "Excess demand", "A shortage", "Zero supply"],
+      "answer": 0,
+      "explanation": "Excess supply is correct: at a price above equilibrium, sellers offer more than buyers want, so there is a surplus.\nExcess demand and A shortage are incorrect: these arise when price is below equilibrium.\nZero supply is incorrect: a higher price makes sellers offer more, not nothing.\nSo the answer is Excess supply."
+    },
+    {
+      "question": "The downward slope of the demand curve is explained by the substitution effect and the:",
+      "options": ["Multiplier effect", "Income effect", "Accelerator effect", "Crowding-out effect"],
+      "answer": 1,
+      "explanation": "Income effect is correct: a fall in price raises the real income (purchasing power) of the consumer, who can then buy more; together with the substitution effect this explains the law of demand.\nMultiplier effect is incorrect: it is a macroeconomic idea about investment and income.\nAccelerator effect is incorrect: it links investment to changes in output.\nCrowding-out effect is incorrect: it refers to government borrowing reducing private investment.\nSo the answer is Income effect."
+    }
+  ]
+}

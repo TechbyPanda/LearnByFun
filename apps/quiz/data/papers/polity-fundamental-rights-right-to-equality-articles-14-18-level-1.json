@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-equality-articles-14-18-level-1",
+  "name": "Polity – Fundamental Rights Right to Equality & Articles 14-18 (Level 1)",
+  "tags": ["polity", "level-1"],
+  "subtags": ["fundamental-rights", "right-to-equality", "article-14", "article-17", "article-18"],
+  "questions": [
+    {
+      "question": "Which Article of the Constitution of India abolishes untouchability?",
+      "options": ["Article 21", "Article 32", "Article 17", "Article 44"],
+      "answer": 2,
+      "explanation": "Article 17 is correct: it abolishes untouchability and forbids its practice in any form.\nArticle 21 is incorrect: it protects life and personal liberty.\nArticle 32 is incorrect: it is the right to constitutional remedies.\nArticle 44 is incorrect: it is the Directive Principle on a Uniform Civil Code.\nSo the answer is Article 17."
+    },
+    {
+      "question": "In which Part of the Constitution of India is the Right to Equality found?",
+      "options": ["Part III", "Part IV", "Part IX", "Part XVIII"],
+      "answer": 0,
+      "explanation": "Part III is correct: it contains the Fundamental Rights, including the Right to Equality (Articles 14-18).\nPart IV is incorrect: it contains the Directive Principles of State Policy.\nPart IX is incorrect: it deals with Panchayats.\nPart XVIII is incorrect: it deals with Emergency provisions.\nSo the answer is Part III."
+    },
+    {
+      "question": "Which Article of the Constitution of India abolishes titles?",
+      "options": ["Article 1", "Article 51", "Article 368", "Article 18"],
+      "answer": 3,
+      "explanation": "Article 18 is correct: it abolishes titles and stops the State from conferring them.\nArticle 1 is incorrect: it describes India as a Union of States.\nArticle 51 is incorrect: it is about promoting international peace and security.\nArticle 368 is incorrect: it deals with amendment of the Constitution.\nSo the answer is Article 18."
+    },
+    {
+      "question": "'Equality before law' is guaranteed by which Article of the Constitution of India?",
+      "options": ["Article 21", "Article 14", "Article 32", "Article 72"],
+      "answer": 1,
+      "explanation": "Article 14 is correct: it guarantees equality before law and equal protection of the laws.\nArticle 21 is incorrect: it protects life and personal liberty.\nArticle 32 is incorrect: it gives the right to move the Supreme Court.\nArticle 72 is incorrect: it is the pardoning power of the President.\nSo the answer is Article 14."
+    },
+    {
+      "question": "Under Article 18, which kind of distinction can the State still confer?",
+      "options": ["Academic distinction", "Title of Maharaja", "Title of Raja", "Title of Nawab"],
+      "answer": 0,
+      "explanation": "Academic distinction is correct: Article 18(1) exempts military and academic distinctions from the ban on titles.\nTitle of Maharaja is incorrect: such hereditary-style titles are abolished.\nTitle of Raja is incorrect: it is a title the State cannot confer.\nTitle of Nawab is incorrect: it is also a title the State cannot confer.\nSo the answer is Academic distinction."
+    },
+    {
+      "question": "Under Article 17, the practice of untouchability in any form is:",
+      "options": ["Allowed only in villages", "Allowed only in private homes", "Forbidden", "Allowed with the consent of both parties"],
+      "answer": 2,
+      "explanation": "Forbidden is correct: Article 17 abolishes untouchability and forbids its practice in any form.\nAllowed only in villages is incorrect: the ban applies everywhere.\nAllowed only in private homes is incorrect: Article 17 applies to private persons too.\nAllowed with the consent of both parties is incorrect: consent does not make it lawful.\nSo the answer is Forbidden."
+    },
+    {
+      "question": "The Right to Equality covers which Articles of the Constitution of India?",
+      "options": ["Articles 12 to 13", "Articles 19 to 22", "Articles 25 to 28", "Articles 14 to 18"],
+      "answer": 3,
+      "explanation": "Articles 14 to 18 is correct: they form the Right to Equality.\nArticles 12 to 13 is incorrect: they define 'State' and laws inconsistent with Fundamental Rights.\nArticles 19 to 22 is incorrect: they form the Right to Freedom.\nArticles 25 to 28 is incorrect: they form the Right to Freedom of Religion.\nSo the answer is Articles 14 to 18."
+    },
+    {
+      "question": "Article 16 of the Constitution of India guarantees equality of opportunity in matters of:",
+      "options": ["Sports competitions", "Public employment", "Foreign travel", "Private trade"],
+      "answer": 1,
+      "explanation": "Public employment is correct: Article 16 guarantees equality of opportunity in employment or appointment to any office under the State.\nSports competitions is incorrect: Article 16 does not deal with sports.\nForeign travel is incorrect: it is not covered by Article 16.\nPrivate trade is incorrect: trade and profession come under Article 19(1)(g).\nSo the answer is Public employment."
+    },
+    {
+      "question": "Which Article prohibits discrimination on grounds of religion, race, caste, sex or place of birth?",
+      "options": ["Article 15", "Article 25", "Article 40", "Article 51A"],
+      "answer": 0,
+      "explanation": "Article 15 is correct: it prohibits such discrimination by the State.\nArticle 25 is incorrect: it is about freedom of religion.\nArticle 40 is incorrect: it is the Directive Principle on village panchayats.\nArticle 51A is incorrect: it lists Fundamental Duties.\nSo the answer is Article 15."
+    },
+    {
+      "question": "The Right to Equality belongs to which category of rights in the Constitution of India?",
+      "options": ["Fundamental Duties", "Directive Principles of State Policy", "Fundamental Rights", "Emergency Provisions"],
+      "answer": 2,
+      "explanation": "Fundamental Rights is correct: the Right to Equality is one of the Fundamental Rights in Part III.\nFundamental Duties is incorrect: they are in Article 51A, Part IVA.\nDirective Principles of State Policy is incorrect: they are in Part IV and are not enforceable in courts.\nEmergency Provisions is incorrect: they are in Part XVIII.\nSo the answer is Fundamental Rights."
+    }
+  ]
+}
