@@ -68,6 +68,27 @@ export interface Progress {
   bestDayStreak: number;
   /** Last day the daily-goal bonus was paid. */
   goalDay: string;
+  /** Every full attempt, oldest first (last HISTORY_LIMIT), for score trends. */
+  history: Attempt[];
+  /** Answers per paper id (any round), for accuracy per subject. */
+  paperAnswers: Record<string, { answered: number; correct: number }>;
+  /** Questions whose latest answer was wrong, as "paperId:questionIndex" (the mistake notebook). */
+  missed: string[];
+}
+
+export interface Attempt {
+  id: string;
+  /** Score in percent. */
+  score: number;
+  at: number;
+}
+
+const HISTORY_LIMIT = 300;
+
+/** "paperId:questionIndex" → paper id and question index. */
+export function splitKey(key: string) {
+  const at = key.lastIndexOf(":");
+  return { paperId: key.slice(0, at), index: Number(key.slice(at + 1)) };
 }
 
 const EMPTY: Progress = {
@@ -80,6 +101,9 @@ const EMPTY: Progress = {
   correct: 0,
   bestDayStreak: 0,
   goalDay: "",
+  history: [],
+  paperAnswers: {},
+  missed: [],
 };
 const STORAGE_KEY = "siren-progress";
 const listeners = new Set<() => void>();
@@ -117,6 +141,11 @@ function subscribe(listener: () => void) {
     listeners.delete(listener);
     window.removeEventListener("storage", onStorage);
   };
+}
+
+/** Saved progress, for event handlers and effects (components should use useProgress). */
+export function getProgress(): Progress {
+  return read();
 }
 
 export function useProgress(): Progress {
@@ -191,6 +220,9 @@ export function recordAnswer(key: string, correct: boolean, streak: number) {
   const goalReached = todayCount >= DAILY_GOAL && progress.goalDay !== today;
 
   const isNew = correct && !progress.solved.includes(key);
+  const { paperId } = splitKey(key);
+  const tally = progress.paperAnswers[paperId] ?? { answered: 0, correct: 0 };
+  const missed = progress.missed.filter((other) => other !== key);
   const gained =
     (correct
       ? (isNew ? XP.firstCorrect : XP.repeatCorrect) + (streak >= XP.streakFrom ? XP.streakBonus : 0)
@@ -206,6 +238,11 @@ export function recordAnswer(key: string, correct: boolean, streak: number) {
     correct: progress.correct + (correct ? 1 : 0),
     bestDayStreak: Math.max(progress.bestDayStreak, dayStreak(activity)),
     goalDay: goalReached ? today : progress.goalDay,
+    paperAnswers: {
+      ...progress.paperAnswers,
+      [paperId]: { answered: tally.answered + 1, correct: tally.correct + (correct ? 1 : 0) },
+    },
+    missed: correct ? missed : [...missed, key],
   };
   const before = rankFor(progress).level;
   const after = rankFor(next);
@@ -235,6 +272,7 @@ export function recordAttempt(paperId: string, score: number, total: number) {
         at: Date.now(),
       },
     },
+    history: [...progress.history, { id: paperId, score: percent, at: Date.now() }].slice(-HISTORY_LIMIT),
   };
   const before = rankFor(progress).level;
   const after = rankFor(next);

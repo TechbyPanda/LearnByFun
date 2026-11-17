@@ -1,5 +1,5 @@
-import { getPapers } from "../data/papers";
-import { paperMeta } from "../data/series";
+import Link from "next/link";
+import { getPaperSummaries } from "../data/papers";
 import PaperGrid from "./PaperGrid";
 import PlayerCard from "./PlayerCard";
 import SettingsButton from "./SettingsButton";
@@ -29,14 +29,7 @@ const FEATURES = [
 
 export default function Dashboard() {
   // Send only what the grid needs, not every question.
-  const papers = getPapers().map(({ id, name, tags, subtags, questions }) => ({
-    id,
-    name,
-    tags,
-    subtags,
-    count: questions.length,
-    ...paperMeta(id, tags),
-  }));
+  const papers = getPaperSummaries();
   const questionCount = papers.reduce((total, paper) => total + paper.count, 0);
 
   return (
@@ -45,6 +38,7 @@ export default function Dashboard() {
         <Brand />
         <div className="header-actions">
           <a href="#papers" className="header-link">Papers</a>
+          <Link href="/progress" className="header-link">Progress</Link>
           <XpBadge />
           <SettingsButton />
         </div>

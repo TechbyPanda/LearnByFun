@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
+import { paperMeta } from "./series";
 import type { Paper } from "./types";
 
 // Every .json file in data/papers is a paper. No registry to update.
@@ -20,6 +21,18 @@ export function getPapers(): Paper[] {
     seen.add(p.id);
   }
   return papers;
+}
+
+/** Every paper without its questions: what the dashboard and progress pages send to the browser. */
+export function getPaperSummaries() {
+  return getPapers().map(({ id, name, tags, subtags, questions }) => ({
+    id,
+    name,
+    tags,
+    subtags,
+    count: questions.length,
+    ...paperMeta(id, tags),
+  }));
 }
 
 export function getPaper(id: string): Paper | undefined {

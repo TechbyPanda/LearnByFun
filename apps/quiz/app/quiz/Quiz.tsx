@@ -6,7 +6,7 @@ import type { Question } from "../../data/types";
 import SettingsButton from "../SettingsButton";
 import XpBadge from "../XpBadge";
 import { Brand } from "../brand";
-import { PASS_PERCENT, recordAnswer, recordAttempt, starsFor, XP } from "../game";
+import { PASS_PERCENT, recordAnswer, recordAttempt, getProgress, splitKey, starsFor, XP } from "../game";
 import { useSettings } from "../settings";
 import { playSound } from "../sound";
 
@@ -22,6 +22,7 @@ export default function Quiz({
   questions: allQuestions,
   level,
   next,
+  reviewMistakes = false,
 }: {
   paperId: string;
   title: string;
@@ -29,12 +30,18 @@ export default function Quiz({
   /** Level of this paper and the next level of the same topic, if any. */
   level: number | null;
   next: { id: string; level: number } | null;
+  /** Start with a practice round of this paper's open mistakes (from the progress page). */
+  reviewMistakes?: boolean;
 }) {
   // Which questions this round asks (indexes into the paper). A full attempt asks all of them;
   // "Retry wrong ones" asks only the missed ones.
   const [order, setOrder] = useState(() => allQuestions.map((_, i) => i));
   const questions = order.map((i) => allQuestions[i]!);
-  const isFullAttempt = order.length === allQuestions.length;
+  // A practice round (wrong ones, or mistakes review) is never saved as an attempt, even if it has every question.
+  const [practice, setPractice] = useState(false);
+  const isFullAttempt = !practice && order.length === allQuestions.length;
+  // True until the mistakes round is set up; false or "none" (no open mistakes) after that.
+  const [reviewing, setReviewing] = useState<boolean | "none">(reviewMistakes);
   const [index, setIndex] = useState(0);
   const { timerSeconds } = useSettings();
   // The timer runs only for questions that were unanswered when the student arrived,
@@ -59,7 +66,8 @@ export default function Quiz({
   }, [promotion]);
 
   /** Starts a new round with the given questions. */
-  function startRound(nextOrder: number[]) {
+  function startRound(nextOrder: number[], isPractice = false) {
+    setPractice(isPractice);
     setOrder(nextOrder);
     setIndex(0);
     setTimerOn(true);
@@ -69,6 +77,18 @@ export default function Quiz({
     setXpEarned(0);
     setJustAnswered(null);
   }
+
+  // Progress lives in the browser, so the mistakes round can only start after the first render.
+  useEffect(() => {
+    if (reviewing !== true) return;
+    const mine = getProgress()
+      .missed.map(splitKey)
+      .filter((key) => key.paperId === paperId && key.index < allQuestions.length)
+      .map((key) => key.index)
+      .sort((a, b) => a - b);
+    if (mine.length > 0) startRound(mine, true);
+    setReviewing(mine.length > 0 ? false : "none");
+  }, [reviewing, paperId, allQuestions.length]);
 
   const answeredCount = answers.filter((answer) => answer !== null).length;
   const score = answers.reduce<number>(
@@ -85,6 +105,30 @@ export default function Quiz({
           <h2>No questions here yet</h2>
           <p>This paper is ready for questions. Come back soon, or choose another paper.</p>
           <Link href="/" className="button">Back to papers</Link>
+        </div>
+      </div>
+    );
+  }
+
+  if (reviewing === true) {
+    return (
+      <div className="quiz-page">
+        <QuizHeader title={title} />
+      </div>
+    );
+  }
+
+  if (reviewing === "none") {
+    return (
+      <div className="quiz-page">
+        <QuizHeader title={title} />
+        <div className="empty-state">
+          <h2>No open mistakes here</h2>
+          <p>You have fixed every question you got wrong in this paper. Nice work!</p>
+          <div className="row completion-actions">
+            <button className="button" onClick={() => setReviewing(false)}>Play full paper</button>
+            <Link href="/progress" className="button secondary">Back to progress</Link>
+          </div>
         </div>
       </div>
     );
@@ -107,7 +151,7 @@ export default function Quiz({
           onPromote={setPromotion}
           onRetry={() => startRound(allQuestions.map((_, i) => i))}
           onRetryWrong={() =>
-            startRound(order.filter((_, i) => answers[i] !== questions[i]!.answer))
+            startRound(order.filter((_, i) => answers[i] !== questions[i]!.answer), true)
           }
         />
         <PromotionToast rank={promotion} />

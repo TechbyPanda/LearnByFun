@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import RankPolicyButton from "./RankPolicy";
 import { DAILY_GOAL, dayKey, dayStreak, rankFor, useProgress, useToday } from "./game";
@@ -68,7 +69,10 @@ export default function PlayerCard() {
         ))}
       </div>
 
-      <RankPolicyButton className="link-button player-rules">How do promotions work? →</RankPolicyButton>
+      <div className="player-links">
+        <Link href="/progress" className="link-button">See your full progress →</Link>
+        <RankPolicyButton className="link-button player-rules">How do promotions work? →</RankPolicyButton>
+      </div>
     </aside>
   );
 }

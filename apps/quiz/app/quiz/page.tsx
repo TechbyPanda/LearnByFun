@@ -16,9 +16,9 @@ export async function generateMetadata({
 export default async function QuizPage({
   searchParams,
 }: {
-  searchParams: Promise<{ paper?: string }>;
+  searchParams: Promise<{ paper?: string; review?: string }>;
 }) {
-  const { paper: paperId } = await searchParams;
+  const { paper: paperId, review } = await searchParams;
   const paper = paperId ? getPaper(paperId) : undefined;
   if (!paper) notFound();
 
@@ -33,12 +33,13 @@ export default async function QuizPage({
 
   return (
     <Quiz
-      key={paper.id}
+      key={`${paper.id}-${review ?? ""}`}
       paperId={paper.id}
       title={paper.name}
       questions={paper.questions}
       level={level}
       next={next ? { id: next.id, level: next.level! } : null}
+      reviewMistakes={review === "mistakes"}
     />
   );
 }
