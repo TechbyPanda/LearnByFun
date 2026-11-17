@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-ii-level-2",
+  "name": "History – Mauryan Empire II (Level 2)",
+  "tags": ["history", "level-2"],
+  "subtags": ["mauryan-empire", "ashoka", "dhamma", "mauryan-art", "later-mauryas"],
+  "questions": [
+    {
+      "question": "The ancient region of Kalinga, conquered by Ashoka, lies largely in which present-day state?",
+      "options": ["West Bengal", "Odisha", "Gujarat", "Punjab"],
+      "answer": 1,
+      "explanation": "Odisha is correct: ancient Kalinga covered most of present-day Odisha.\nWest Bengal, Gujarat and Punjab were not part of Kalinga."
+    },
+    {
+      "question": "Which Rock Edict of Ashoka describes the Kalinga war and his remorse over it?",
+      "options": ["Rock Edict I", "Rock Edict V", "Rock Edict IX", "Rock Edict XIII"],
+      "answer": 3,
+      "explanation": "Rock Edict XIII is correct: it describes the suffering caused in Kalinga and Ashoka's regret.\nRock Edict I deals with banning animal sacrifice, Rock Edict V with the dhamma-mahamattas and Rock Edict IX with ceremonies."
+    },
+    {
+      "question": "The Barabar hill caves in Bihar were given by Ashoka to which sect?",
+      "options": ["Ajivikas", "Jains", "Vaishnavas", "Shaivas"],
+      "answer": 0,
+      "explanation": "Ajivikas is correct: inscriptions in the Barabar caves record Ashoka's gift of these caves to the Ajivikas.\nThey were not given to Jains, Vaishnavas or Shaivas."
+    },
+    {
+      "question": "The special officers appointed by Ashoka to spread Dhamma among the people were called:",
+      "options": ["Senapatis", "Purohitas", "Dhamma-mahamattas", "Gramikas"],
+      "answer": 2,
+      "explanation": "Dhamma-mahamattas is correct: Ashoka created this new class of officers to promote Dhamma.\nSenapatis were army commanders, purohitas were priests and gramikas were village headmen."
+    },
+    {
+      "question": "Where was the Third Buddhist Council held under Ashoka's patronage?",
+      "options": ["Ujjain", "Kanchi", "Pataliputra", "Mathura"],
+      "answer": 2,
+      "explanation": "Pataliputra is correct: the Third Buddhist Council met at Pataliputra, the Mauryan capital.\nUjjain, Kanchi and Mathura were not the venue."
+    },
+    {
+      "question": "Which polished sandstone figure of a woman holding a chauri (fly-whisk), found near Patna, is a famous example of Mauryan-period sculpture?",
+      "options": ["Didarganj Yakshi", "Dancing Girl of Mohenjo-daro", "Padmapani of Ajanta", "Chola Nataraja"],
+      "answer": 0,
+      "explanation": "Didarganj Yakshi is correct: this life-size chauri-bearer was found at Didarganj near Patna.\nThe Dancing Girl is a Harappan bronze, Padmapani is an Ajanta painting and the Nataraja is a Chola bronze."
+    },
+    {
+      "question": "Ashoka's pillar inscription at Rummindei marks which place?",
+      "options": ["Place of the Buddha's enlightenment", "Place of the Buddha's first sermon", "Place of the Buddha's death", "Birthplace of the Buddha"],
+      "answer": 3,
+      "explanation": "Birthplace of the Buddha is correct: Rummindei is Lumbini (in Nepal), and the inscription says the Buddha was born here.\nEnlightenment was at Bodh Gaya, the first sermon at Sarnath and the death (mahaparinirvana) at Kushinagar."
+    },
+    {
+      "question": "Most of Ashoka's inscriptions are written in which language?",
+      "options": ["Sanskrit", "Prakrit", "Tamil", "Persian"],
+      "answer": 1,
+      "explanation": "Prakrit is correct: most Ashokan inscriptions use Prakrit, the language of the people.\nSanskrit inscriptions became common much later, and Tamil and Persian were not used."
+    },
+    {
+      "question": "Who was the last ruler of the Mauryan dynasty?",
+      "options": ["Brihadratha", "Bindusara", "Chandragupta Maurya", "Ashoka"],
+      "answer": 0,
+      "explanation": "Brihadratha is correct: he was the last Mauryan king, killed by his commander Pushyamitra Shunga.\nChandragupta founded the dynasty, Bindusara was his son and Ashoka was Bindusara's son."
+    },
+    {
+      "question": "Which grandson of Ashoka also gave caves in the Nagarjuni hills to the Ajivikas?",
+      "options": ["Bindusara", "Pushyamitra", "Dasharatha", "Kharavela"],
+      "answer": 2,
+      "explanation": "Dasharatha is correct: Ashoka's grandson Dasharatha dedicated the Nagarjuni hill caves to the Ajivikas.\nBindusara was Ashoka's father, Pushyamitra founded the Shunga dynasty and Kharavela was a later king of Kalinga."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-5",
+  "name": "History – Mauryan Empire (Level 5)",
+  "tags": ["history", "level-5"],
+  "subtags": ["mauryan-empire", "arthashastra-officials", "megasthenes", "bindusara", "mauryan-economy"],
+  "questions": [
+    {
+      "question": "Consider the following statements about Megasthenes' account of India:\n1. He described the farmers (husbandmen) as the largest class.\n2. He stated that there was no slavery in India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Megasthenes says the husbandmen were the most numerous of the seven classes.\nStatement 2 is correct: he did write that no Indian was a slave, though Indian sources such as the Arthashastra show that slavery existed.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements about the Arthashastra:\n1. The samaharta was the custodian of the royal treasury and storehouses.\n2. It lays down that mines should be under state control.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the treasury and storehouses were under the sannidhata; the samaharta was the collector-general of revenue.\nStatement 2 is correct: mines were a state concern, supervised by the Akaradhyaksha.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. According to Megasthenes, the city commission of Pataliputra had thirty members divided into five boards.\n2. The Arthashastra uses the term 'sannidhata' for the head of the spy system.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the thirty members were divided into six boards of five members each.\nStatement 2 is incorrect: the sannidhata was the treasurer, not the head of spies.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements about Bindusara's reign:\n1. Bindusara is said to have asked the Seleucid king Antiochus I for sweet wine, dried figs and a philosopher.\n2. Deimachus came to Bindusara's court as the envoy of Ptolemy II of Egypt.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Greek writers (Athenaeus) record this request; Antiochus is said to have sent the wine and figs but replied that Greeks did not sell philosophers.\nStatement 2 is incorrect: Deimachus was the envoy of the Seleucid king Antiochus I, not of Ptolemy II.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Mauryan punch-marked coins carried the name of the issuing king.\n2. The Arthashastra lays down salaries for state officials in cash (panas).\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: punch-marked coins carried only symbols, such as the sun and animals, and no names of kings.\nStatement 2 is correct: the Arthashastra gives a salary scale in panas, from 48,000 panas for the highest officials downwards.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Arthashastra mentions a superintendent of ships (navadhyaksha).\n2. Megasthenes mentions officials who measured land and inspected the sluices that let water into canals.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the navadhyaksha looked after ships, ferries and river and sea traffic.\nStatement 2 is correct: Megasthenes describes officials who measured land and supervised the sluices of irrigation channels.\nSo both statements are correct."
+    },
+    {
+      "question": "The southern province of the Mauryan Empire had its capital at:",
+      "options": ["Suvarnagiri", "Tosali", "Ujjayini", "Takshashila"],
+      "answer": 0,
+      "explanation": "Suvarnagiri is correct: it was the seat of the southern province (Dakshinapatha).\nTosali is incorrect: it was the capital of Kalinga.\nUjjayini is incorrect: it was the capital of Avanti in the west.\nTakshashila is incorrect: it was the capital of the north-west (Uttarapatha).\nSo the answer is Suvarnagiri."
+    },
+    {
+      "question": "Consider the following statements:\n1. According to Jaina tradition, Chandragupta Maurya went to the south with the monk Sthulabhadra.\n2. Shravanabelagola, linked with Chandragupta's last days, is in present-day Tamil Nadu.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Jaina tradition says he went south with Bhadrabahu. Sthulabhadra was the leader of the monks who stayed behind in Magadha.\nStatement 2 is incorrect: Shravanabelagola is in Karnataka.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following pairs (Arthashastra officer – Charge) is correctly matched?",
+      "options": ["Kupyadhyaksha – Treasury", "Shulkadhyaksha – Tolls and customs", "Pautavadhyaksha – Mint", "Akaradhyaksha – Agriculture"],
+      "answer": 1,
+      "explanation": "Shulkadhyaksha – Tolls and customs is correctly matched.\nKupyadhyaksha – Treasury is incorrect: he dealt with forest produce; the treasury was under the sannidhata.\nPautavadhyaksha – Mint is incorrect: he dealt with weights and measures; the mint was under the Lakshanadhyaksha.\nAkaradhyaksha – Agriculture is incorrect: he dealt with mines; crown agriculture was under the Sitadhyaksha.\nSo the answer is Shulkadhyaksha – Tolls and customs."
+    },
+    {
+      "question": "Which Mauryan official, mentioned in Ashoka's edicts, was in charge of rural administration, including the measurement of land, and was later given judicial powers?",
+      "options": ["Yukta", "Pradeshika", "Rajuka", "Pulisa"],
+      "answer": 2,
+      "explanation": "Rajuka is correct: rajukas were rural officials linked with land survey, and Pillar Edict IV records that Ashoka gave them judicial powers.\nYukta is incorrect: yuktas were junior officials who kept accounts.\nPradeshika is incorrect: he was a district-level head.\nPulisa is incorrect: pulisas were agents of the king.\nSo the answer is Rajuka."
+    }
+  ]
+}

@@ -23,6 +23,15 @@ export const SYLLABUS: Record<string, Array<{ series: string; icon: string }>> =
     { series: "geography-agriculture-irrigation-in-india", icon: "🌾" },
     { series: "geography-minerals-energy-industries-of-india", icon: "⛏️" },
   ],
+  history: [
+    { series: "history-indus-valley-civilization", icon: "🏺" },
+    { series: "history-early-later-vedic-period", icon: "🔥" },
+    { series: "history-jainism", icon: "🕊️" },
+    { series: "history-buddhism", icon: "☸️" },
+    { series: "history-ajivikism", icon: "🧘" },
+    { series: "history-mauryan-empire", icon: "👑" },
+    { series: "history-mauryan-empire-ii", icon: "🦁" },
+  ],
 };
 
 export const SUBJECT_ICONS: Record<string, string> = {

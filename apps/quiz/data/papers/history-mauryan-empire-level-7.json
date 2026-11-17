@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-7",
+  "name": "History – Mauryan Empire (Level 7)",
+  "tags": ["history", "level-7"],
+  "subtags": ["mauryan-empire", "arthashastra", "megasthenes", "rise-of-mauryas", "spy-system"],
+  "questions": [
+    {
+      "question": "Arrange the following events in chronological order, from earliest to latest:\n1. Accession of Bindusara\n2. Treaty between Chandragupta Maurya and Seleucus Nicator\n3. Kalinga war\n4. Overthrow of Dhana Nanda\nSelect the correct answer using the code given below.",
+      "options": ["2-4-1-3", "4-1-2-3", "4-2-3-1", "4-2-1-3"],
+      "answer": 3,
+      "explanation": "Overthrow of Dhana Nanda comes first: Chandragupta took Magadha in the late 4th century BCE.\nThe treaty with Seleucus comes next: it was made around the end of the 4th century BCE, still in Chandragupta's reign.\nAccession of Bindusara comes third: he succeeded Chandragupta.\nThe Kalinga war comes last: it was fought by Ashoka, Bindusara's son.\n(Trap: the treaty belongs to Chandragupta's reign, not Bindusara's.)\nSo the order is 4-2-1-3."
+    },
+    {
+      "question": "With reference to Megasthenes' description of Indian society, consider the following statements:\n1. Members of a class could marry only within their own class.\n2. A member of any class could become a philosopher.\n3. All land belonged exclusively to the temples.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Megasthenes says marriage outside one's class was not allowed. (Trap: 'only' is true here.)\nStatement 2 is correct: he makes an exception for the philosophers, whom a person of any class could join.\nStatement 3 is incorrect: he says the land belonged to the king and farmers paid a share of produce to him. (Trap: 'exclusively' with a wrong owner.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the Arthashastra, consider the following statements:\n1. It refers to eighteen tirthas, the highest functionaries of the state.\n2. Pradeshtris presided over the kantakashodhana courts that dealt with crimes.\n3. Dharmasthiya courts dealt only with criminal offences.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Arthashastra lists eighteen tirthas, such as the mantri, purohita, senapati and yuvaraja, to be watched by spies.\nStatement 2 is correct: kantakashodhana ('removal of thorns') courts, run by pradeshtris, tried crimes and anti-social acts.\nStatement 3 is incorrect: dharmasthiya courts dealt mainly with civil disputes such as contracts, marriage and inheritance. (Trap: 'only' with the wrong type of case.)\nSo only two statements are correct."
+    },
+    {
+      "question": "Which of the following were superintendents (adhyakshas) in the Arthashastra?\n1. Sitadhyaksha\n2. Suradhyaksha\n3. Samaharta\n4. Navadhyaksha\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2, 3 and 4 only", "1, 2 and 4 only", "1, 2, 3 and 4"],
+      "answer": 2,
+      "explanation": "Item 1 is correct: the Sitadhyaksha supervised agriculture on crown lands.\nItem 2 is correct: the Suradhyaksha supervised the making and sale of liquor.\nItem 3 is incorrect: the samaharta was the collector-general who stood above the superintendents, not an adhyaksha himself. (Trap: a senior officer placed among department heads.)\nItem 4 is correct: the Navadhyaksha supervised ships and ferries.\nSo the answer is 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to the foreign policy of the Arthashastra, consider the following statements:\n1. In the mandala theory, the immediate neighbour of the would-be conqueror (vijigishu) is seen as a natural enemy.\n2. It lists six methods of foreign policy (shadgunya), including sandhi (peace) and vigraha (war).\n3. It holds that the king must never use spies against his own ministers.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the mandala theory treats the next kingdom as the ari (enemy) and the one beyond it as a likely ally.\nStatement 2 is correct: the six methods are sandhi, vigraha, asana, yana, samshraya and dvaidhibhava.\nStatement 3 is incorrect: the Arthashastra tests ministers through secret tests (upadha) and has spies watch the eighteen tirthas. (Trap: 'never'.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to Pataliputra, consider the following statements:\n1. Excavations at Kumrahar have revealed remains of a Mauryan pillared hall.\n2. Megasthenes describes the city as long and narrow, enclosed by a wooden wall.\n3. Pataliputra was first made the capital of Magadha by Chandragupta Maurya.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Kumrahar in Patna has yielded the remains of a Mauryan hall with many polished stone pillars.\nStatement 2 is correct: Megasthenes describes a city shaped like a parallelogram, with a wooden wall and a moat.\nStatement 3 is incorrect: Pataliputra grew from Pataligrama, which Ajatashatru fortified, and became the capital under Udayin, long before the Mauryas. (Trap: the Mauryas inherited the capital.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to Kalinga in the Mauryan period, consider the following statements:\n1. Kalinga was first conquered by Chandragupta Maurya and lost under Bindusara.\n2. Rock Edict XIII is found at all the major rock edict sites, including Dhauli and Jaugada.\n3. After the war, Kalinga was left as a separate kingdom paying tribute to the Mauryas.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Kalinga was conquered by Ashoka; it was not part of the empire before him.\nStatement 2 is incorrect: Rock Edict XIII (with XI and XII) is missing at Dhauli and Jaugada in Kalinga, where two Separate Rock Edicts are found instead. (Trap: 'all'.)\nStatement 3 is incorrect: Kalinga became a Mauryan province, with Tosali as its capital.\nSo none of the statements is correct."
+    },
+    {
+      "question": "With reference to guilds and trade in the Arthashastra, consider the following statements:\n1. It mentions troops raised from guilds (shreni-bala) as a kind of army.\n2. It prescribes punishment for traders who use false weights.\n3. It forbids all foreign trade.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: shreni-bala, forces from guilds, is listed among the types of troops.\nStatement 2 is correct: the Pautavadhyaksha checked weights and measures, and cheating traders were fined.\nStatement 3 is incorrect: the Arthashastra regulates foreign trade through tolls (shulka) and the Panyadhyaksha; it does not forbid it. (Trap: 'all'.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the Mauryan spy system, consider the following statements:\n1. The Arthashastra divides spies into stationary (samstha) and wandering (sanchara) spies.\n2. The Arthashastra allows women to be employed as spies.\n3. Megasthenes says the overseers who reported to the king used courtesans as helpers.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the Arthashastra describes both samstha and sanchara spies.\nStatement 2 is correct: women, such as wandering nuns (bhikshuki), are among its spies.\nStatement 3 is correct: Megasthenes says his sixth class, the overseers, used courtesans in the city and the camp to gather news.\n(Trap: each statement sounds unusual, but all are attested.)\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to the Nandas and the rise of the Mauryas, consider the following statements:\n1. Greek writers call the Nanda king of Alexander's time Agrammes or Xandrames.\n2. The Puranas describe Mahapadma Nanda as the destroyer of all kshatriyas.\n3. Chandragupta overthrew the Nandas only after his treaty with Seleucus.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Curtius and Diodorus use these names for the Nanda king of Alexander's time.\nStatement 2 is correct: the Puranas call Mahapadma 'sarva-kshatrantaka', destroyer of all kshatriyas. (Trap: 'all' is true here.)\nStatement 3 is incorrect: the Nandas fell at the start of Chandragupta's reign; the treaty came years later, when Seleucus marched east to recover Alexander's Indian lands.\nSo statements 1 and 2 are correct."
+    }
+  ]
+}

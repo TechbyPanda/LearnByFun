@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-2",
+  "name": "History – Mauryan Empire (Level 2)",
+  "tags": ["history", "level-2"],
+  "subtags": ["mauryan-empire", "chanakya", "megasthenes", "mauryan-economy"],
+  "questions": [
+    {
+      "question": "According to tradition, Chanakya was associated with which ancient centre of learning?",
+      "options": ["Nalanda", "Taxila", "Vikramashila", "Valabhi"],
+      "answer": 1,
+      "explanation": "Taxila is correct: tradition links Chanakya with Taxila (Takshashila) in the north-west.\nNalanda is incorrect: it grew into a great centre much later, under the Guptas.\nVikramashila is incorrect: it was founded by the Pala king Dharmapala.\nValabhi is incorrect: it was a later centre in Gujarat.\nSo the answer is Taxila."
+    },
+    {
+      "question": "Megasthenes lived mainly in which city and described it in detail?",
+      "options": ["Taxila", "Ujjain", "Tamralipti", "Pataliputra"],
+      "answer": 3,
+      "explanation": "Pataliputra is correct: Megasthenes stayed at the Mauryan capital Pataliputra and described its walls, palace and administration.\nTaxila is incorrect: it was a north-western city, not the capital.\nUjjain is incorrect: it was a provincial centre in Avanti.\nTamralipti is incorrect: it was a port in Bengal.\nSo the answer is Pataliputra."
+    },
+    {
+      "question": "The coins most commonly used in the Mauryan period are known as:",
+      "options": ["Punch-marked coins", "Gold dinars", "Rupiya", "Tanka"],
+      "answer": 0,
+      "explanation": "Punch-marked coins is correct: these coins, mostly of silver, carried symbols punched on them.\nGold dinars is incorrect: they are linked with the Kushanas and Guptas.\nRupiya is incorrect: it was introduced by Sher Shah Suri.\nTanka is incorrect: it was a coin of the Delhi Sultanate.\nSo the answer is punch-marked coins."
+    },
+    {
+      "question": "According to Jaina tradition, Chandragupta Maurya in his last years became a follower of:",
+      "options": ["Buddhism", "Vaishnavism", "Jainism", "Ajivika sect"],
+      "answer": 2,
+      "explanation": "Jainism is correct: Jaina tradition says he gave up the throne and became a Jaina monk.\nBuddhism is incorrect: it is linked with Ashoka, not Chandragupta.\nVaishnavism is incorrect: no such tradition exists for him.\nAjivika sect is incorrect: tradition links the Ajivikas with Bindusara, not Chandragupta.\nSo the answer is Jainism."
+    },
+    {
+      "question": "Ashoka was the grandson of:",
+      "options": ["Bindusara", "Chandragupta Maurya", "Bimbisara", "Mahapadma Nanda"],
+      "answer": 1,
+      "explanation": "Chandragupta Maurya is correct: Chandragupta was the father of Bindusara, who was the father of Ashoka.\nBindusara is incorrect: he was Ashoka's father.\nBimbisara is incorrect: he was a Haryanka king of Magadha.\nMahapadma Nanda is incorrect: he was a Nanda king.\nSo the answer is Chandragupta Maurya."
+    },
+    {
+      "question": "In which century BCE was the Kalinga war fought?",
+      "options": ["Third century BCE", "Fifth century BCE", "Sixth century BCE", "First century BCE"],
+      "answer": 0,
+      "explanation": "Third century BCE is correct: Ashoka fought the Kalinga war in the 3rd century BCE, a few years after he became king.\nFifth century BCE is incorrect: Magadha was then ruled by the Haryankas.\nSixth century BCE is incorrect: it was the age of the Mahajanapadas.\nFirst century BCE is incorrect: the Mauryan Empire had ended by then.\nSo the answer is the third century BCE."
+    },
+    {
+      "question": "Into how many classes did Megasthenes divide the people of India?",
+      "options": ["Four", "Five", "Twelve", "Seven"],
+      "answer": 3,
+      "explanation": "Seven is correct: Megasthenes described seven classes, such as philosophers, farmers and soldiers.\nFour is incorrect: it is the number of varnas in Brahmanical texts, not Megasthenes' count.\nFive is incorrect: it does not match his account.\nTwelve is incorrect: it does not match his account.\nSo the answer is seven."
+    },
+    {
+      "question": "Pataliputra stood on the bank of which river?",
+      "options": ["Yamuna", "Narmada", "Ganga", "Godavari"],
+      "answer": 2,
+      "explanation": "Ganga is correct: Pataliputra stood on the Ganga, near its meeting point with the Son.\nYamuna is incorrect: it flows past Delhi and Mathura.\nNarmada is incorrect: it flows west through central India.\nGodavari is incorrect: it flows through the Deccan.\nSo the answer is Ganga."
+    },
+    {
+      "question": "The Arthashastra mainly deals with:",
+      "options": ["Statecraft and administration", "Sanskrit grammar", "Astronomy", "Medicine"],
+      "answer": 0,
+      "explanation": "Statecraft and administration is correct: the Arthashastra discusses the king, officials, taxes, spies, law and foreign policy.\nSanskrit grammar is incorrect: that is the subject of Panini's Ashtadhyayi.\nAstronomy is incorrect: that is linked with works like Aryabhata's.\nMedicine is incorrect: that is linked with Charaka and Sushruta.\nSo the answer is statecraft and administration."
+    },
+    {
+      "question": "The Mauryan Empire grew out of which Mahajanapada?",
+      "options": ["Avanti", "Magadha", "Gandhara", "Kosala"],
+      "answer": 1,
+      "explanation": "Magadha is correct: the Mauryas took over the Magadhan kingdom of the Nandas and built their empire from there.\nAvanti is incorrect: it had been absorbed by Magadha earlier.\nGandhara is incorrect: it was in the north-west.\nKosala is incorrect: it had been absorbed by Magadha earlier.\nSo the answer is Magadha."
+    }
+  ]
+}

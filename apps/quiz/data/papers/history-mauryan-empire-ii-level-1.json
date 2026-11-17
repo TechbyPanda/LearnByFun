@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-ii-level-1",
+  "name": "History – Mauryan Empire II (Level 1)",
+  "tags": ["history", "level-1"],
+  "subtags": ["mauryan-empire", "ashoka", "ashokan-inscriptions", "mauryan-art"],
+  "questions": [
+    {
+      "question": "Who was the father of the Mauryan emperor Ashoka?",
+      "options": ["Harshavardhana", "Kanishka", "Bindusara", "Samudragupta"],
+      "answer": 2,
+      "explanation": "Bindusara is correct: Ashoka succeeded his father Bindusara on the Mauryan throne.\nHarshavardhana ruled in the 7th century CE, Kanishka was a Kushana king and Samudragupta was a Gupta ruler."
+    },
+    {
+      "question": "Ashoka fought a famous war against which region, after which he gave up wars of conquest?",
+      "options": ["Kalinga", "Kashmir", "Bengal", "Sindh"],
+      "answer": 0,
+      "explanation": "Kalinga is correct: the Kalinga war (in present-day Odisha) led Ashoka to give up conquest by war.\nKashmir, Bengal and Sindh are not linked with this war."
+    },
+    {
+      "question": "Which religion did Ashoka follow and promote after the Kalinga war?",
+      "options": ["Jainism", "Zoroastrianism", "Christianity", "Buddhism"],
+      "answer": 3,
+      "explanation": "Buddhism is correct: Ashoka became a Buddhist lay follower and supported the spread of Buddhism.\nJainism is linked by tradition with Chandragupta Maurya; Zoroastrianism is a Persian faith; Christianity arose centuries later."
+    },
+    {
+      "question": "The State Emblem of India has been adapted from the Ashokan lion capital found at:",
+      "options": ["Delhi", "Sarnath", "Mumbai", "Hampi"],
+      "answer": 1,
+      "explanation": "Sarnath is correct: the lion capital of the Ashokan pillar at Sarnath (near Varanasi) is the source of the State Emblem.\nDelhi, Mumbai and Hampi are not the find-spot of this capital."
+    },
+    {
+      "question": "Most of Ashoka's inscriptions were written in which script?",
+      "options": ["Devanagari", "Brahmi", "Roman", "Persian"],
+      "answer": 1,
+      "explanation": "Brahmi is correct: most Ashokan inscriptions use the Brahmi script.\nDevanagari developed much later, while the Roman and Persian scripts were not used for them."
+    },
+    {
+      "question": "Which son of Ashoka is said to have gone to Sri Lanka to spread Buddhism?",
+      "options": ["Rahula", "Harsha", "Akbar", "Mahendra"],
+      "answer": 3,
+      "explanation": "Mahendra is correct: Buddhist tradition says Ashoka's son Mahendra (Mahinda) took Buddhism to Sri Lanka.\nRahula was the Buddha's son, Harsha was a 7th-century king and Akbar was a Mughal emperor."
+    },
+    {
+      "question": "Who deciphered the Brahmi script, which made it possible to read Ashoka's inscriptions?",
+      "options": ["James Prinsep", "Lord Curzon", "Vasco da Gama", "Robert Clive"],
+      "answer": 0,
+      "explanation": "James Prinsep is correct: he deciphered Brahmi in 1837.\nLord Curzon was a Viceroy, Vasco da Gama a Portuguese sailor and Robert Clive an East India Company official."
+    },
+    {
+      "question": "In his inscriptions Ashoka calls himself 'Devanampiya'. What does this title mean?",
+      "options": ["King of kings", "Lord of the seas", "Beloved of the gods", "Son of the sun"],
+      "answer": 2,
+      "explanation": "Beloved of the gods is correct: 'Devanampiya' means beloved of the gods, and 'Piyadasi' means one of pleasing appearance.\nThe other meanings are not what the title means."
+    },
+    {
+      "question": "Who killed the last Mauryan king Brihadratha and founded a new dynasty?",
+      "options": ["Kanishka", "Harsha", "Shivaji", "Pushyamitra Shunga"],
+      "answer": 3,
+      "explanation": "Pushyamitra Shunga is correct: the Mauryan commander Pushyamitra killed Brihadratha and founded the Shunga dynasty.\nKanishka, Harsha and Shivaji belong to much later periods."
+    },
+    {
+      "question": "The Ashokan pillars were mostly made of:",
+      "options": ["Polished sandstone", "Iron", "Bronze", "Clay"],
+      "answer": 0,
+      "explanation": "Polished sandstone is correct: the pillars were carved from sandstone and given a shining polish.\nThey were not made of iron, bronze or clay."
+    }
+  ]
+}

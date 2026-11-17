@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-ii-level-4",
+  "name": "History – Mauryan Empire II (Level 4)",
+  "tags": ["history", "level-4"],
+  "subtags": ["mauryan-empire", "ashokan-inscriptions", "dhamma", "mauryan-art", "later-mauryas"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. The bilingual Ashokan inscription at Kandahar is in Greek and Aramaic.\n2. Kharosthi, like Brahmi, is written from left to right.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Kandahar bilingual rock inscription (Afghanistan) uses Greek and Aramaic.\nStatement 2 is incorrect: Kharosthi is written from right to left; Brahmi is written from left to right.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "The Separate Kalinga Edicts of Ashoka are found at:",
+      "options": ["Girnar and Sopara", "Kalsi and Shahbazgarhi", "Dhauli and Jaugada", "Maski and Brahmagiri"],
+      "answer": 2,
+      "explanation": "Dhauli and Jaugada is correct: these two sites in Odisha (ancient Kalinga) carry the Separate Edicts.\nGirnar, Sopara, Kalsi and Shahbazgarhi have the regular Major Rock Edicts, and Maski and Brahmagiri have Minor Rock Edicts."
+    },
+    {
+      "question": "Consider the following statements about the stupa at Sanchi:\n1. Its carved stone gateways (toranas) were built during Ashoka's reign.\n2. The original stupa was a brick structure built in Ashoka's time.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the toranas were added much later, around the 1st century BCE, after the stupa had been enlarged in stone.\nStatement 2 is correct: the first stupa at Sanchi was a brick structure of Ashoka's time.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Ashoka's Pillar Edicts are fourteen in number.\n2. Most of Ashoka's inscriptions are in the Sanskrit language.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: there are seven Pillar Edicts; it is the Major Rock Edicts that are fourteen.\nStatement 2 is incorrect: most of the inscriptions are in Prakrit, not Sanskrit.\nSo neither statement is correct."
+    },
+    {
+      "question": "The abacus of the Sarnath lion capital shows which four animals?",
+      "options": ["Lion, tiger, elephant and bull", "Elephant, horse, deer and lion", "Horse, bull, camel and elephant", "Elephant, bull, horse and lion"],
+      "answer": 3,
+      "explanation": "Elephant, bull, horse and lion is correct: these four animals alternate with wheels on the round abacus.\nNo tiger, deer or camel appears on the abacus."
+    },
+    {
+      "question": "Consider the following statements:\n1. Dhamma-mahamattas were first appointed by Chandragupta Maurya.\n2. Ashoka's Dhamma stressed respect for elders and kind treatment of slaves and servants.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Ashoka created the post of dhamma-mahamatta (Rock Edict V).\nStatement 2 is correct: obedience to parents and elders and proper treatment of slaves and servants are repeated themes of his edicts.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Brihadratha, the last Mauryan king, was killed by his commander Pushyamitra Shunga.\n2. Pushyamitra Shunga founded the Kanva dynasty.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Pushyamitra, the commander, killed Brihadratha and took the throne.\nStatement 2 is incorrect: Pushyamitra founded the Shunga dynasty; the Kanva dynasty, founded by Vasudeva, came after the Shungas.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Which of the following sources on Ashoka is a Pali chronicle from Sri Lanka?",
+      "options": ["Arthashastra", "Mudrarakshasa", "Mahavamsa", "Indica"],
+      "answer": 2,
+      "explanation": "Mahavamsa is correct: it is a Sri Lankan Pali chronicle that, like the Dipavamsa, gives Buddhist traditions about Ashoka.\nThe Arthashastra is a Sanskrit treatise on statecraft, Mudrarakshasa is a Sanskrit play by Vishakhadatta and Indica is Megasthenes' Greek account."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Lomas Rishi cave has a facade carved to imitate wooden architecture.\n2. The Barabar caves are located in Odisha.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: its arched entrance copies the shape of wooden huts and beams in stone.\nStatement 2 is incorrect: the Barabar caves are in Bihar, near Gaya.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "According to the Rummindei pillar inscription, Ashoka exempted the village of Lumbini from bali and fixed its bhaga (share of the produce) at:",
+      "options": ["One-fourth", "One-eighth", "One-sixth", "One-tenth"],
+      "answer": 1,
+      "explanation": "One-eighth is correct: because the Buddha was born there, Lumbini was freed from bali and paid only one-eighth as bhaga.\nOne-sixth was the usual share in the texts, and one-fourth and one-tenth are not mentioned in this inscription."
+    }
+  ]
+}

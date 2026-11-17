@@ -1,0 +1,127 @@
+{
+  "id": "history-mauryan-empire-ii-level-6",
+  "name": "History – Mauryan Empire II (Level 6)",
+  "tags": [
+    "history",
+    "level-6"
+  ],
+  "subtags": [
+    "mauryan-empire",
+    "ashokan-inscriptions",
+    "dhamma",
+    "mauryan-art",
+    "mauryan-decline"
+  ],
+  "questions": [
+    {
+      "question": "With reference to the inscriptions of Ashoka, consider the following statements:\n1. Most of them are in Sanskrit written in the Brahmi script.\n2. The rock edicts at Shahbazgarhi use the Kharosthi script.\n3. The bilingual inscription at Kandahar has no Prakrit version.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: most are in Prakrit, not Sanskrit, though the script is Brahmi. (Trap: correct script, wrong language.)\nStatement 2 is correct: Shahbazgarhi (like Mansehra) in the north-west uses Kharosthi.\nStatement 3 is correct: the Kandahar bilingual inscription is in Greek and Aramaic only.\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "With reference to Ashoka's Dhamma, consider the following statements:\n1. It banned the killing of animals for sacrifice and discouraged certain festive gatherings (samaja).\n2. It urged restraint in speech and respect for the sects of others.\n3. It required all subjects to accept Buddhism as the state religion.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Rock Edict I forbids animal sacrifice and disapproves of some samajas.\nStatement 2 is correct: Rock Edict XII asks people to control their speech and honour other sects.\nStatement 3 is incorrect: Dhamma was a moral code for all, not a conversion order; Ashoka gave gifts to Brahmanas, Ajivikas and other sects. (Trap: Ashoka's personal Buddhism confused with his public Dhamma.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Which of the following inscriptions refer to the emperor by the name 'Ashoka'?\n1. Maski\n2. Gujarra\n3. Rummindei\n4. Kandahar\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 4 only",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "Maski is correct: the minor rock edict in Karnataka calls him 'Devanampiya Asoka'.\nGujarra is correct: this minor rock edict in Madhya Pradesh also names Ashoka.\nRummindei is incorrect: it uses only the title Devanampiya Piyadasi.\nKandahar is incorrect: it too refers to him by the title Piyadasi, not as Ashoka. (Trap: most inscriptions use titles, only a few use his name.)\nSo 1 and 2 only."
+    },
+    {
+      "question": "With reference to the Sarnath lion capital, consider the following statements:\n1. It shows four lions seated back to back.\n2. The wheels on its abacus have thirty-two spokes.\n3. It is carved from Chunar sandstone.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: four lions sit back to back on a round abacus.\nStatement 2 is incorrect: the wheels (dharmachakras) have twenty-four spokes. (Trap: a close number.)\nStatement 3 is correct: like other Ashokan pillars, it is of polished Chunar sandstone.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "With reference to the Third Buddhist Council, consider the following statements:\n1. It was held at Pataliputra under Ashoka's patronage.\n2. The Kathavatthu is traditionally linked with this council.\n3. It led to the division of Buddhism into Mahayana and Hinayana.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: it met at Pataliputra in Ashoka's reign.\nStatement 2 is correct: tradition says Moggaliputta Tissa composed the Kathavatthu at this council to refute dissenting views.\nStatement 3 is incorrect: the Mahayana-Hinayana split is linked with the Fourth Council in Kashmir under Kanishka. (Trap: an event of a later council attached to this one.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to art of the Mauryan period, consider the following statements:\n1. The Didarganj Yakshi is a bronze image.\n2. Yaksha and yakshi figures such as the Parkham Yaksha are seen as popular art rather than court art.\n3. The Ashokan pillars are counted among works of court art.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Didarganj Yakshi is of polished sandstone, not bronze. (Trap: wrong material.)\nStatement 2 is correct: NCERT treats yaksha images, made for local worship, as popular art.\nStatement 3 is correct: pillars, capitals and royal caves were made under state patronage and are classed as court art.\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "At which of the following sites have Ashoka's Major Rock Edicts been found?\n1. Girnar\n2. Kalsi\n3. Sarnath\n4. Sopara\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2 and 4 only"
+      ],
+      "answer": 3,
+      "explanation": "Girnar (Gujarat) is correct: it has the fourteen Major Rock Edicts.\nKalsi (Uttarakhand) is correct: it also has the full set.\nSarnath is incorrect: it has a pillar with the Schism edict, not a Major Rock Edict. (Trap: a famous Ashokan site, but of a pillar.)\nSopara (Maharashtra) is correct: fragments of the Major Rock Edicts were found there.\nSo 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to the later Mauryas, consider the following statements:\n1. Dasharatha used the title 'Devanampiya' in his cave inscriptions.\n2. Jain tradition remembers Samprati as a patron of Jainism.\n3. Brihadratha was the last ruler of the dynasty.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the Nagarjuni cave inscriptions call him 'Dasharatha Devanampiya', so the title was not used by Ashoka alone. (Trap: many students think the title was unique to Ashoka.)\nStatement 2 is correct: Jain texts describe Samprati, a grandson of Ashoka, as a great patron of Jainism.\nStatement 3 is correct: Brihadratha was the last Mauryan king.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to the sources for Mauryan history, consider the following statements:\n1. The Mudrarakshasa was written by Vishakhadatta.\n2. Megasthenes' Indica survives in full.\n3. The Divyavadana contains the Ashokavadana legends about Ashoka.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Vishakhadatta's Sanskrit play is about Chandragupta and Chanakya.\nStatement 2 is incorrect: the Indica is lost; only quotations survive in later writers such as Strabo, Diodorus and Arrian. (Trap: a well-known source assumed to exist as a book.)\nStatement 3 is correct: the Ashokavadana stories form part of the Sanskrit Buddhist Divyavadana.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Which one of the following historians explained the decline of the Mauryas mainly as a Brahmanical reaction against Ashoka's policies?",
+      "options": [
+        "H.C. Raychaudhuri",
+        "Haraprasad Shastri",
+        "D.D. Kosambi",
+        "Romila Thapar"
+      ],
+      "answer": 1,
+      "explanation": "Haraprasad Shastri is correct: he argued that Ashoka's policies, such as the ban on animal sacrifice, provoked a Brahmanical reaction, ending in Pushyamitra's revolt.\nH.C. Raychaudhuri blamed Ashoka's pacifist policy for weakening the army.\nD.D. Kosambi pointed to financial strain, seen in the debasement of later punch-marked coins.\nRomila Thapar stressed the over-centralised administration that depended on the king. (Trap: four well-known explanations of the decline.)"
+    }
+  ]
+}

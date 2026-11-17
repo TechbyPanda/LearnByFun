@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-4",
+  "name": "History – Mauryan Empire (Level 4)",
+  "tags": ["history", "level-4"],
+  "subtags": ["mauryan-empire", "mauryan-administration", "mauryan-economy", "megasthenes"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Chandragupta Maurya overthrew the Nanda dynasty with the help of Chanakya.\n2. Megasthenes was sent to the court of Bindusara by Antiochus I.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Chandragupta, guided by Chanakya, ended Nanda rule in Magadha.\nStatement 2 is incorrect: Megasthenes was sent by Seleucus Nicator to the court of Chandragupta Maurya. Antiochus I sent Deimachus to Bindusara.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements about the Mauryan economy:\n1. Punch-marked coins of this period were mostly made of silver.\n2. Guilds (shrenis) of craftsmen and merchants were active in this period.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: most punch-marked coins were silver, with some copper ones.\nStatement 2 is correct: the Arthashastra and other sources refer to shrenis of artisans and traders.\nSo both statements are correct."
+    },
+    {
+      "question": "Under the Mauryas, which city was the provincial capital of the north-western province (Uttarapatha)?",
+      "options": ["Ujjain", "Taxila", "Tosali", "Suvarnagiri"],
+      "answer": 1,
+      "explanation": "Taxila is correct: it was the seat of the northern province.\nUjjain is incorrect: it was the capital of the western province, Avanti.\nTosali is incorrect: it was the capital of Kalinga in the east.\nSuvarnagiri is incorrect: it was the capital of the southern province.\nSo the answer is Taxila."
+    },
+    {
+      "question": "Consider the following statements:\n1. Megasthenes wrote the Arthashastra.\n2. Megasthenes' Indica survives today as a complete original text.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the Arthashastra is credited to Kautilya; Megasthenes wrote the Indica.\nStatement 2 is incorrect: the Indica is lost and survives only in passages quoted by later writers such as Strabo, Diodorus and Arrian.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements about Pataliputra:\n1. Megasthenes describes the city as protected by a wooden wall.\n2. The city was located at the meeting point of the Ganga and the Yamuna.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Megasthenes says the city was enclosed by a wooden wall with towers and a moat.\nStatement 2 is incorrect: Pataliputra stood near the meeting point of the Ganga and the Son; the Ganga and the Yamuna meet at Prayag (Prayagraj).\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Ashoka describes the Kalinga war in which of his Major Rock Edicts?",
+      "options": ["Rock Edict I", "Rock Edict VI", "Rock Edict XIII", "Rock Edict XIV"],
+      "answer": 2,
+      "explanation": "Rock Edict XIII is correct: it records the conquest of Kalinga, the suffering it caused and Ashoka's remorse.\nRock Edict I is incorrect: it deals with a ban on animal sacrifice.\nRock Edict VI is incorrect: it deals with the king's readiness to hear public business at all times.\nRock Edict XIV is incorrect: it is a closing note on the edicts.\nSo the answer is Rock Edict XIII."
+    },
+    {
+      "question": "In the Mauryan period, the king's share of the agricultural produce was called:",
+      "options": ["Bali", "Shulka", "Vishti", "Bhaga"],
+      "answer": 3,
+      "explanation": "Bhaga is correct: it was the main land tax, the king's share of the crop.\nBali is incorrect: it was a separate levy, not the share of produce.\nShulka is incorrect: it was a toll or customs duty on goods.\nVishti is incorrect: it was forced labour.\nSo the answer is Bhaga."
+    },
+    {
+      "question": "Consider the following statements:\n1. According to Buddhist tradition, Chandragupta Maurya spent his last days at Shravanabelagola.\n2. Seleucus Nicator was a general of Alexander.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Shravanabelagola story comes from Jaina tradition, not Buddhist tradition.\nStatement 2 is correct: Seleucus was one of Alexander's generals and later ruled the eastern part of his empire.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Arthashastra describes a wide network of spies, called gudhapurushas.\n2. According to Megasthenes, the Mauryan army was run by a single commander without any boards.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Arthashastra gives a detailed spy system of gudhapurushas.\nStatement 2 is incorrect: Megasthenes says the army was run by a body of thirty members in six boards of five each.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "In the Arthashastra, the officer in charge of the administration of a city was the:",
+      "options": ["Gopa", "Sthanika", "Nagaraka", "Senapati"],
+      "answer": 2,
+      "explanation": "Nagaraka is correct: he was the city superintendent.\nGopa is incorrect: he kept the accounts of a group of villages.\nSthanika is incorrect: he was in charge of a part of the countryside (janapada).\nSenapati is incorrect: he was the army commander.\nSo the answer is Nagaraka."
+    }
+  ]
+}

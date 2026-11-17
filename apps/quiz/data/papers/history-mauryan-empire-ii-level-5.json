@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-ii-level-5",
+  "name": "History – Mauryan Empire II (Level 5)",
+  "tags": ["history", "level-5"],
+  "subtags": ["mauryan-empire", "ashokan-inscriptions", "dhamma", "mauryan-art", "later-mauryas"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Rock Edict XIII names Greek rulers, including Antiochus, in whose lands Ashoka claims a victory of Dhamma.\n2. Rock Edict II mentions the Cholas and Pandyas as lying beyond Ashoka's empire.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Rock Edict XIII speaks of dhamma-vijaya in the lands of the Greek king Antiochus and four other kings beyond him.\nStatement 2 is correct: Rock Edict II lists the Cholas, Pandyas, Satiyaputras, Keralaputras and Tamraparni as neighbouring regions where he arranged medical care.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. According to Rock Edict XIII, Kalinga was conquered twelve years after Ashoka's consecration.\n2. Rock Edict XIII expresses Ashoka's remorse for the killing and deportation of people in Kalinga.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the edict says Kalinga was conquered eight years after his consecration.\nStatement 2 is correct: the edict describes the deaths and deportations and Ashoka's deep regret.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements about the Separate Kalinga Edicts at Dhauli and Jaugada:\n1. Rock Edict XIII is included among the edicts at these two sites.\n2. They are addressed to the people of Pataliputra.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Rock Edicts XI, XII and XIII are left out at Dhauli and Jaugada, and the Separate Edicts appear in their place.\nStatement 2 is incorrect: they are addressed to the mahamattas (officers) at Tosali (Dhauli) and Samapa (Jaugada).\nSo neither statement is correct."
+    },
+    {
+      "question": "Which Ashokan inscription states the king's faith in the Buddha, the Dhamma and the Sangha and recommends certain Buddhist texts for monks, nuns and lay followers?",
+      "options": ["Bhabru (Bairat) edict", "Rummindei inscription", "Kandahar inscription", "Queen's edict"],
+      "answer": 0,
+      "explanation": "Bhabru (Bairat) edict is correct: in it Ashoka, calling himself king of Magadha, declares his faith in the three jewels and lists texts to be studied.\nThe Rummindei inscription records his visit to Lumbini, the Kandahar inscription is a Greek-Aramaic summary of Dhamma, and the Queen's edict records the gifts of queen Karuvaki."
+    },
+    {
+      "question": "Consider the following statements:\n1. Ashoka appointed the dhamma-mahamattas eight years after his consecration.\n2. The dhamma-mahamattas were also to look after the affairs of Brahmanas, Ajivikas and Nirgranthas.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Rock Edict V says they were appointed thirteen years after his consecration.\nStatement 2 is correct: Pillar Edict VII says they dealt with the Sangha, Brahmanas, Ajivikas, Nirgranthas (Jains) and other sects.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Unlike Achaemenid columns, Ashokan pillars are monolithic and stand without a base.\n2. The shafts of Ashokan pillars are plain and not fluted.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: each Ashokan shaft is a single block of stone set directly in the ground, while Persian columns were built in parts on a base.\nStatement 2 is correct: the Ashokan shaft is smooth, whereas Persian columns are fluted.\nSo both statements are correct."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?\n(Ashokan pillar – Inscription it bears)",
+      "options": ["Rummindei – Schism edict", "Sanchi – Reduction of revenue for Lumbini", "Allahabad-Kosam – Queen's edict", "Lauriya Nandangarh – Account of the Kalinga war"],
+      "answer": 2,
+      "explanation": "Allahabad-Kosam – Queen's edict is correctly matched: it records the gifts of the second queen Karuvaki, mother of Tivara.\nRummindei records the visit to the Buddha's birthplace, not the Schism edict.\nThe revenue concession for Lumbini is on the Rummindei pillar, not at Sanchi (which has a Schism edict).\nThe Kalinga war is described in Rock Edict XIII, not on the Lauriya Nandangarh pillar."
+    },
+    {
+      "question": "Consider the following statements:\n1. Ashoka dedicated the caves in the Nagarjuni hills to the Ajivikas.\n2. The Lomas Rishi cave bears an Ashokan inscription dedicating it to the Ajivikas.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the Nagarjuni caves were dedicated by Ashoka's grandson Dasharatha; Ashoka's gifts were in the Barabar hills.\nStatement 2 is incorrect: the Lomas Rishi cave has no Ashokan dedication; Ashoka's dedications to the Ajivikas are inscribed in other Barabar caves such as Sudama.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Pushyamitra Shunga is credited with performing the Ashvamedha sacrifice.\n2. According to Bana's Harshacharita, Brihadratha was killed in battle against the Indo-Greeks.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Ayodhya inscription of Dhanadeva credits Pushyamitra with Ashvamedha sacrifices.\nStatement 2 is incorrect: the Harshacharita says his own commander Pushyamitra killed him while he was reviewing the army.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "The Junagadh rock inscription of the Shaka ruler Rudradaman refers to which work of the Mauryan period?",
+      "options": ["Construction of the Sudarshana lake", "Construction of the Sanchi stupa", "Erection of the Sarnath pillar", "Excavation of the Barabar caves"],
+      "answer": 0,
+      "explanation": "Construction of the Sudarshana lake is correct: the inscription says the lake was built under Chandragupta Maurya and improved under Ashoka, and records Rudradaman's repairs.\nThe Sanchi stupa, Sarnath pillar and Barabar caves are not mentioned in it."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-1",
+  "name": "History – Mauryan Empire (Level 1)",
+  "tags": ["history", "level-1"],
+  "subtags": ["mauryan-empire", "chandragupta-maurya", "megasthenes", "pataliputra"],
+  "questions": [
+    {
+      "question": "Who founded the Mauryan Empire?",
+      "options": ["Harshavardhana", "Samudragupta", "Chandragupta Maurya", "Kanishka"],
+      "answer": 2,
+      "explanation": "Chandragupta Maurya is correct: he founded the Mauryan Empire in Magadha in the late 4th century BCE.\nHarshavardhana is incorrect: he ruled from Kannauj in the 7th century CE.\nSamudragupta is incorrect: he was a Gupta ruler of the 4th century CE.\nKanishka is incorrect: he was a Kushana king.\nSo the answer is Chandragupta Maurya."
+    },
+    {
+      "question": "Which city was the capital of the Mauryan Empire?",
+      "options": ["Pataliputra", "Delhi", "Kanchipuram", "Madurai"],
+      "answer": 0,
+      "explanation": "Pataliputra is correct: it was the Mauryan capital, in Magadha.\nDelhi is incorrect: it became a major capital much later, under the Delhi Sultanate.\nKanchipuram is incorrect: it was the Pallava capital.\nMadurai is incorrect: it was the Pandya capital.\nSo the answer is Pataliputra."
+    },
+    {
+      "question": "Who wrote the Arthashastra, a book on statecraft linked with the Mauryan period?",
+      "options": ["Kalidasa", "Banabhatta", "Tulsidas", "Kautilya"],
+      "answer": 3,
+      "explanation": "Kautilya is correct: the Arthashastra is credited to Kautilya, also called Chanakya, the adviser of Chandragupta Maurya.\nKalidasa is incorrect: he was a Sanskrit poet and playwright of the Gupta age.\nBanabhatta is incorrect: he was the court poet of Harshavardhana.\nTulsidas is incorrect: he wrote the Ramcharitmanas in medieval times.\nSo the answer is Kautilya."
+    },
+    {
+      "question": "Megasthenes came to the court of Chandragupta Maurya as the envoy of which ruler?",
+      "options": ["Darius", "Seleucus Nicator", "Julius Caesar", "Kanishka"],
+      "answer": 1,
+      "explanation": "Seleucus Nicator is correct: Megasthenes was the Greek ambassador sent by Seleucus Nicator to Chandragupta's court.\nDarius is incorrect: he was a Persian (Achaemenid) king of an earlier period.\nJulius Caesar is incorrect: he was a Roman leader of a later period.\nKanishka is incorrect: he was a Kushana king of a later period.\nSo the answer is Seleucus Nicator."
+    },
+    {
+      "question": "What was the name of the book in which Megasthenes described India?",
+      "options": ["Arthashastra", "Rajatarangini", "Indica", "Ain-i-Akbari"],
+      "answer": 2,
+      "explanation": "Indica is correct: Megasthenes wrote the Indica about the India he saw.\nArthashastra is incorrect: it was written by Kautilya.\nRajatarangini is incorrect: it is Kalhana's history of Kashmir.\nAin-i-Akbari is incorrect: it was written by Abul Fazl in Akbar's time.\nSo the answer is Indica."
+    },
+    {
+      "question": "Which dynasty did Chandragupta Maurya overthrow to take control of Magadha?",
+      "options": ["Nanda", "Gupta", "Chola", "Mughal"],
+      "answer": 0,
+      "explanation": "Nanda is correct: Chandragupta, helped by Chanakya, overthrew the Nanda dynasty of Magadha.\nGupta is incorrect: the Guptas came about six centuries later.\nChola is incorrect: the Cholas ruled in the far south.\nMughal is incorrect: the Mughals came in medieval times.\nSo the answer is Nanda."
+    },
+    {
+      "question": "Which Mauryan ruler fought the Kalinga war?",
+      "options": ["Akbar", "Ashoka", "Shivaji", "Krishnadeva Raya"],
+      "answer": 1,
+      "explanation": "Ashoka is correct: Ashoka, grandson of Chandragupta Maurya, conquered Kalinga.\nAkbar is incorrect: he was a Mughal emperor.\nShivaji is incorrect: he founded the Maratha kingdom.\nKrishnadeva Raya is incorrect: he was a Vijayanagara ruler.\nSo the answer is Ashoka."
+    },
+    {
+      "question": "The ancient region of Kalinga lies mainly in which present-day state?",
+      "options": ["Gujarat", "Punjab", "Jammu and Kashmir", "Odisha"],
+      "answer": 3,
+      "explanation": "Odisha is correct: ancient Kalinga lay mainly in present-day Odisha on the eastern coast.\nGujarat is incorrect: it is on the western coast.\nPunjab is incorrect: it is in the north-west.\nJammu and Kashmir is incorrect: it is in the far north.\nSo the answer is Odisha."
+    },
+    {
+      "question": "The ancient city of Pataliputra is the present-day city of:",
+      "options": ["Patna", "Lucknow", "Chennai", "Jaipur"],
+      "answer": 0,
+      "explanation": "Patna is correct: Pataliputra lies under modern Patna in Bihar.\nLucknow is incorrect: it is in Uttar Pradesh and was not the Mauryan capital.\nChennai is incorrect: it is in Tamil Nadu.\nJaipur is incorrect: it was founded in the 18th century in Rajasthan.\nSo the answer is Patna."
+    },
+    {
+      "question": "Who became the Mauryan ruler after Chandragupta Maurya?",
+      "options": ["Babur", "Kanishka", "Bindusara", "Harshavardhana"],
+      "answer": 2,
+      "explanation": "Bindusara is correct: Bindusara, son of Chandragupta, succeeded him and was the father of Ashoka.\nBabur is incorrect: he founded the Mughal Empire.\nKanishka is incorrect: he was a Kushana king.\nHarshavardhana is incorrect: he ruled in the 7th century CE.\nSo the answer is Bindusara."
+    }
+  ]
+}

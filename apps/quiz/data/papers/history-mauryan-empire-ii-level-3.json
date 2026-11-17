@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-ii-level-3",
+  "name": "History – Mauryan Empire II (Level 3)",
+  "tags": ["history", "level-3"],
+  "subtags": ["mauryan-empire", "ashokan-inscriptions", "mauryan-art", "buddhist-council"],
+  "questions": [
+    {
+      "question": "Who presided over the Third Buddhist Council held at Pataliputra?",
+      "options": ["Mahakassapa", "Sabakami", "Vasumitra", "Moggaliputta Tissa"],
+      "answer": 3,
+      "explanation": "Moggaliputta Tissa is correct: he presided over the Third Council in Ashoka's reign.\nMahakassapa presided over the First Council (Rajagriha), Sabakami over the Second (Vaishali) and Vasumitra over the Fourth (Kashmir, under Kanishka)."
+    },
+    {
+      "question": "Which was the first inscription discovered that refers to the emperor by his personal name 'Ashoka' and not only as 'Devanampiya Piyadasi'?",
+      "options": ["Bairat", "Maski", "Brahmagiri", "Rupnath"],
+      "answer": 1,
+      "explanation": "Maski is correct: the Maski minor rock edict (Karnataka), found in 1915, calls him 'Devanampiya Asoka', confirming that Piyadasi was Ashoka.\nThe Bairat, Brahmagiri and Rupnath inscriptions use only his titles. Gujarra (Madhya Pradesh) is another inscription that names him."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?\n(Ashokan rock edict site – Present-day state)",
+      "options": ["Dhauli – Odisha", "Girnar – Maharashtra", "Kalsi – Himachal Pradesh", "Sannati – Andhra Pradesh"],
+      "answer": 0,
+      "explanation": "Dhauli – Odisha is correctly matched: Dhauli is near Bhubaneswar.\nGirnar is in Gujarat (near Junagadh), not Maharashtra.\nKalsi is in Uttarakhand (Dehradun district), not Himachal Pradesh.\nSannati is in Karnataka, not Andhra Pradesh."
+    },
+    {
+      "question": "In which year did James Prinsep decipher the Brahmi script?",
+      "options": ["1837", "1784", "1857", "1861"],
+      "answer": 0,
+      "explanation": "1837 is correct: Prinsep, secretary of the Asiatic Society of Bengal, deciphered Brahmi in 1837.\n1784 is the year the Asiatic Society was founded by William Jones, 1857 is the year of the Revolt, and 1861 is when Alexander Cunningham's archaeological survey began."
+    },
+    {
+      "question": "Ashoka's Major Rock Edicts in the Kharosthi script are found at:",
+      "options": ["Girnar and Kalsi", "Dhauli and Jaugada", "Shahbazgarhi and Mansehra", "Sarnath and Sanchi"],
+      "answer": 2,
+      "explanation": "Shahbazgarhi and Mansehra is correct: these north-western sites (in present-day Pakistan) use Kharosthi.\nGirnar, Kalsi, Dhauli and Jaugada have Brahmi versions, and Sarnath and Sanchi have pillar inscriptions, not Major Rock Edicts."
+    },
+    {
+      "question": "The Ashokan capital from Rampurva that is now kept in Rashtrapati Bhavan shows which animal?",
+      "options": ["Lion", "Elephant", "Horse", "Bull"],
+      "answer": 3,
+      "explanation": "Bull is correct: the Rampurva bull capital (Bihar) is displayed at Rashtrapati Bhavan.\nRampurva also yielded a lion capital, but that is not the one at Rashtrapati Bhavan. The elephant capital is from Sankisa, and the horse appears on the Sarnath abacus."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?\n(Site of Mauryan pillar – Capital found there)",
+      "options": ["Sankisa – Bull", "Lauriya Nandangarh – Single lion", "Sarnath – Single lion", "Vaishali – Four lions back to back"],
+      "answer": 1,
+      "explanation": "Lauriya Nandangarh – Single lion is correctly matched: the pillar in Bihar still carries its single seated lion.\nSankisa has an elephant capital, not a bull.\nSarnath has four lions back to back, not a single lion.\nVaishali (Kolhua) has a single lion, not four lions."
+    },
+    {
+      "question": "The Lomas Rishi cave, with a facade imitating wooden architecture, is located in which hills?",
+      "options": ["Nagarjuni hills", "Udayagiri hills", "Barabar hills", "Khandagiri hills"],
+      "answer": 2,
+      "explanation": "Barabar hills is correct: the Lomas Rishi cave is one of the Barabar caves in Bihar.\nThe Nagarjuni hill caves are nearby but separate (given by Dasharatha). Udayagiri and Khandagiri in Odisha have later Jain caves."
+    },
+    {
+      "question": "According to Sri Lankan tradition, which king of Sri Lanka received the Buddhist mission led by Mahendra?",
+      "options": ["Dutthagamani", "Elara", "Vijaya", "Devanampiya Tissa"],
+      "answer": 3,
+      "explanation": "Devanampiya Tissa is correct: the Mahavamsa says he was converted by Mahendra, Ashoka's son.\nVijaya is the legendary founder of the Sinhala line, Elara was a later Tamil ruler, and Dutthagamani was the king who defeated Elara."
+    },
+    {
+      "question": "Ashoka's seventh Pillar Edict is found only on which pillar?",
+      "options": ["Delhi-Meerut pillar", "Delhi-Topra pillar", "Allahabad-Kosam pillar", "Lauriya Araraj pillar"],
+      "answer": 1,
+      "explanation": "Delhi-Topra pillar is correct: only this pillar, brought to Delhi by Firoz Shah Tughlaq, carries the seventh Pillar Edict.\nThe Delhi-Meerut, Allahabad-Kosam and Lauriya Araraj pillars carry only the first six or fewer."
+    }
+  ]
+}

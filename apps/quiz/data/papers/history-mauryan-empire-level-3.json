@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-3",
+  "name": "History – Mauryan Empire (Level 3)",
+  "tags": ["history", "level-3"],
+  "subtags": ["mauryan-empire", "arthashastra-officials", "seleucus-treaty", "mauryan-sources"],
+  "questions": [
+    {
+      "question": "In the Arthashastra, the officer in overall charge of the collection of revenue was the:",
+      "options": ["Sannidhata", "Senapati", "Purohita", "Samaharta"],
+      "answer": 3,
+      "explanation": "Samaharta is correct: he was the collector-general of revenue.\nSannidhata is incorrect: he was the treasurer, in charge of the treasury and storehouses.\nSenapati is incorrect: he was the commander of the army.\nPurohita is incorrect: he was the royal priest.\nSo the answer is Samaharta."
+    },
+    {
+      "question": "In the Arthashastra, the officer in charge of the royal treasury and storehouses was the:",
+      "options": ["Samaharta", "Sannidhata", "Sitadhyaksha", "Panyadhyaksha"],
+      "answer": 1,
+      "explanation": "Sannidhata is correct: he was the chief custodian of the treasury and storehouses.\nSamaharta is incorrect: he collected revenue.\nSitadhyaksha is incorrect: he supervised agriculture on crown lands.\nPanyadhyaksha is incorrect: he supervised trade and commerce.\nSo the answer is Sannidhata."
+    },
+    {
+      "question": "Which one of the following pairs (Arthashastra officer – Charge) is correctly matched?",
+      "options": ["Sitadhyaksha – Agriculture on crown lands", "Panyadhyaksha – Mines", "Shulkadhyaksha – Weights and measures", "Lakshanadhyaksha – Ships"],
+      "answer": 0,
+      "explanation": "Sitadhyaksha – Agriculture on crown lands is correctly matched.\nPanyadhyaksha – Mines is incorrect: he handled commerce; mines were under the Akaradhyaksha.\nShulkadhyaksha – Weights and measures is incorrect: he collected tolls and customs; weights and measures were under the Pautavadhyaksha.\nLakshanadhyaksha – Ships is incorrect: he was the superintendent of the mint; ships were under the Navadhyaksha.\nSo the answer is Sitadhyaksha – Agriculture on crown lands."
+    },
+    {
+      "question": "According to Greek sources, Chandragupta Maurya gave Seleucus Nicator how many elephants under their treaty?",
+      "options": ["50", "100", "500", "5000"],
+      "answer": 2,
+      "explanation": "500 is correct: Strabo records that Seleucus received 500 elephants from Chandragupta.\n50, 100 and 5000 are incorrect: they do not match the Greek accounts.\nSo the answer is 500."
+    },
+    {
+      "question": "Which of the following regions was ceded by Seleucus Nicator to Chandragupta Maurya?",
+      "options": ["Bactria", "Sogdiana", "Mesopotamia", "Arachosia"],
+      "answer": 3,
+      "explanation": "Arachosia is correct: Arachosia (the Kandahar region) passed to the Mauryas, along with areas such as Paropamisadae.\nBactria is incorrect: it stayed in Seleucid and later Greek hands.\nSogdiana is incorrect: it lay further north in Central Asia and was not ceded.\nMesopotamia is incorrect: it was the core of the Seleucid kingdom.\nSo the answer is Arachosia."
+    },
+    {
+      "question": "Greek writers refer to Bindusara as:",
+      "options": ["Amitrochates", "Sandrocottus", "Xandrames", "Agrammes"],
+      "answer": 0,
+      "explanation": "Amitrochates is correct: it comes from the Sanskrit Amitraghata, 'slayer of enemies', a title of Bindusara.\nSandrocottus is incorrect: it is the Greek name for Chandragupta.\nXandrames and Agrammes are incorrect: these are Greek names for the Nanda king of Alexander's time.\nSo the answer is Amitrochates."
+    },
+    {
+      "question": "Which one of the following pairs (Text – Author) is correctly matched?",
+      "options": ["Mudrarakshasa – Kalidasa", "Indica – Megasthenes", "Arthashastra – Vishakhadatta", "Parishishtaparvan – Banabhatta"],
+      "answer": 1,
+      "explanation": "Indica – Megasthenes is correctly matched.\nMudrarakshasa – Kalidasa is incorrect: the play was written by Vishakhadatta.\nArthashastra – Vishakhadatta is incorrect: it is credited to Kautilya.\nParishishtaparvan – Banabhatta is incorrect: this Jaina text was written by Hemachandra.\nSo the answer is Indica – Megasthenes."
+    },
+    {
+      "question": "The Sudarshana lake, first built during the reign of Chandragupta Maurya, was located in which region?",
+      "options": ["Kalinga", "Magadha", "Saurashtra", "Gandhara"],
+      "answer": 2,
+      "explanation": "Saurashtra is correct: Rudradaman's Junagadh (Girnar) inscription says the lake was built in Saurashtra in Chandragupta's time.\nKalinga is incorrect: it was conquered later by Ashoka.\nMagadha is incorrect: it was the home region, not the lake's site.\nGandhara is incorrect: it lay in the north-west.\nSo the answer is Saurashtra."
+    },
+    {
+      "question": "According to Megasthenes, the thirty-member commission that ran Pataliputra was divided into how many boards?",
+      "options": ["Four", "Six", "Seven", "Eight"],
+      "answer": 1,
+      "explanation": "Six is correct: the commission had six boards of five members each.\nFour and Eight are incorrect: they do not fit his account of thirty members in boards of five.\nSeven is incorrect: it is the number of classes of society in Megasthenes, not city boards.\nSo the answer is six."
+    },
+    {
+      "question": "Chanakya is also known by which other name?",
+      "options": ["Vishakhadatta", "Vasubandhu", "Vatsyayana", "Vishnugupta"],
+      "answer": 3,
+      "explanation": "Vishnugupta is correct: Chanakya is also called Kautilya and Vishnugupta.\nVishakhadatta is incorrect: he wrote the Mudrarakshasa.\nVasubandhu is incorrect: he was a Buddhist philosopher.\nVatsyayana is incorrect: he wrote the Kamasutra.\nSo the answer is Vishnugupta."
+    }
+  ]
+}

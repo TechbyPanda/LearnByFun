@@ -1,0 +1,68 @@
+{
+  "id": "history-mauryan-empire-level-6",
+  "name": "History – Mauryan Empire (Level 6)",
+  "tags": ["history", "level-6"],
+  "subtags": ["mauryan-empire", "mauryan-administration", "mauryan-economy", "megasthenes", "kalinga-war"],
+  "questions": [
+    {
+      "question": "With reference to the rise of Chandragupta Maurya, consider the following statements:\n1. Greek writers refer to him as Sandrocottus.\n2. The Mudrarakshasa, a play on his rise, was composed during his own reign.\n3. Buddhist tradition describes him as belonging to the Moriya clan of kshatriyas.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Greek and Latin writers call him Sandrocottus.\nStatement 2 is incorrect: the Mudrarakshasa was written by Vishakhadatta many centuries later. (Trap: a play about his reign is not a play from his reign.)\nStatement 3 is correct: Buddhist texts call the Moriyas a kshatriya clan.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to the central government in the Arthashastra, consider the following statements:\n1. The king is advised to consult a council of ministers (mantriparishad).\n2. The mantrins were among the highest-paid officials in its salary scale.\n3. The council of ministers could overrule the king's decisions.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Arthashastra advises the king to take counsel from a mantriparishad.\nStatement 2 is correct: mantrins, along with the purohita, senapati and yuvaraja, were in the top bracket of 48,000 panas.\nStatement 3 is incorrect: the council only advised; the final decision lay with the king. (Trap: advisory, not binding.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nTerm in Mauryan sources – Meaning\n1. Sita – Income from crown (state) lands\n2. Vishti – Forced labour\n3. Pindakara – Tax on salt\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: sita was the revenue from crown lands, managed by the Sitadhyaksha.\nPair 2 is correctly matched: vishti meant forced or unpaid labour owed to the state.\nPair 3 is incorrectly matched: pindakara was a lump-sum tax assessed on villages. (Trap: salt was a separate state concern under the Lavanadhyaksha.)\nSo pairs 1 and 2 are correctly matched."
+    },
+    {
+      "question": "With reference to Megasthenes' seven classes of Indian society, consider the following statements:\n1. The philosophers were the fewest in number but the highest in honour.\n2. The soldiers formed a separate class and were maintained at the king's expense.\n3. The councillors and assessors, who held the high offices, formed a separate class.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Megasthenes says the philosophers were few in number but first in dignity.\nStatement 2 is correct: the warriors were a class paid and equipped by the state.\nStatement 3 is correct: the councillors and assessors formed the seventh class and filled the highest offices.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to Bindusara, consider the following statements:\n1. Tradition links him with the Ajivika sect.\n2. The Divyavadana records a revolt at Taxila during his reign, which Ashoka was sent to put down.\n3. He is credited with the conquest of Kalinga.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1 and 3 only"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Divyavadana mentions an Ajivika ascetic at his court, and he is thought to have favoured the sect.\nStatement 2 is correct: the Divyavadana says Ashoka was sent to deal with the revolt at Taxila.\nStatement 3 is incorrect: Kalinga was conquered by Ashoka. (Trap: Kalinga was still independent under Bindusara.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "According to Megasthenes, which of the following were among the six boards that managed the Mauryan army?\n1. Navy\n2. Transport and supplies (commissariat)\n3. Infantry\n4. Elephants\nSelect the correct answer using the code given below.",
+      "options": ["1, 2 and 3 only", "2, 3 and 4 only", "1 and 4 only", "1, 2, 3 and 4"],
+      "answer": 3,
+      "explanation": "Item 1 is correct: one board looked after the navy.\nItem 2 is correct: one board looked after transport, supplies and army servants.\nItem 3 is correct: one board looked after the infantry.\nItem 4 is correct: one board looked after the elephants. The other two looked after cavalry and chariots.\n(Trap: the navy and the transport board are easy to drop as they are not the traditional four arms of the army.)\nSo all four are correct."
+    },
+    {
+      "question": "With reference to the Kalinga war, consider the following statements:\n1. Ashoka conquered Kalinga eight years after his consecration.\n2. According to Rock Edict XIII, one hundred and fifty thousand people were deported from Kalinga.\n3. After the war, Ashoka disbanded the Mauryan army and gave Kalinga back its independence.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Rock Edict XIII dates the conquest to eight years after his consecration.\nStatement 2 is correct: the edict says 150,000 were deported and 100,000 killed.\nStatement 3 is incorrect: Kalinga stayed a Mauryan province, ruled from Tosali, and the army was not disbanded. (Trap: Ashoka gave up wars of conquest, not the army.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the administration of Pataliputra as described by Megasthenes, consider the following statements:\n1. One board looked after foreigners.\n2. One board kept a register of births and deaths.\n3. Each board had ten members.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: one board looked after foreigners, their stay and safety.\nStatement 2 is correct: one board registered births and deaths.\nStatement 3 is incorrect: each of the six boards had five members, making thirty in all. (Trap: close number.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the economy of the Mauryan period, consider the following statements:\n1. Northern Black Polished Ware is associated with this period.\n2. The Arthashastra leaves trade by merchants free of any state control.\n3. The Uttarapatha route linked the Gangetic plains with the north-west.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 and 2 only", "2 and 3 only", "3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Northern Black Polished Ware, a fine pottery, was widely used in the Mauryan period.\nStatement 2 is incorrect: the Panyadhyaksha regulated trade and prices, and the Arthashastra punishes cheating traders. (Trap: the state closely controlled trade.)\nStatement 3 is correct: the Uttarapatha ran from the Gangetic plains to Taxila and beyond.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "The Arthashastra's saptanga theory names seven elements of the state. Which one of the following is NOT among them?",
+      "options": ["Kosha (treasury)", "Purohita (royal priest)", "Durga (fort)", "Mitra (ally)"],
+      "answer": 1,
+      "explanation": "Purohita is correct as the answer: he was an important official but is not one of the seven elements.\nKosha is incorrect as the answer: the treasury is one of the seven elements.\nDurga is incorrect as the answer: the fort is one of the seven elements.\nMitra is incorrect as the answer: the ally is one of the seven elements.\nThe seven are swami (king), amatya (ministers), janapada (territory and people), durga, kosha, danda (army) and mitra. (Trap: an important official is not the same as an element of the state.)\nSo the answer is Purohita."
+    }
+  ]
+}
