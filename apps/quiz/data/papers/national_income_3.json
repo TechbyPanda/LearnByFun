@@ -7,13 +7,13 @@
     {
       "question": "What is the current base year used by the National Statistical Office (NSO) for computing India's Gross Domestic Product (GDP) at constant prices?",
       "options": [
-        "2004-05",
         "2011-12",
-        "2014-15",
-        "2017-18"
+        "2022-23",
+        "2017-18",
+        "2024"
       ],
       "answer": 1,
-      "explanation": "Option 2 is correct: Following the 2015 methodological revision by the Central Statistics Office (now NSO), the base year for India's national accounts series was shifted from 2004-05 to 2011-12.\nOption 1 is incorrect: 2004-05 was the previous base year before the 2015 revision.\nOption 3 is incorrect: 2014-15 is not the base year for GDP estimation.\nOption 4 is incorrect: 2017-18 is used for certain surveys like PLFS and CPI-Rural/Urban revisions, not the current GDP series.\nSo the correct option is 2011-12."
+      "explanation": "2022-23 is correct: on 27 February 2026 MoSPI released the new national accounts series with 2022-23 as the base year, replacing the 2011-12 series.\n2011-12 is incorrect: it was the base year of the previous series (introduced in 2015), which the 2022-23 series replaced.\n2017-18 is incorrect: it has not been used as the base year of the GDP series.\n2024 is incorrect: that is the new base year of the Consumer Price Index (CPI), not of GDP.\nSo the correct option is 2022-23."
     },
     {
       "question": "Which formula correctly converts Gross Value Added (GVA) at basic prices into Gross Domestic Product (GDP) at market prices?",

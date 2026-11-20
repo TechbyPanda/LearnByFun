@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-3",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 3)",
+  "tags": ["polity", "level-3"],
+  "subtags": ["fundamental-rights", "article-19", "article-20", "article-21", "preventive-detention"],
+  "questions": [
+    {
+      "question": "The ground 'sovereignty and integrity of India' was added to Article 19(2) as a ground for restricting free speech by the:",
+      "options": ["First Amendment Act, 1951", "Sixteenth Amendment Act, 1963", "Forty-second Amendment Act, 1976", "Forty-fourth Amendment Act, 1978"],
+      "answer": 1,
+      "explanation": "Sixteenth Amendment Act, 1963 is correct: it added 'sovereignty and integrity of India' to Article 19(2), (3) and (4).\nFirst Amendment Act, 1951 is wrong: it added 'friendly relations with foreign States', 'public order' and 'incitement to an offence'.\nForty-second Amendment Act, 1976 is wrong: it did not change Article 19(2).\nForty-fourth Amendment Act, 1978 is wrong: it deleted Article 19(1)(f), not this ground.\nSo the answer is Sixteenth Amendment Act, 1963."
+    },
+    {
+      "question": "The right to form co-operative societies was added to Article 19(1)(c) by the:",
+      "options": ["73rd Amendment Act, 1992", "74th Amendment Act, 1992", "86th Amendment Act, 2002", "97th Amendment Act, 2011"],
+      "answer": 3,
+      "explanation": "97th Amendment Act, 2011 is correct: it added 'co-operative societies' to Article 19(1)(c), inserted Article 43B and Part IXB.\n73rd Amendment Act, 1992 is wrong: it dealt with Panchayats.\n74th Amendment Act, 1992 is wrong: it dealt with Municipalities.\n86th Amendment Act, 2002 is wrong: it inserted Article 21A.\nSo the answer is 97th Amendment Act, 2011."
+    },
+    {
+      "question": "Under Article 22 as presently in force, a person cannot be held under preventive detention beyond what period without the report of an Advisory Board?",
+      "options": ["Three months", "Two months", "Six months", "One month"],
+      "answer": 0,
+      "explanation": "Three months is correct: Article 22(4) allows detention beyond three months only if an Advisory Board reports sufficient cause.\nTwo months is wrong: the 44th Amendment Act, 1978 reduced it to two months, but that provision has not been brought into force.\nSix months is wrong: no such limit exists in Article 22.\nOne month is wrong: no such limit exists in Article 22.\nSo the answer is Three months."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["A.K. Gopalan (1950) – Right to privacy", "Navtej Singh Johar (2018) – Passive euthanasia", "Olga Tellis (1985) – Right to livelihood", "K.S. Puttaswamy (2017) – Narco-analysis tests"],
+      "answer": 2,
+      "explanation": "Olga Tellis (1985) – Right to livelihood is correctly matched: the Court held that the right to livelihood is part of Article 21 (pavement dwellers case).\nA.K. Gopalan (1950) – Right to privacy is incorrectly matched: Gopalan gave a narrow reading of 'procedure established by law'.\nNavtej Singh Johar (2018) – Passive euthanasia is incorrectly matched: it dealt with Section 377 IPC; passive euthanasia was Common Cause (2018).\nK.S. Puttaswamy (2017) – Narco-analysis tests is incorrectly matched: it declared privacy a Fundamental Right; narco-analysis was Selvi (2010).\nSo the answer is Olga Tellis (1985) – Right to livelihood."
+    },
+    {
+      "question": "Under Article 358, the freedoms of Article 19 are suspended automatically when a National Emergency is proclaimed on the ground of:",
+      "options": ["Armed rebellion", "Financial instability", "War or external aggression", "Failure of constitutional machinery in a State"],
+      "answer": 2,
+      "explanation": "War or external aggression is correct: after the 44th Amendment Act, 1978, Article 358 applies only to an emergency declared on these grounds.\nArmed rebellion is wrong: an emergency on this ground does not suspend Article 19 automatically.\nFinancial instability is wrong: that is a Financial Emergency under Article 360, not covered by Article 358.\nFailure of constitutional machinery in a State is wrong: that is President's Rule under Article 356.\nSo the answer is War or external aggression."
+    },
+    {
+      "question": "Which Fundamental Rights cannot be suspended even during a National Emergency?",
+      "options": ["Articles 19 and 21", "Articles 20 and 21", "Articles 21 and 22", "Articles 14 and 21"],
+      "answer": 1,
+      "explanation": "Articles 20 and 21 is correct: the 44th Amendment Act, 1978 provided that a Presidential order under Article 359 cannot suspend the enforcement of Articles 20 and 21.\nArticles 19 and 21 is wrong: Article 19 can be suspended under Article 358.\nArticles 21 and 22 is wrong: Article 22 can be suspended under Article 359.\nArticles 14 and 21 is wrong: Article 14 can be suspended under Article 359.\nSo the answer is Articles 20 and 21."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Article 19(1)(e) – Right to reside and settle in any part of India", "Article 19(1)(d) – Right to practise any profession", "Article 19(1)(b) – Right to form associations or unions", "Article 19(1)(g) – Right to move freely throughout India"],
+      "answer": 0,
+      "explanation": "Article 19(1)(e) – Right to reside and settle in any part of India is correctly matched.\nArticle 19(1)(d) – Right to practise any profession is incorrectly matched: 19(1)(d) is freedom of movement; profession is 19(1)(g).\nArticle 19(1)(b) – Right to form associations or unions is incorrectly matched: 19(1)(b) is assembly; associations is 19(1)(c).\nArticle 19(1)(g) – Right to move freely throughout India is incorrectly matched: movement is 19(1)(d).\nSo the answer is Article 19(1)(e) – Right to reside and settle in any part of India."
+    },
+    {
+      "question": "Under Article 22, the Advisory Board that reviews preventive detention consists of persons who are, or have been, or are qualified to be appointed as Judges of:",
+      "options": ["The Supreme Court", "A District Court", "Any Tribunal", "A High Court"],
+      "answer": 3,
+      "explanation": "A High Court is correct: Article 22(4)(a) requires the Advisory Board to consist of persons qualified to be High Court Judges.\nThe Supreme Court is wrong: Article 22 refers to High Court Judges.\nA District Court is wrong: Article 22 refers to High Court Judges.\nAny Tribunal is wrong: Article 22 refers to High Court Judges.\nSo the answer is A High Court."
+    },
+    {
+      "question": "In Selvi v State of Karnataka (2010), the Supreme Court held that involuntary narco-analysis, polygraph and brain-mapping tests violate:",
+      "options": ["Article 19(1)(a)", "Article 20(3)", "Article 22(1)", "Article 21A"],
+      "answer": 1,
+      "explanation": "Article 20(3) is correct: forcing these tests amounts to testimonial compulsion, violating the protection against self-incrimination (the Court also relied on Article 21).\nArticle 19(1)(a) is wrong: the case was not decided on free speech.\nArticle 22(1) is wrong: it is the right to know grounds of arrest and to consult a lawyer.\nArticle 21A is wrong: it is the right to education.\nSo the answer is Article 20(3)."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Article 20(1) – Protection against ex post facto criminal law", "Article 20(2) – Protection against self-incrimination", "Article 20(3) – Protection against double jeopardy", "Article 22(2) – Right to consult a legal practitioner"],
+      "answer": 0,
+      "explanation": "Article 20(1) – Protection against ex post facto criminal law is correctly matched.\nArticle 20(2) – Protection against self-incrimination is incorrectly matched: 20(2) is double jeopardy.\nArticle 20(3) – Protection against double jeopardy is incorrectly matched: 20(3) is self-incrimination.\nArticle 22(2) – Right to consult a legal practitioner is incorrectly matched: that is 22(1); 22(2) is production before a magistrate within 24 hours.\nSo the answer is Article 20(1) – Protection against ex post facto criminal law."
+    }
+  ]
+}

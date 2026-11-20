@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-4",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 4)",
+  "tags": ["polity", "level-4"],
+  "subtags": ["fundamental-rights", "article-19", "article-20", "article-21", "article-22"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. The rights under Article 19 are available only to citizens of India.\n2. The protection of life and personal liberty under Article 21 is available only to citizens of India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Article 19 begins with 'All citizens shall have the right...'.\nStatement 2 is incorrect: Article 21 uses 'No person', so it protects citizens and foreigners alike.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "According to the Supreme Court, the right to strike in India is:",
+      "options": ["A Fundamental Right under Article 19(1)(c)", "A Fundamental Right under Article 21", "Not a Fundamental Right", "A Fundamental Right only for government employees"],
+      "answer": 2,
+      "explanation": "Not a Fundamental Right is correct: the Supreme Court has held that there is no Fundamental Right to strike (for example T.K. Rangarajan, 2003).\nA Fundamental Right under Article 19(1)(c) is wrong: the right to form unions does not include a right to strike.\nA Fundamental Right under Article 21 is wrong: Article 21 does not include it either.\nA Fundamental Right only for government employees is wrong: no one has it as a Fundamental Right; T.K. Rangarajan in fact concerned government employees.\nSo the answer is Not a Fundamental Right."
+    },
+    {
+      "question": "Consider the following statements:\n1. The ground 'friendly relations with foreign States' was added to Article 19(2) by the 44th Amendment Act.\n2. Article 19(1)(f), the right to property, was deleted by the 42nd Amendment Act.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: this ground was added by the First Amendment Act, 1951.\nStatement 2 is incorrect: Article 19(1)(f) was deleted by the 44th Amendment Act, 1978.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements regarding a person arrested under an ordinary law:\n1. The safeguards of Article 22(1) and 22(2) are available even to an enemy alien.\n2. The arrested person has the right to consult and be defended by a legal practitioner of his choice.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Article 22(3) says these safeguards do not apply to an enemy alien.\nStatement 2 is correct: Article 22(1) gives the right to consult and be defended by a legal practitioner of his choice.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "In which case did the Supreme Court read 'procedure established by law' in Article 21 narrowly, as any procedure laid down by a valid law?",
+      "options": ["Maneka Gandhi case", "Kesavananda Bharati case", "A.K. Gopalan case", "Minerva Mills case"],
+      "answer": 2,
+      "explanation": "A.K. Gopalan case is correct: in 1950 the Court held that Article 21 protected only against arbitrary executive action, not against a law made by the legislature.\nManeka Gandhi case is wrong: in 1978 it overruled this narrow reading.\nKesavananda Bharati case is wrong: it laid down the basic structure doctrine.\nMinerva Mills case is wrong: it dealt with limits on Parliament's amending power and the balance between Parts III and IV.\nSo the answer is A.K. Gopalan case."
+    },
+    {
+      "question": "Consider the following statements about Article 20(1):\n1. It bars a higher penalty than the one in force when the offence was committed.\n2. It also bars retrospective tax laws.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Article 20(1) says no person shall be subjected to a penalty greater than that under the law in force at the time of the offence.\nStatement 2 is incorrect: Article 20(1) applies only to criminal laws; civil or tax laws can be made retrospective.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "The law giving effect to Article 21A, the Right of Children to Free and Compulsory Education Act, was enacted in:",
+      "options": ["2002", "2009", "1986", "2012"],
+      "answer": 1,
+      "explanation": "2009 is correct: the Right of Children to Free and Compulsory Education Act was passed in 2009 and came into force in 2010.\n2002 is wrong: that is the year of the 86th Amendment that inserted Article 21A.\n1986 is wrong: that is the year of a National Policy on Education.\n2012 is wrong: the Act was only amended later; it was passed in 2009.\nSo the answer is 2009."
+    },
+    {
+      "question": "Consider the following statements:\n1. The protection against double jeopardy under Article 20(2) applies to departmental proceedings.\n2. Article 20(3) protects a person from being compelled to give his fingerprints.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Article 20(2) applies only to prosecution and punishment by a court or judicial tribunal, not to departmental proceedings.\nStatement 2 is incorrect: Article 20(3) covers only testimonial compulsion, not fingerprints or other physical evidence.\nSo neither statement is correct."
+    },
+    {
+      "question": "In which case did the Supreme Court hold that flying the national flag with respect and dignity is a part of freedom of expression under Article 19(1)(a)?",
+      "options": ["Naveen Jindal case", "Olga Tellis case", "Selvi case", "Common Cause case"],
+      "answer": 0,
+      "explanation": "Naveen Jindal case is correct: in Union of India v Naveen Jindal (2004) the Court held flag hoisting to be a form of expression under Article 19(1)(a).\nOlga Tellis case is wrong: it dealt with the right to livelihood under Article 21.\nSelvi case is wrong: it dealt with narco-analysis and Article 20(3).\nCommon Cause case is wrong: the 2018 judgment dealt with passive euthanasia and living wills.\nSo the answer is Naveen Jindal case."
+    },
+    {
+      "question": "Consider the following statements:\n1. The right to a speedy trial has been held to be part of Article 21.\n2. The right to free legal aid has been held to be part of Article 21.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Supreme Court read the right to a speedy trial into Article 21 (Hussainara Khatoon, 1979).\nStatement 2 is correct: the Court also read the right to free legal aid into Article 21 (M.H. Hoskot, 1978).\nSo both statements are correct."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-6",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 6)",
+  "tags": ["economy", "level-6"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "With reference to the Index of Industrial Production (IIP), consider the following statements:\n1. It measures changes in the volume of industrial production.\n2. It directly covers construction activity as one of its sectors.\n3. It has six categories under its use-based classification.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the IIP is a volume (quantity) index, not a value or price index.\nStatement 2 is incorrect: construction activity is not covered; the sectors are only mining, manufacturing and electricity. (Trap: 'infrastructure/construction goods' such as cement and steel appear as a use-based category, but construction work itself is not measured.)\nStatement 3 is correct: primary goods, capital goods, intermediate goods, infrastructure/construction goods, consumer durables and consumer non-durables.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "With reference to the Index of Eight Core Industries (ICI), consider the following statements:\n1. The eight core industries together account for about 40% of the weight of items included in the IIP.\n2. The ICI for a month is released before the IIP for that month.\n3. Natural gas carries a higher weight in the ICI than crude oil.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the eight core industries make up about 40.27% of the weight of items in the IIP.\nStatement 2 is correct: the ICI comes out earlier than the IIP for the same month, which is why it is watched as an early signal of IIP.\nStatement 3 is incorrect: crude oil (about 8.98%) carries more weight than natural gas (about 6.88%). (Trap: the two mining fuels are close in weight, but the order is reversed.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the Purchasing Managers' Index (PMI) in India, consider the following statements:\n1. It is a diffusion index based on a survey of purchasing managers.\n2. It is compiled by S&P Global.\n3. It measures the absolute level of industrial output in a month.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the PMI is built from survey answers of purchasing managers on whether conditions improved, stayed the same or worsened.\nStatement 2 is correct: the HSBC India PMI is compiled by S&P Global, a private agency.\nStatement 3 is incorrect: the PMI shows the direction and breadth of change from the previous month, not the level of output. (Trap: the IIP measures volume of production; the PMI does not.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Which of the following are among the eight core industries?\n1. Fertilizers\n2. Automobiles\n3. Natural gas\n4. Cement\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 3 and 4 only"],
+      "answer": 3,
+      "explanation": "Fertilizers is a core industry.\nAutomobiles is not a core industry, though it is an important part of manufacturing in the IIP. (Trap: a large industry is not automatically a 'core' industry.)\nNatural gas is a core industry.\nCement is a core industry.\nSo the answer is 1, 3 and 4 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Sensex has 30 constituent stocks and the base year 1978-79 with base value 100.\n2. The Nifty 50 has the base year 1995 with base value 1000.\n3. Both the Sensex and the Nifty 50 are calculated by the full market capitalisation method.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Sensex has 30 stocks with base 1978-79 = 100.\nStatement 2 is correct: the Nifty 50 has base 1995 = 1000.\nStatement 3 is incorrect: both use the free-float market capitalisation method, not full market capitalisation. (Trap: 'full' vs 'free-float'.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. In the IIP, mining carries a higher weight than electricity.\n2. Electricity carries a higher weight in the ICI than in the IIP.\n3. Manufacturing accounts for less than half of the weight of the IIP.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: mining carries about 14.37% and electricity about 7.99% in the IIP.\nStatement 2 is correct: electricity carries about 19.85% in the ICI but only about 7.99% in the IIP.\nStatement 3 is incorrect: manufacturing carries about 77.63%, more than three-fourths of the IIP. (Trap: 40.27% is the share of the core industries, not of manufacturing.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Stock market indices are generally regarded as leading indicators of economic activity.\n2. The PMI is generally regarded as a leading indicator of economic activity.\n3. The IIP is generally regarded as a leading indicator of economic activity.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: stock prices reflect expectations of future earnings, so they tend to move before the economy.\nStatement 2 is correct: the PMI, especially new orders, is a survey of current business conditions released early and signals turns ahead of official data.\nStatement 3 is incorrect: the IIP records production already done and comes out with a lag, so it is a coincident (even lagging) indicator. (Trap: all three track industry, but only the forward-looking ones lead.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to India VIX, consider the following statements:\n1. It is computed by the National Stock Exchange.\n2. It is based on the order book of Nifty options.\n3. It indicates the market's expectation of volatility over the near term.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: India VIX is an NSE index.\nStatement 2 is correct: it is computed from the best bid and ask prices of Nifty options.\nStatement 3 is correct: it reflects expected volatility over the next 30 days, which is why it is called the 'fear gauge'. (Trap: it measures expected volatility, not the direction of the market.)\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nCore industry – Sector of the IIP\n1. Fertilizers – Manufacturing\n2. Natural gas – Mining\n3. Refinery products – Mining\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: fertilizers are manufactured products.\nPair 2 is correctly matched: natural gas is extracted, so it falls under mining.\nPair 3 is incorrectly matched: refinery products are made by processing crude oil, so they fall under manufacturing. (Trap: crude oil is mining, but the refined products are manufacturing.)\nSo pairs 1 and 2 only are correctly matched."
+    },
+    {
+      "question": "Suppose industrial output in a month last year was abnormally low because of a lockdown. The year-on-year IIP growth rate for the same month this year is most likely to:",
+      "options": ["Be understated", "Be overstated because of a low base effect", "Be unaffected because the IIP uses a fixed base year", "Turn negative automatically"],
+      "answer": 1,
+      "explanation": "Be overstated because of a low base effect: growth is measured against a very low figure, so even a normal level of output shows a large percentage rise.\nBe understated is the opposite effect, which comes from a high base.\nBe unaffected because the IIP uses a fixed base year is wrong: the 2011-12 base year sets weights, but year-on-year growth still compares with last year's index. (Trap: 'base year' and 'base effect' are different ideas.)\nTurn negative automatically is wrong: a low base pushes growth up, not down.\nSo the answer is Be overstated because of a low base effect."
+    }
+  ]
+}

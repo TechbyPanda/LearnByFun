@@ -26,9 +26,12 @@ export const SYLLABUS: Record<string, Array<{ series: string; icon: string }>> =
   polity: [
     { series: "polity-fundamental-rights-basics-articles-12-13", icon: "📜" },
     { series: "polity-fundamental-rights-right-to-equality-articles-14-18", icon: "⚖️" },
+    { series: "polity-fundamental-rights-right-to-freedom-articles-19-22", icon: "🗽" },
+    { series: "polity-fundamental-rights-right-against-exploitation-articles-23-24", icon: "⛓️" },
   ],
   economy: [
     { series: "economy-law-of-demand-law-of-supply", icon: "📈" },
+    { series: "economy-industrial-activity-indicators-iip-ici-pmi-market", icon: "🏭" },
   ],
   history: [
     { series: "history-indus-valley-civilization", icon: "🏺" },

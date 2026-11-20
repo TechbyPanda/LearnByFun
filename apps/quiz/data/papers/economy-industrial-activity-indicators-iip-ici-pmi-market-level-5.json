@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-5",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 5)",
+  "tags": ["economy", "level-5"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "Consider the following statements about the Index of Industrial Production (IIP):\n1. The first (quick) estimate of the IIP for a month is revised in later releases.\n2. The IIP is a fixed-weight, Laspeyres-type index.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the quick estimate is released first and revised later as more complete data from reporting units come in.\nStatement 2 is correct: the IIP uses fixed base-year weights, which makes it a Laspeyres-type index.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements about the manufacturing Purchasing Managers' Index:\n1. Among its sub-indices, output carries the highest weight.\n2. The suppliers' delivery times sub-index is inverted before it is included.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: new orders carry the highest weight (30%); output carries 25%.\nStatement 2 is correct: suppliers' delivery times are inverted, because slower deliveries usually signal stronger demand.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements about the Index of Eight Core Industries (ICI):\n1. It is compiled by the National Statistics Office.\n2. Fertilizers carry the highest weight in it.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the ICI is compiled by the Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry; the NSO compiles the IIP.\nStatement 2 is incorrect: fertilizers carry the lowest weight (about 2.63%); refinery products carry the highest (about 28.04%).\nSo neither statement is correct."
+    },
+    {
+      "question": "The Nifty 50 index has a base value of:",
+      "options": ["1000", "100", "10000", "500"],
+      "answer": 0,
+      "explanation": "The Nifty 50 has a base value of 1000 (base period 1995).\n100 is the base value of the Sensex (base 1978-79); 10000 and 500 are not base values of either index.\nSo the answer is 1000."
+    },
+    {
+      "question": "Which one of the following belongs to the use-based classification of the Index of Industrial Production and not to its sectoral classification?",
+      "options": ["Capital goods", "Mining", "Manufacturing", "Electricity"],
+      "answer": 0,
+      "explanation": "Capital goods is a use-based category (with primary goods, intermediate goods, infrastructure/construction goods, consumer durables and consumer non-durables).\nMining, manufacturing and electricity are the three sectors of the sectoral classification.\nSo the answer is Capital goods."
+    },
+    {
+      "question": "Consider the following statements:\n1. A manufacturing PMI of 48 means that factory output is at 48% of its level a year ago.\n2. A manufacturing PMI of 52 means that factory output grew by 2% over the previous month.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: a PMI of 48 only means that, on balance, firms reported deterioration compared with the previous month; it is not a percentage of output.\nStatement 2 is incorrect: a PMI of 52 shows expansion over the previous month, but a diffusion index shows the direction and breadth of change, not its exact size.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements about India VIX:\n1. It is computed from the prices of Sensex options.\n2. It tends to rise during periods of sharp falls in the stock market.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: India VIX is computed by the NSE from the order book of Nifty options, not Sensex options.\nStatement 2 is correct: sharp market falls raise fear and expected volatility, so India VIX usually rises.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements about the Index of Eight Core Industries:\n1. Refinery products carry a higher weight than electricity.\n2. Steel carries a higher weight than coal.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: refinery products carry about 28.04% and electricity about 19.85%.\nStatement 2 is correct: steel carries about 17.92% and coal about 10.33%.\nSo both statements are correct."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Mining – about 77.6% weight in the IIP", "Electricity – about 14.4% weight in the IIP", "Manufacturing – about 8.0% weight in the IIP", "Cement – about 5.4% weight in the ICI"],
+      "answer": 3,
+      "explanation": "Cement – about 5.4% weight in the ICI is correct (about 5.37%).\nMining has about 14.37% weight in the IIP, not 77.6%.\nElectricity has about 7.99% weight in the IIP, not 14.4%.\nManufacturing has about 77.63% weight in the IIP, not 8.0%.\nSo the answer is Cement – about 5.4% weight in the ICI."
+    },
+    {
+      "question": "Consider the following statements:\n1. The free-float market capitalisation method leaves out shares held by promoters.\n2. SEBI is a constitutional body.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: free-float counts only shares readily available for trading, so promoter holdings, government holdings and locked-in shares are left out.\nStatement 2 is incorrect: SEBI is a statutory body set up under the SEBI Act, 1992, not a constitutional body.\nSo only statement 1 is correct."
+    }
+  ]
+}

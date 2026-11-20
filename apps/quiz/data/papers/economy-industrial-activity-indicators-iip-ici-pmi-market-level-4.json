@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-4",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 4)",
+  "tags": ["economy", "level-4"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "Consider the following statements about the Index of Industrial Production (IIP):\n1. It is compiled by the National Statistics Office, Ministry of Statistics and Programme Implementation.\n2. It is released once every quarter.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the IIP is compiled by the NSO under MoSPI.\nStatement 2 is incorrect: the IIP is released every month, not every quarter.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Electricity is one of the eight core industries.\n2. The Index of Eight Core Industries and the Index of Industrial Production currently use the same base year, 2011-12.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: electricity is one of the eight core industries, along with coal, crude oil, natural gas, refinery products, fertilizers, steel and cement.\nStatement 2 is correct: both the ICI and the IIP have the base year 2011-12.\nSo both statements are correct."
+    },
+    {
+      "question": "Which one of the following is NOT covered by the Index of Industrial Production?",
+      "options": ["Mining", "Services such as banking and trade", "Manufacturing", "Electricity generation"],
+      "answer": 1,
+      "explanation": "The IIP covers only industry: mining, manufacturing and electricity.\nServices such as banking and trade are not covered by the IIP.\nSo the answer is Services such as banking and trade."
+    },
+    {
+      "question": "Consider the following statements about the Purchasing Managers' Index (PMI):\n1. A PMI reading below 50 indicates expansion.\n2. India's PMI is compiled by the National Statistics Office.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: a reading below 50 indicates contraction; above 50 indicates expansion.\nStatement 2 is incorrect: India's PMI is compiled by S&P Global, a private agency, not by the NSO.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Sensex is calculated using the free-float market capitalisation method.\n2. The Nifty 50 is calculated using the free-float market capitalisation method.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Sensex uses the free-float market capitalisation method.\nStatement 2 is correct: the Nifty 50 also uses the free-float market capitalisation method.\nSo both statements are correct."
+    },
+    {
+      "question": "The market capitalisation of a listed company is equal to:",
+      "options": ["Share price multiplied by the number of outstanding shares", "Annual profit multiplied by the share price", "Total assets minus total liabilities", "Annual sales divided by the number of shares"],
+      "answer": 0,
+      "explanation": "Market capitalisation is the market value of a company: share price multiplied by the number of outstanding shares.\nProfit multiplied by price has no meaning, assets minus liabilities is net worth (book value), and sales divided by shares is sales per share.\nSo the answer is Share price multiplied by the number of outstanding shares."
+    },
+    {
+      "question": "Consider the following statements about India VIX:\n1. It is computed by BSE.\n2. A rise in India VIX indicates that traders expect higher volatility in the market.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: India VIX is computed by the National Stock Exchange (NSE), not BSE.\nStatement 2 is correct: a higher India VIX means traders expect larger price swings in the near term.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "The Index of Industrial Production is best described as:",
+      "options": ["A value index of industrial sales", "A price index of industrial goods", "An index of industrial employment", "A quantity (volume) index of industrial production"],
+      "answer": 3,
+      "explanation": "The IIP is a quantity (volume) index: it measures changes in the volume of industrial production against the base year.\nIt does not measure sales value, prices (that is the Wholesale Price Index) or employment.\nSo the answer is A quantity (volume) index of industrial production."
+    },
+    {
+      "question": "Consider the following statements about the Index of Industrial Production:\n1. In its sectoral classification, mining has a larger weight than electricity.\n2. Agriculture is one of its sectors.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: mining carries about 14.37% of the weight, electricity about 7.99%.\nStatement 2 is incorrect: the IIP has only three sectors (mining, manufacturing and electricity) and does not cover agriculture.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Which one of the following eight core industries belongs to the mining sector?",
+      "options": ["Cement", "Coal", "Steel", "Fertilizers"],
+      "answer": 1,
+      "explanation": "Coal is extracted from the earth, so it belongs to mining (crude oil and natural gas are the other mining items among the core industries).\nCement, steel and fertilizers are manufactured products.\nSo the answer is Coal."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-2",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 2)",
+  "tags": ["economy", "level-2"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "The National Statistics Office (NSO), which releases the Index of Industrial Production, works under which ministry?",
+      "options": ["Ministry of Finance", "Ministry of Statistics and Programme Implementation", "Ministry of Commerce and Industry", "Ministry of Home Affairs"],
+      "answer": 1,
+      "explanation": "The NSO is part of the Ministry of Statistics and Programme Implementation (MoSPI).\nThe Ministry of Commerce and Industry releases the Index of Eight Core Industries (through DPIIT), not the IIP; the Finance and Home ministries do not compile it.\nSo the answer is Ministry of Statistics and Programme Implementation."
+    },
+    {
+      "question": "Under its sectoral classification, the Index of Industrial Production is divided into which three sectors?",
+      "options": ["Agriculture, Industry and Services", "Primary, Secondary and Tertiary", "Coal, Steel and Cement", "Mining, Manufacturing and Electricity"],
+      "answer": 3,
+      "explanation": "The IIP's sectoral classification has three sectors: Mining, Manufacturing and Electricity.\nAgriculture, Industry and Services and Primary, Secondary and Tertiary are divisions of the whole economy; coal, steel and cement are core industries, not IIP sectors.\nSo the answer is Mining, Manufacturing and Electricity."
+    },
+    {
+      "question": "The Index of Industrial Production series introduced in 2017 uses which base year?",
+      "options": ["2011-12", "2004-05", "1993-94", "1980-81"],
+      "answer": 0,
+      "explanation": "The IIP series introduced in 2017 has 2011-12 as its base year, in line with the base year of GDP.\n2004-05 was the base of the earlier series, and 1993-94 and 1980-81 are older bases.\nSo the answer is 2011-12."
+    },
+    {
+      "question": "A Purchasing Managers' Index (PMI) reading of exactly 50 indicates:",
+      "options": ["A sharp expansion", "A sharp contraction", "No change compared with the previous month", "That output has halved"],
+      "answer": 2,
+      "explanation": "50 is the neutral mark of a PMI: it means no change compared with the previous month. Above 50 is expansion and below 50 is contraction.\nIt does not mean output has halved, because a PMI shows direction of change, not the level of output.\nSo the answer is No change compared with the previous month."
+    },
+    {
+      "question": "The S&P BSE Sensex is made up of how many stocks?",
+      "options": ["50", "100", "30", "500"],
+      "answer": 2,
+      "explanation": "The Sensex is made up of 30 large, actively traded companies listed on BSE.\n50 is the number of stocks in the Nifty 50; 100 and 500 are the sizes of broader indices.\nSo the answer is 30."
+    },
+    {
+      "question": "Which one of the following is NOT one of the eight core industries?",
+      "options": ["Textiles", "Cement", "Steel", "Fertilizers"],
+      "answer": 0,
+      "explanation": "The eight core industries are coal, crude oil, natural gas, refinery products, fertilizers, steel, cement and electricity.\nCement, steel and fertilizers are in the list; textiles is not.\nSo the answer is Textiles."
+    },
+    {
+      "question": "Which one of the following is the benchmark stock index of the National Stock Exchange (NSE)?",
+      "options": ["Sensex", "Index of Industrial Production", "India VIX", "Nifty 50"],
+      "answer": 3,
+      "explanation": "The Nifty 50 is the benchmark index of the NSE.\nThe Sensex belongs to BSE, the IIP is an output index compiled by the NSO, and India VIX is NSE's volatility index, not its benchmark stock index.\nSo the answer is Nifty 50."
+    },
+    {
+      "question": "The Index of Eight Core Industries (ICI) is released by:",
+      "options": ["National Statistics Office", "Office of the Economic Adviser, DPIIT", "Reserve Bank of India", "Securities and Exchange Board of India"],
+      "answer": 1,
+      "explanation": "The ICI is released by the Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry.\nThe NSO releases the IIP, not the ICI; the RBI and SEBI do not compile it.\nSo the answer is Office of the Economic Adviser, DPIIT."
+    },
+    {
+      "question": "Which of the following industrial indicators for India is compiled by a private agency rather than a government body?",
+      "options": ["Purchasing Managers' Index (PMI)", "Index of Industrial Production (IIP)", "Index of Eight Core Industries (ICI)", "Consumer Price Index (CPI)"],
+      "answer": 0,
+      "explanation": "India's PMI is compiled by S&P Global, a private agency, from a survey of purchasing managers.\nThe IIP and CPI are compiled by the NSO, and the ICI by the Office of the Economic Adviser, DPIIT; all three are official government indices.\nSo the answer is Purchasing Managers' Index (PMI)."
+    },
+    {
+      "question": "India VIX measures:",
+      "options": ["The volume of shares traded", "The value of exports", "The level of interest rates", "The expected volatility in the stock market"],
+      "answer": 3,
+      "explanation": "India VIX, computed by the NSE, measures the market's expectation of volatility in the near term.\nIt does not measure trading volume, exports or interest rates.\nSo the answer is The expected volatility in the stock market."
+    }
+  ]
+}

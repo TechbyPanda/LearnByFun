@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-7",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 7)",
+  "tags": ["economy", "level-7"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "Arrange the following core industries in decreasing order of their weight in the Index of Eight Core Industries:\n1. Steel\n2. Coal\n3. Electricity\n4. Refinery products\nSelect the correct answer using the code given below.",
+      "options": ["3-4-1-2", "4-1-3-2", "4-3-2-1", "4-3-1-2"],
+      "answer": 3,
+      "explanation": "Refinery products carry about 28.04%, electricity about 19.85%, steel about 17.92% and coal about 10.33%.\n3-4-1-2 wrongly puts electricity above refinery products. (Trap: electricity is the largest only among non-petroleum items.)\n4-1-3-2 wrongly puts steel above electricity; the two are close but electricity is higher.\n4-3-2-1 wrongly puts coal above steel.\nSo the answer is 4-3-1-2."
+    },
+    {
+      "question": "With reference to the manufacturing Purchasing Managers' Index, consider the following statements:\n1. New orders carry the highest weight among its sub-indices.\n2. Employment carries a higher weight than output.\n3. Stocks of purchases carry the lowest weight among its sub-indices.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: new orders carry 30%.\nStatement 2 is incorrect: output carries 25% and employment 20%. (Trap: close weights, order reversed.)\nStatement 3 is correct: stocks of purchases carry 10%, below suppliers' delivery times (15%).\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "With reference to the Index of Industrial Production (IIP), consider the following statements:\n1. Its sectoral classification covers only mining, manufacturing and electricity.\n2. It is compiled by the Office of the Economic Adviser, DPIIT.\n3. It measures changes in the value of industrial output at current prices.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the IIP has only these three sectors; services and agriculture are outside it. (Trap: 'only' here is true.)\nStatement 2 is incorrect: the IIP is compiled by the NSO, MoSPI; the Office of the Economic Adviser, DPIIT compiles the ICI. (Trap: a true fact attached to the wrong index.)\nStatement 3 is incorrect: the IIP is a volume index with fixed base-year weights, not a value index at current prices.\nSo only one statement is correct."
+    },
+    {
+      "question": "Which of the following are categories in the use-based classification of the Index of Industrial Production?\n1. Primary goods\n2. Intermediate goods\n3. Services\n4. Consumer non-durables\n5. Agricultural goods\nSelect the correct answer using the code given below.",
+      "options": ["1, 2 and 5 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 3, 4 and 5"],
+      "answer": 1,
+      "explanation": "Primary goods, intermediate goods and consumer non-durables are use-based categories (the others are capital goods, infrastructure/construction goods and consumer durables).\nServices is not a category: the IIP does not cover services.\nAgricultural goods is not a category: the IIP does not cover agriculture. (Trap: 'primary goods' sounds like the primary sector, but in the IIP it means items such as mining output, fuels and electricity.)\nSo the answer is 1, 2 and 4 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. India VIX is computed using the prices of Nifty options.\n2. All the constituent stocks of the Sensex are weighted by their free-float market capitalisation.\n3. SEBI is a statutory body set up under the SEBI Act, 1992.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: India VIX is computed by the NSE from the order book of Nifty options.\nStatement 2 is correct: the Sensex uses the free-float market capitalisation method for all its constituents. (Trap: 'all' here is true.)\nStatement 3 is correct: SEBI is a statutory body under the SEBI Act, 1992, not a constitutional one.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to the Index of Eight Core Industries (ICI), consider the following statements:\n1. All the eight core industries are also part of the basket of the IIP.\n2. Fertilizers carry the lowest weight in the ICI.\n3. The ICI for a month is released only after the IIP for that month.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the core industries are part of the IIP and together make up about 40.27% of the weight of its items. (Trap: 'all' here is true.)\nStatement 2 is correct: fertilizers carry about 2.63%, the lowest.\nStatement 3 is incorrect: the ICI is released before the IIP for the same month, which is why it serves as an early signal of the IIP.\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the Purchasing Managers' Index (PMI), consider the following statements:\n1. A PMI value always lies between 0 and 100.\n2. A fall in the PMI from 56 to 53 indicates that activity is still expanding, but at a slower pace.\n3. Survey responses compare conditions with the previous month, not with the same month of the previous year.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: a diffusion index adds the share of firms reporting improvement to half the share reporting no change, so it can only range from 0 to 100. (Trap: 'always' here is true.)\nStatement 2 is correct: any value above 50 is expansion; a fall from 56 to 53 means expansion has slowed, not that activity has contracted.\nStatement 3 is correct: the PMI is a month-on-month measure, unlike IIP growth, which is usually quoted year-on-year.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Stock market indices are leading indicators because they reflect expectations about future corporate earnings.\n2. The unemployment rate is generally regarded as a leading indicator of the business cycle.\n3. The manufacturing PMI for a month is released before the IIP for that month.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "3 only"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: share prices discount expected future profits, so they tend to turn before the economy does.\nStatement 2 is incorrect: unemployment is a lagging indicator; firms change hiring only after demand has changed. (Trap: leading vs lagging.)\nStatement 3 is correct: the PMI is released early in the following month, well before the IIP.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Crude oil and refinery products both fall under the mining sector of the IIP.\n2. Electricity is the only one of the eight core industries that is also a separate sector of the IIP.\n3. Fertilizers fall under the mining sector of the IIP because they are made from natural gas.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is incorrect: crude oil is mining, but refinery products are manufacturing. (Trap: same raw material, different sector.)\nStatement 2 is correct: the IIP sectors are mining, manufacturing and electricity, and electricity is the only core industry that forms a sector by itself. (Trap: 'only' here is true.)\nStatement 3 is incorrect: fertilizers are manufactured products and fall under manufacturing, whatever their raw material.\nSo only one statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. A low base in the previous year can inflate the year-on-year growth rate of the IIP.\n2. The quick estimate of the IIP is final and is not revised.\n3. The IIP does not include agricultural output.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: growth measured against an unusually low figure looks large; this is the base effect.\nStatement 2 is incorrect: the quick estimate is revised in later releases as fuller data arrive. (Trap: 'quick' means provisional, not final.)\nStatement 3 is correct: the IIP covers only mining, manufacturing and electricity.\nSo statements 1 and 3 only are correct."
+    }
+  ]
+}

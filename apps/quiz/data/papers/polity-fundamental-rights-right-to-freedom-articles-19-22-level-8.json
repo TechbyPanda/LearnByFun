@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-8",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 8)",
+  "tags": ["polity", "level-8"],
+  "subtags": ["fundamental-rights", "article-19", "article-20", "article-21", "preventive-detention"],
+  "questions": [
+    {
+      "question": "With reference to the right to form associations under Article 19(1)(c), consider the following statements:\n1. It includes the right to form co-operative societies.\n2. It includes the right to strike.\n3. It includes the negative right not to form or join an association.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the 97th Amendment Act, 2011 added co-operative societies to Article 19(1)(c).\nStatement 2 is incorrect: the Supreme Court has held there is no Fundamental Right to strike. (Trap: a union right that is not protected.)\nStatement 3 is correct: the freedom also covers the right not to join.\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nCase – Right read into Article 21\n1. Subhash Kumar v State of Bihar – Right to pollution-free water and air\n2. Unni Krishnan v State of Andhra Pradesh – Right to education up to the age of 14\n3. Parmanand Katara v Union of India – Right to emergency medical aid\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: Subhash Kumar (1991) held that the right to life includes enjoyment of pollution-free water and air.\nPair 2 is correctly matched: Unni Krishnan (1993) held that every child has a right to free education up to 14 years, which later led to Article 21A.\nPair 3 is correctly matched: Parmanand Katara (1989) held that doctors must give emergency medical aid to save life.\nSo all three pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Articles 20 and 21 remain enforceable even during a National Emergency.\nStatement-II: The 44th Amendment Act, 1978 provided that a Presidential order under Article 359 cannot suspend the right to move courts for the enforcement of Articles 20 and 21.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 0,
+      "explanation": "Statement-I is correct: Articles 20 and 21 cannot be suspended in any emergency.\nStatement-II is correct: this is the 44th Amendment change to Article 359, made after the experience of ADM Jabalpur (1976).\nStatement-II explains Statement-I: the rights stay enforceable because Article 359 cannot reach them.\nSo both are correct and Statement-II is the correct explanation for Statement-I."
+    },
+    {
+      "question": "With reference to Article 22, consider the following statements:\n1. The right to be produced before a magistrate within 24 hours is available to an enemy alien.\n2. Preventive detention can be ordered only after an offence has been committed.\n3. A person may be held under preventive detention for up to six months without an Advisory Board's opinion.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Article 22(3) excludes enemy aliens from Article 22(1) and (2).\nStatement 2 is incorrect: preventive detention is detention without trial to prevent a person from doing something in future; it is not punishment for a past offence. (Trap: punitive vs preventive.)\nStatement 3 is incorrect: the limit without an Advisory Board report is three months under Article 22(4).\nSo none of the statements is correct."
+    },
+    {
+      "question": "With reference to the freedom of speech and expression under Article 19(1)(a), consider the following statements:\n1. Freedom of the press is expressly guaranteed by Article 19(1)(a).\n2. The right to know about government activities has been held to be part of Article 19(1)(a).\n3. The right against pre-censorship of a newspaper has been held to be part of Article 19(1)(a).\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the press is not mentioned in Article 19; its freedom is implied by judicial interpretation. (Trap: 'expressly'.)\nStatement 2 is correct: the right to information has been read into Article 19(1)(a).\nStatement 3 is correct: pre-censorship of a newspaper has been held to violate Article 19(1)(a) (Brij Bhushan, 1950).\nSo only two statements are correct."
+    },
+    {
+      "question": "Which of the following rights can be claimed by a foreign national (not an enemy alien) living in India?\n1. Freedom to assemble peaceably and without arms\n2. Protection against double jeopardy\n3. Protection of life and personal liberty\n4. Protection against self-incrimination\nSelect the correct answer using the code given below.",
+      "options": ["2, 3 and 4 only", "1, 2 and 3 only", "1 and 4 only", "1, 2, 3 and 4"],
+      "answer": 0,
+      "explanation": "Item 1 is incorrect: the freedom of assembly is in Article 19, which is limited to citizens.\nItem 2 is correct: Article 20(2) covers 'any person'.\nItem 3 is correct: Article 21 covers 'any person'.\nItem 4 is correct: Article 20(3) covers 'any person accused of an offence'.\nSo items 2, 3 and 4 are correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Parliament can make a tax law with retrospective effect.\nStatement-II: Article 20(1) prohibits retrospective laws in both civil and criminal matters.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 2,
+      "explanation": "Statement-I is correct: tax laws are civil in nature and can be made retrospective.\nStatement-II is incorrect: Article 20(1) bars only ex post facto criminal laws (a new offence or a higher penalty), not civil or tax laws.\nSo Statement-I is correct but Statement-II is incorrect."
+    },
+    {
+      "question": "Consider the following pairs:\nConstitutional Amendment Act – Change made\n1. First Amendment Act, 1951 – Added 'sovereignty and integrity of India' to Article 19(2)\n2. Sixteenth Amendment Act, 1963 – Added 'friendly relations with foreign States' to Article 19(2)\n3. Eighty-sixth Amendment Act, 2002 – Inserted Article 300A\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 3,
+      "explanation": "Pair 1 is incorrectly matched: the First Amendment added 'friendly relations with foreign States'. (Trap: the two grounds swapped.)\nPair 2 is incorrectly matched: the Sixteenth Amendment added 'sovereignty and integrity of India'.\nPair 3 is incorrectly matched: Article 300A was inserted by the 44th Amendment Act, 1978; the 86th inserted Article 21A.\nSo none of the pairs is correctly matched."
+    },
+    {
+      "question": "With reference to Article 19 of the Constitution of India, consider the following statements:\n1. Restrictions on the freedoms of movement and residence can be imposed in the interests of the general public or to protect the interests of any Scheduled Tribe.\n2. The freedoms of Article 19 are suspended automatically when a National Emergency is proclaimed on the ground of armed rebellion.\n3. The freedom to acquire, hold and dispose of property is currently guaranteed by Article 19(1)(f).\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Article 19(5).\nStatement 2 is incorrect: under Article 358 (as amended in 1978), automatic suspension happens only when the emergency is on the ground of war or external aggression.\nStatement 3 is incorrect: Article 19(1)(f) was deleted by the 44th Amendment Act, 1978; property is now a legal right under Article 300A.\nSo only one statement is correct."
+    },
+    {
+      "question": "Arrange the following changes to the Right to Freedom in chronological order (earliest first):\n1. Insertion of Article 21A\n2. Deletion of Article 19(1)(f)\n3. Addition of co-operative societies to Article 19(1)(c)\n4. Addition of 'sovereignty and integrity of India' as a ground in Article 19(2)\nSelect the correct answer using the code given below.",
+      "options": ["2-4-1-3", "4-1-2-3", "4-2-1-3", "4-2-3-1"],
+      "answer": 2,
+      "explanation": "Item 4 came first: 16th Amendment Act, 1963.\nItem 2 came next: 44th Amendment Act, 1978.\nItem 1 followed: 86th Amendment Act, 2002.\nItem 3 came last: 97th Amendment Act, 2011.\nSo the correct order is 4-2-1-3."
+    }
+  ]
+}

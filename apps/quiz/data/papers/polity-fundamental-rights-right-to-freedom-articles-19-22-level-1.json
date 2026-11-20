@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-1",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 1)",
+  "tags": ["polity", "level-1"],
+  "subtags": ["fundamental-rights", "right-to-freedom", "article-19", "article-21", "article-22"],
+  "questions": [
+    {
+      "question": "Which Article of the Constitution of India guarantees the freedom of speech and expression?",
+      "options": ["Article 19", "Article 14", "Article 32", "Article 370"],
+      "answer": 0,
+      "explanation": "Article 19 is correct: Article 19(1)(a) guarantees freedom of speech and expression to citizens.\nArticle 14 is wrong: it deals with equality before law.\nArticle 32 is wrong: it is the right to constitutional remedies.\nArticle 370 is wrong: it was a temporary provision about Jammu and Kashmir.\nSo the answer is Article 19."
+    },
+    {
+      "question": "The Right to Freedom in the Constitution of India is contained in which group of Articles?",
+      "options": ["Articles 14 to 18", "Articles 23 to 24", "Articles 19 to 22", "Articles 32 to 35"],
+      "answer": 2,
+      "explanation": "Articles 19 to 22 is correct: the Right to Freedom is covered by Articles 19, 20, 21, 21A and 22.\nArticles 14 to 18 is wrong: they form the Right to Equality.\nArticles 23 to 24 is wrong: they form the Right against Exploitation.\nArticles 32 to 35 is wrong: they deal with constitutional remedies and related matters.\nSo the answer is Articles 19 to 22."
+    },
+    {
+      "question": "Which Article of the Constitution of India protects the right to life and personal liberty?",
+      "options": ["Article 19", "Article 21", "Article 25", "Article 51A"],
+      "answer": 1,
+      "explanation": "Article 21 is correct: no person shall be deprived of his life or personal liberty except according to procedure established by law.\nArticle 19 is wrong: it lists the six freedoms of citizens.\nArticle 25 is wrong: it deals with freedom of religion.\nArticle 51A is wrong: it lists the Fundamental Duties.\nSo the answer is Article 21."
+    },
+    {
+      "question": "Article 21A makes free and compulsory education a Fundamental Right for children of which age group?",
+      "options": ["Up to 3 years", "18 to 21 years", "21 to 25 years", "6 to 14 years"],
+      "answer": 3,
+      "explanation": "6 to 14 years is correct: Article 21A requires the State to provide free and compulsory education to all children of the age of six to fourteen years.\nUp to 3 years is wrong: this is early childhood, not covered by Article 21A.\n18 to 21 years is wrong: these are adults, not covered by Article 21A.\n21 to 25 years is wrong: these are adults, not covered by Article 21A.\nSo the answer is 6 to 14 years."
+    },
+    {
+      "question": "Under Article 22, a person arrested and detained in custody must be produced before the nearest magistrate within:",
+      "options": ["7 days", "24 hours", "30 days", "6 months"],
+      "answer": 1,
+      "explanation": "24 hours is correct: Article 22(2) requires production before the nearest magistrate within 24 hours of arrest, excluding the journey time.\n7 days is wrong: far longer than the limit in Article 22(2).\n30 days is wrong: far longer than the limit in Article 22(2).\n6 months is wrong: far longer than the limit in Article 22(2).\nSo the answer is 24 hours."
+    },
+    {
+      "question": "The freedoms listed in Article 19 are available to:",
+      "options": ["Citizens of India only", "Foreigners only", "Companies only", "Government servants only"],
+      "answer": 0,
+      "explanation": "Citizens of India only is correct: Article 19 begins with 'All citizens shall have the right...', so only citizens can claim it.\nForeigners only is wrong: foreigners cannot claim Article 19 at all.\nCompanies only is wrong: a company is not a citizen and cannot claim Article 19 as such.\nGovernment servants only is wrong: the rights belong to all citizens, not one group.\nSo the answer is Citizens of India only."
+    },
+    {
+      "question": "The right to property was removed from the list of Fundamental Rights by which Constitutional Amendment Act?",
+      "options": ["7th Amendment Act", "52nd Amendment Act", "73rd Amendment Act", "44th Amendment Act"],
+      "answer": 3,
+      "explanation": "44th Amendment Act is correct: the 44th Amendment Act, 1978 deleted the right to property and made it a legal right under Article 300A.\n7th Amendment Act is wrong: it (1956) reorganised the States.\n52nd Amendment Act is wrong: it (1985) added the anti-defection law.\n73rd Amendment Act is wrong: it (1992) gave constitutional status to Panchayats.\nSo the answer is 44th Amendment Act."
+    },
+    {
+      "question": "Article 19(1)(b) gives citizens the right to assemble. Such an assembly must be:",
+      "options": ["Carrying weapons", "Held only at night", "Peaceful and without arms", "Held only inside government buildings"],
+      "answer": 2,
+      "explanation": "Peaceful and without arms is correct: Article 19(1)(b) gives the right 'to assemble peaceably and without arms'.\nCarrying weapons is wrong: an armed assembly is not protected.\nHeld only at night is wrong: the Constitution sets no such time rule.\nHeld only inside government buildings is wrong: the Constitution sets no such place rule.\nSo the answer is Peaceful and without arms."
+    },
+    {
+      "question": "Which Article of the Constitution of India gives protection against arrest and detention in certain cases?",
+      "options": ["Article 22", "Article 1", "Article 51", "Article 368"],
+      "answer": 0,
+      "explanation": "Article 22 is correct: it gives safeguards to arrested persons and deals with preventive detention.\nArticle 1 is wrong: it describes India as a Union of States.\nArticle 51 is wrong: it is a Directive Principle on international peace and security.\nArticle 368 is wrong: it deals with amendment of the Constitution.\nSo the answer is Article 22."
+    },
+    {
+      "question": "Which freedom allows a citizen of India to travel freely from one State to another?",
+      "options": ["Freedom of religion", "Freedom of movement", "Right to vote", "Right against exploitation"],
+      "answer": 1,
+      "explanation": "Freedom of movement is correct: Article 19(1)(d) gives every citizen the right to move freely throughout the territory of India.\nFreedom of religion is wrong: it is about faith and worship (Articles 25-28).\nRight to vote is wrong: it is a constitutional right under Article 326, not about travel.\nRight against exploitation is wrong: it bans forced labour and child labour (Articles 23-24).\nSo the answer is Freedom of movement."
+    }
+  ]
+}

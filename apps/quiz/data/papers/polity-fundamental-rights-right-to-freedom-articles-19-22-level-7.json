@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-7",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 7)",
+  "tags": ["polity", "level-7"],
+  "subtags": ["fundamental-rights", "article-19", "article-20", "article-21", "preventive-detention"],
+  "questions": [
+    {
+      "question": "With reference to Article 21, consider the following statements:\n1. In A.K. Gopalan (1950), the Supreme Court held that the procedure for depriving personal liberty must be just, fair and reasonable.\n2. In Maneka Gandhi (1978), the Supreme Court held that Articles 14, 19 and 21 are not mutually exclusive.\n3. The expression 'due process of law' is expressly used in Article 21.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Gopalan gave the narrow reading; the 'just, fair and reasonable' test came in Maneka Gandhi. (Trap: the right principle attached to the wrong case.)\nStatement 2 is correct: Maneka Gandhi held that a law under Article 21 must also meet Articles 14 and 19.\nStatement 3 is incorrect: Article 21 uses 'procedure established by law'; Maneka Gandhi only gave it a meaning close to the American 'due process'.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "With reference to Article 20 of the Constitution of India, consider the following statements:\n1. Its protections are available only to citizens.\n2. Article 20(1) prohibits all retrospective laws.\n3. Its enforcement can be suspended by a Presidential order during a National Emergency.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Article 20 uses 'no person', so foreigners are also protected. (Trap: 'only'.)\nStatement 2 is incorrect: only ex post facto criminal laws are barred; civil and tax laws may be retrospective. (Trap: 'all'.)\nStatement 3 is incorrect: since the 44th Amendment Act, 1978, Article 359 cannot be used to suspend Articles 20 and 21.\nSo none of the statements is correct."
+    },
+    {
+      "question": "Arrange the following Supreme Court judgments on Article 21 in chronological order (earliest first):\n1. Maneka Gandhi v Union of India\n2. Olga Tellis v Bombay Municipal Corporation\n3. K.S. Puttaswamy v Union of India (right to privacy)\n4. A.K. Gopalan v State of Madras\nSelect the correct answer using the code given below.",
+      "options": ["4-1-2-3", "1-4-2-3", "4-2-1-3", "4-1-3-2"],
+      "answer": 0,
+      "explanation": "A.K. Gopalan came first, in 1950.\nManeka Gandhi followed in 1978.\nOlga Tellis was decided in 1985.\nK.S. Puttaswamy (privacy) was decided in 2017.\nSo the correct order is 4-1-2-3."
+    },
+    {
+      "question": "With reference to preventive detention in India, consider the following statements:\n1. The Constitution permits preventive detention only during a National Emergency.\n2. The Advisory Board under Article 22 must consist only of sitting High Court Judges.\n3. Unlike in most democracies, preventive detention in India is provided for in the Constitution itself, even in peacetime.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "2 only", "3 only", "2 and 3 only"],
+      "answer": 2,
+      "explanation": "Statement 1 is incorrect: Article 22 allows preventive detention in peacetime too; laws such as NSA, 1980 operate in normal times. (Trap: 'only'.)\nStatement 2 is incorrect: members may be persons who are, have been, or are qualified to be High Court Judges. (Trap: 'only sitting'.)\nStatement 3 is correct: India is among the very few democracies that provide for peacetime preventive detention in the Constitution.\nSo only statement 3 is correct."
+    },
+    {
+      "question": "With reference to Article 19(1)(g) and Article 19(6), consider the following statements:\n1. The State may prescribe professional or technical qualifications for practising any profession.\n2. The State may carry on any trade or business to the exclusion, complete or partial, of citizens.\n3. The right to practise any profession under Article 19(1)(g) can be claimed only by citizens.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Article 19(6)(i).\nStatement 2 is correct: Article 19(6)(ii) allows State monopolies.\nStatement 3 is correct: all of Article 19 is limited to citizens. (Trap: a true statement with 'only'.)\nSo all three statements are correct."
+    },
+    {
+      "question": "Which of the following are rights of a person arrested and detained under an ordinary law, as provided in Article 22?\n1. To be informed, as soon as may be, of the grounds of arrest\n2. To consult and be defended by a legal practitioner of his choice\n3. To be released on bail as a matter of right\n4. To be produced before the nearest magistrate within 24 hours, excluding journey time\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": 1,
+      "explanation": "Item 1 is correct: Article 22(1).\nItem 2 is correct: Article 22(1).\nItem 3 is incorrect: Article 22 gives no right to bail; bail is governed by ordinary criminal law. (Trap: a familiar-sounding right not in the Constitution.)\nItem 4 is correct: Article 22(2).\nSo items 1, 2 and 4 are correct."
+    },
+    {
+      "question": "With reference to the expanding scope of Article 21, consider the following statements:\n1. In Navtej Singh Johar (2018), the Supreme Court struck down Section 377 of the IPC in its entirety.\n2. The right to privacy was declared a Fundamental Right in K.S. Puttaswamy (2017) by a five-judge bench.\n3. In Common Cause (2018), the Supreme Court recognised the validity of an advance medical directive (living will).\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is incorrect: Section 377 was struck down only so far as it criminalised consensual sexual acts between adults; it continued for non-consensual acts and bestiality. (Trap: 'in its entirety'.)\nStatement 2 is incorrect: Puttaswamy was decided by a nine-judge bench. (Trap: close number.)\nStatement 3 is correct: Common Cause upheld living wills and passive euthanasia under Article 21.\nSo only one statement is correct."
+    },
+    {
+      "question": "With reference to Article 19(1)(d) and 19(1)(e), consider the following statements:\n1. The freedom of movement covers movement both between States and within a State.\n2. The right to go abroad and return is part of the freedom of movement under Article 19(1)(d).\n3. The freedom of residence covers both the right to stay temporarily and the right to settle permanently in any part of India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 19(1)(d) covers inter-state and intra-state movement.\nStatement 2 is incorrect: Article 19(1)(d) covers only movement within India; the right to go abroad is part of personal liberty under Article 21 (Maneka Gandhi). (Trap: right placed under the wrong Article.)\nStatement 3 is correct: Article 19(1)(e) has two parts, to reside (temporarily) and to settle (permanently).\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to Article 20(3), consider the following statements:\n1. It does not extend to the compulsory taking of a specimen signature.\n2. It is available only in criminal proceedings and not in civil proceedings.\n3. It protects a person against the compulsory production of blood specimens.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: specimen signatures are not testimonial compulsion.\nStatement 2 is correct: the protection applies only in criminal proceedings. (Trap: a true statement with 'only'.)\nStatement 3 is incorrect: physical evidence such as blood specimens is not covered.\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to reasonable restrictions under Article 19, consider the following statements:\n1. Restrictions on the freedom of assembly can be imposed in the interests of the sovereignty and integrity of India and public order.\n2. Restrictions on the right to form associations can be imposed in the interests of morality.\n3. Restrictions on the freedom of assembly can be imposed on the ground of defamation.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: these are the two grounds in Article 19(3).\nStatement 2 is correct: Article 19(4) allows restrictions for sovereignty and integrity of India, public order and morality.\nStatement 3 is incorrect: defamation is a ground only in Article 19(2), for speech. (Trap: a ground of one clause attached to another.)\nSo only two statements are correct."
+    }
+  ]
+}

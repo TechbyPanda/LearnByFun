@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-5",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 5)",
+  "tags": ["polity", "level-5"],
+  "subtags": ["fundamental-rights", "article-19", "article-20", "article-22", "preventive-detention"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. A person arrested under an ordinary law must be produced before the nearest magistrate within 24 hours, including the time taken for the journey.\n2. The safeguards in Article 22(1) and 22(2) apply to a person detained under a preventive detention law.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Article 22(2) gives 24 hours excluding the time of journey from the place of arrest to the court.\nStatement 2 is incorrect: Article 22(3) says these safeguards do not apply to a person detained under a preventive detention law.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements regarding the power to make preventive detention laws:\n1. Only State Legislatures can make a preventive detention law for the maintenance of public order.\n2. Parliament has exclusive power to make a preventive detention law for reasons connected with defence, foreign affairs or the security of India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: preventive detention for public order is in the Concurrent List, so both Parliament and State Legislatures can make such laws.\nStatement 2 is correct: these subjects are in the Union List, so only Parliament can legislate.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "The 44th Amendment Act, 1978 sought to reduce the maximum period of preventive detention without an Advisory Board's opinion from three months to:",
+      "options": ["Two months", "One month", "Six weeks", "Forty-five days"],
+      "answer": 0,
+      "explanation": "Two months is correct: the 44th Amendment reduced the period to two months, though this provision has not yet been brought into force, so three months still applies.\nOne month is wrong: the amendment provided two months.\nSix weeks is wrong: the amendment provided two months.\nForty-five days is wrong: the amendment provided two months.\nSo the answer is Two months."
+    },
+    {
+      "question": "Consider the following statements about a person held under preventive detention:\n1. The detaining authority may withhold facts that it considers against the public interest to disclose.\n2. The detenu must be given the earliest opportunity of making a representation against the detention order.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 22(6) allows facts against the public interest to be withheld.\nStatement 2 is correct: Article 22(5) requires the grounds to be communicated and the earliest opportunity of representation to be given.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements about Article 20(1):\n1. Its protection can be claimed against detention under a preventive detention law.\n2. It does not bar a trial under a procedure different from the one in force when the offence was committed.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Article 20(1) protects against conviction and sentence under ex post facto criminal laws; preventive detention is not a conviction, so it does not apply.\nStatement 2 is correct: Article 20(1) bars only a new offence or a higher penalty, not a change in procedure.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Reasonable restrictions on the freedom of residence under Article 19(1)(e) can be imposed to protect the interests of any Scheduled Caste.\n2. Restrictions on the freedom of movement can be imposed only in the interests of the security of India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Article 19(5) allows restrictions to protect the interests of any Scheduled Tribe, not Scheduled Caste.\nStatement 2 is incorrect: the grounds in Article 19(5) are the interests of the general public and the protection of any Scheduled Tribe.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following is NOT a ground mentioned in Article 19(2) for restricting the freedom of speech and expression?",
+      "options": ["Interests of the general public", "Contempt of court", "Incitement to an offence", "Defamation"],
+      "answer": 0,
+      "explanation": "Interests of the general public is correct: this ground appears in Article 19(5) and 19(6), not in Article 19(2).\nContempt of court is wrong: it is a ground in Article 19(2).\nIncitement to an offence is wrong: it is a ground in Article 19(2).\nDefamation is wrong: it is a ground in Article 19(2).\nSo the answer is Interests of the general public."
+    },
+    {
+      "question": "Consider the following statements:\n1. The protection against double jeopardy is available only in proceedings before a court of law or a judicial tribunal.\n2. The protection against self-incrimination extends to both oral and documentary evidence.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 20(2) does not apply to proceedings before departmental or administrative authorities.\nStatement 2 is correct: Article 20(3) covers testimonial compulsion, both oral and documentary.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements about Article 19(1)(a):\n1. Commercial advertisements are excluded from the protection of Article 19(1)(a).\n2. The freedom of speech and expression includes the right to remain silent.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Supreme Court held commercial speech to be part of Article 19(1)(a) (Tata Press, 1995).\nStatement 2 is correct: the freedom of silence is part of Article 19(1)(a) (Bijoe Emmanuel, 1986, students not singing the national anthem).\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Under Article 22, who may prescribe the maximum period for which a person may be detained under any preventive detention law?",
+      "options": ["Parliament", "The President", "The State Legislature", "The Advisory Board"],
+      "answer": 0,
+      "explanation": "Parliament is correct: Article 22(7)(b) lets Parliament prescribe by law the maximum period of detention.\nThe President is wrong: Article 22(7) gives this power to Parliament, not the executive.\nThe State Legislature is wrong: Article 22(7) names only Parliament.\nThe Advisory Board is wrong: it only reports whether there is sufficient cause for detention.\nSo the answer is Parliament."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-6",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 6)",
+  "tags": ["polity", "level-6"],
+  "subtags": ["fundamental-rights", "article-19", "article-21", "article-22", "preventive-detention"],
+  "questions": [
+    {
+      "question": "With reference to Article 19 of the Constitution of India, consider the following statements:\n1. Its rights are available to citizens but not to foreigners.\n2. A company, being a legal person, can claim its rights as such.\n3. Its rights are protected against State action and not against private individuals.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Article 19 is available only to citizens.\nStatement 2 is incorrect: a company is not a citizen and cannot claim Article 19 as such. (Trap: being a legal 'person' is enough for Articles 14 and 21, not for Article 19.)\nStatement 3 is correct: the six freedoms are protected against State action only.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to preventive detention under Article 22, consider the following statements:\n1. Detention beyond three months needs an Advisory Board report that there is sufficient cause.\n2. Parliament may prescribe the circumstances in which a person may be detained beyond three months without the Advisory Board's opinion.\n3. The reduction of this period to two months by the 44th Amendment Act is currently in force.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Article 22(4)(a).\nStatement 2 is correct: Article 22(7)(a) allows Parliament to prescribe such circumstances.\nStatement 3 is incorrect: that provision of the 44th Amendment has not been brought into force, so three months still applies. (Trap: amended text that was never notified.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Which of the following rights are available to foreigners (other than enemy aliens) as well as to citizens?\n1. Protection in respect of conviction for offences (Article 20)\n2. Protection of life and personal liberty (Article 21)\n3. Right to elementary education (Article 21A)\n4. Protection against arrest and detention in certain cases (Article 22)\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "1, 2 and 4 only", "2 and 3 only", "1, 2, 3 and 4"],
+      "answer": 3,
+      "explanation": "Item 1 is correct: Article 20 uses 'no person', so it covers foreigners.\nItem 2 is correct: Article 21 covers all persons.\nItem 3 is correct: Article 21A covers 'all children' of 6-14 years, not only citizens.\nItem 4 is correct: Article 22 covers all persons, except that 22(1)-(2) do not apply to enemy aliens. (Trap: only Articles 15, 16, 19, 29 and 30 are limited to citizens.)\nSo all four are correct."
+    },
+    {
+      "question": "With reference to Article 20, consider the following statements:\n1. Article 20(1) bars the retrospective imposition of civil liability.\n2. Article 20(2) does not bar departmental proceedings against a person already convicted by a court for the same act.\n3. Article 20(3) does not protect a person from the compulsory taking of blood samples.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Article 20(1) covers only criminal laws; civil liability can be imposed retrospectively. (Trap: civil vs criminal.)\nStatement 2 is correct: double jeopardy covers only prosecution and punishment by a court or judicial tribunal.\nStatement 3 is correct: Article 20(3) covers only testimonial compulsion, not physical evidence such as blood samples.\nSo statements 2 and 3 are correct."
+    },
+    {
+      "question": "With reference to the scope of Article 21, consider the following statements:\n1. The right to a clean and healthy environment has been held to be part of Article 21.\n2. In Common Cause (2018), the Supreme Court recognised passive euthanasia and the validity of a living will.\n3. In the same case, the Supreme Court also permitted active euthanasia.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Supreme Court has read the right to a pollution-free environment into Article 21.\nStatement 2 is correct: Common Cause v Union of India (2018) held the right to die with dignity part of Article 21 and upheld advance directives.\nStatement 3 is incorrect: active euthanasia remains illegal in India. (Trap: passive vs active.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nPreventive detention law – Year of enactment\n1. Unlawful Activities (Prevention) Act – 1967\n2. Conservation of Foreign Exchange and Prevention of Smuggling Activities Act – 1974\n3. National Security Act – 1980\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 and 2 only", "2 and 3 only", "1, 2 and 3", "1 only"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: UAPA was enacted in 1967.\nPair 2 is correctly matched: COFEPOSA was enacted in 1974.\nPair 3 is correctly matched: NSA was enacted in 1980.\nSo all three pairs are correctly matched."
+    },
+    {
+      "question": "With reference to Article 19(1)(b) and 19(1)(c), consider the following statements:\n1. The freedom of assembly includes the right to hold public meetings, demonstrations and processions.\n2. The freedom of assembly includes the right to strike.\n3. The right to form associations includes a Fundamental Right to get the association recognised.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: such gatherings are covered, if peaceful and unarmed.\nStatement 2 is incorrect: the Supreme Court has held there is no Fundamental Right to strike.\nStatement 3 is incorrect: the right to obtain recognition of an association is not a Fundamental Right. (Trap: forming an association is protected; recognition is not.)\nSo only statement 1 is correct."
+    },
+    {
+      "question": "With reference to the power to make preventive detention laws, consider the following statements:\n1. Only Parliament can make such a law for reasons connected with the security of a State.\n2. Both Parliament and State Legislatures can make such a law for the maintenance of supplies and services essential to the community.\n3. Both Parliament and State Legislatures can make such a law for the maintenance of public order.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: security of a State is in the Concurrent List, so States can also legislate. (Trap: security of India is Union List; security of a State is Concurrent List.)\nStatement 2 is correct: essential supplies and services is a Concurrent List ground.\nStatement 3 is correct: public order is a Concurrent List ground.\nSo statements 2 and 3 are correct."
+    },
+    {
+      "question": "With reference to the right to education, consider the following statements:\n1. Article 21A provides free and compulsory education to children of 6-14 years in such manner as the State may by law determine.\n2. Before 2002, free and compulsory education for children was a Directive Principle under Article 45.\n3. The 86th Amendment Act also added a Fundamental Duty on parents or guardians to provide opportunities for education to their child aged 6-14 years.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1, 2 and 3", "1 only"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: this is the text of Article 21A.\nStatement 2 is correct: Article 45 originally directed free and compulsory education up to 14 years; the 86th Amendment changed it to early childhood care for children below six.\nStatement 3 is correct: the same amendment added Article 51A(k).\nSo all three statements are correct."
+    },
+    {
+      "question": "During a National Emergency proclaimed on the ground of armed rebellion, which one of the following is correct?",
+      "options": ["Article 19 is not suspended automatically under Article 358", "Article 19 is suspended automatically under Article 358", "Enforcement of Article 21 can be suspended by a Presidential order under Article 359", "All Fundamental Rights stand suspended automatically"],
+      "answer": 0,
+      "explanation": "Article 19 is not suspended automatically under Article 358 is correct: since the 44th Amendment Act, 1978, Article 358 operates only when the emergency is declared on the ground of war or external aggression.\nArticle 19 is suspended automatically under Article 358 is wrong: this does not apply to armed rebellion. (Trap: the exception added in 1978.)\nEnforcement of Article 21 can be suspended by a Presidential order under Article 359 is wrong: Articles 20 and 21 can never be suspended.\nAll Fundamental Rights stand suspended automatically is wrong: other rights are suspended only by a Presidential order under Article 359.\nSo the answer is Article 19 is not suspended automatically under Article 358."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "polity-fundamental-rights-right-to-freedom-articles-19-22-level-2",
+  "name": "Polity – Fundamental Rights Right to Freedom & Articles 19-22 (Level 2)",
+  "tags": ["polity", "level-2"],
+  "subtags": ["fundamental-rights", "right-to-freedom", "article-19", "article-20", "article-21"],
+  "questions": [
+    {
+      "question": "How many freedoms are at present guaranteed to citizens under Article 19(1)?",
+      "options": ["Seven", "Five", "Six", "Four"],
+      "answer": 2,
+      "explanation": "Six is correct: Article 19(1) now lists six freedoms: speech and expression, assembly, association, movement, residence and profession.\nSeven is wrong: there were seven originally, but the freedom of property (Article 19(1)(f)) was deleted in 1978.\nFive is wrong: six freedoms remain.\nFour is wrong: six freedoms remain.\nSo the answer is Six."
+    },
+    {
+      "question": "Article 21A (Right to Education) was added to the Constitution by which Amendment Act?",
+      "options": ["86th Amendment Act, 2002", "42nd Amendment Act, 1976", "44th Amendment Act, 1978", "73rd Amendment Act, 1992"],
+      "answer": 0,
+      "explanation": "86th Amendment Act, 2002 is correct: it inserted Article 21A, making elementary education a Fundamental Right.\n42nd Amendment Act, 1976 is wrong: it added Fundamental Duties and changed the Preamble.\n44th Amendment Act, 1978 is wrong: it deleted the right to property from Fundamental Rights.\n73rd Amendment Act, 1992 is wrong: it dealt with Panchayati Raj.\nSo the answer is 86th Amendment Act, 2002."
+    },
+    {
+      "question": "What is the present status of the right to property in India?",
+      "options": ["A Fundamental Right under Article 19", "A Fundamental Right under Article 31", "A Directive Principle of State Policy", "A constitutional legal right under Article 300A"],
+      "answer": 3,
+      "explanation": "A constitutional legal right under Article 300A is correct: the 44th Amendment Act, 1978 removed it from Part III and placed it in Article 300A.\nA Fundamental Right under Article 19 is wrong: Article 19(1)(f) was deleted.\nA Fundamental Right under Article 31 is wrong: Article 31 was also repealed by the 44th Amendment.\nA Directive Principle of State Policy is wrong: it is a legal right, not a Directive Principle.\nSo the answer is A constitutional legal right under Article 300A."
+    },
+    {
+      "question": "Protection against double jeopardy (not being punished twice for the same offence) is provided by which Article?",
+      "options": ["Article 19", "Article 20", "Article 21", "Article 22"],
+      "answer": 1,
+      "explanation": "Article 20 is correct: Article 20(2) says no person shall be prosecuted and punished for the same offence more than once.\nArticle 19 is wrong: it lists the six freedoms of citizens.\nArticle 21 is wrong: it protects life and personal liberty.\nArticle 22 is wrong: it protects against arrest and detention.\nSo the answer is Article 20."
+    },
+    {
+      "question": "The provisions on preventive detention are contained in which Article of the Constitution of India?",
+      "options": ["Article 19", "Article 23", "Article 32", "Article 22"],
+      "answer": 3,
+      "explanation": "Article 22 is correct: Article 22(4) to 22(7) deal with preventive detention.\nArticle 19 is wrong: it lists the six freedoms.\nArticle 23 is wrong: it bans traffic in human beings and forced labour.\nArticle 32 is wrong: it is the right to constitutional remedies.\nSo the answer is Article 22."
+    },
+    {
+      "question": "'No person accused of any offence shall be compelled to be a witness against himself.' This is the:",
+      "options": ["Protection against self-incrimination", "Right to equality before law", "Right to constitutional remedies", "Freedom of conscience"],
+      "answer": 0,
+      "explanation": "Protection against self-incrimination is correct: this is the text of Article 20(3).\nRight to equality before law is wrong: it is Article 14.\nRight to constitutional remedies is wrong: it is Article 32.\nFreedom of conscience is wrong: it is part of Article 25.\nSo the answer is Protection against self-incrimination."
+    },
+    {
+      "question": "Freedom of the press in India is:",
+      "options": ["Expressly mentioned in Article 19", "Part of the freedom of religion in Article 25", "Implied in the freedom of speech and expression under Article 19(1)(a)", "Only a statutory right under a law of Parliament"],
+      "answer": 2,
+      "explanation": "Implied in the freedom of speech and expression under Article 19(1)(a) is correct: the Supreme Court has held that freedom of the press is part of Article 19(1)(a).\nExpressly mentioned in Article 19 is wrong: the word 'press' does not appear in Article 19.\nPart of the freedom of religion in Article 25 is wrong: Article 25 has nothing to do with the press.\nOnly a statutory right under a law of Parliament is wrong: it is a Fundamental Right.\nSo the answer is Implied in the freedom of speech and expression under Article 19(1)(a)."
+    },
+    {
+      "question": "In which 1978 case did the Supreme Court hold that the procedure for taking away personal liberty under Article 21 must be just, fair and reasonable?",
+      "options": ["A.K. Gopalan case", "Maneka Gandhi case", "Kesavananda Bharati case", "Golaknath case"],
+      "answer": 1,
+      "explanation": "Maneka Gandhi case is correct: in Maneka Gandhi v Union of India (1978) the Court gave Article 21 a wide meaning.\nA.K. Gopalan case is wrong: in 1950 it gave Article 21 a narrow meaning.\nKesavananda Bharati case is wrong: in 1973 it laid down the basic structure doctrine.\nGolaknath case is wrong: in 1967 it held Parliament could not amend Fundamental Rights.\nSo the answer is Maneka Gandhi case."
+    },
+    {
+      "question": "Who among the following CANNOT claim the freedom of speech and expression under Article 19?",
+      "options": ["A foreign national living in India", "An Indian citizen working as a journalist", "An Indian citizen who is a college student", "An Indian citizen who is a Member of Parliament"],
+      "answer": 0,
+      "explanation": "A foreign national living in India is correct: Article 19 is available only to citizens.\nAn Indian citizen working as a journalist is wrong: a citizen can claim Article 19.\nAn Indian citizen who is a college student is wrong: a citizen can claim Article 19.\nAn Indian citizen who is a Member of Parliament is wrong: a citizen can claim Article 19.\nSo the answer is A foreign national living in India."
+    },
+    {
+      "question": "In which case did the Supreme Court declare the right to privacy a Fundamental Right?",
+      "options": ["Navtej Singh Johar case", "K.S. Puttaswamy case", "Olga Tellis case", "Shah Bano case"],
+      "answer": 1,
+      "explanation": "K.S. Puttaswamy case is correct: in 2017 the Court held privacy to be part of Article 21 and Part III.\nNavtej Singh Johar case is wrong: in 2018 it decriminalised consensual same-sex acts between adults.\nOlga Tellis case is wrong: it linked the right to livelihood with Article 21.\nShah Bano case is wrong: it dealt with maintenance for a divorced Muslim woman.\nSo the answer is K.S. Puttaswamy case."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-3",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 3)",
+  "tags": ["economy", "level-3"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "In the Index of Industrial Production (base 2011-12), the manufacturing sector has a weight of about:",
+      "options": ["40.27%", "14.37%", "7.99%", "77.63%"],
+      "answer": 3,
+      "explanation": "Manufacturing carries about 77.63% of the weight in the IIP.\n14.37% is the weight of mining and 7.99% that of electricity; 40.27% is the combined weight of the eight core industries in the IIP.\nSo the answer is 77.63%."
+    },
+    {
+      "question": "Which one of the following has the highest weight in the Index of Eight Core Industries?",
+      "options": ["Electricity", "Refinery products", "Steel", "Coal"],
+      "answer": 1,
+      "explanation": "Refinery products have the highest weight in the ICI (about 28.04%).\nElectricity (about 19.85%) is second, steel (about 17.92%) third and coal (about 10.33%) fourth.\nSo the answer is Refinery products."
+    },
+    {
+      "question": "The S&P BSE Sensex has which base year and base value?",
+      "options": ["1995 = 1000", "1990 = 100", "1978-79 = 100", "2011-12 = 100"],
+      "answer": 2,
+      "explanation": "The Sensex has the base year 1978-79 with a base value of 100.\n1995 = 1000 is the base of the Nifty 50, and 2011-12 = 100 is the base of the IIP and ICI; 1990 = 100 is not the base of either index.\nSo the answer is 1978-79 = 100."
+    },
+    {
+      "question": "Which one of the following pairs (Index – Compiling body) is correctly matched?",
+      "options": ["Index of Eight Core Industries – Office of the Economic Adviser, DPIIT", "Index of Industrial Production – Reserve Bank of India", "HSBC India Manufacturing PMI – National Statistics Office", "India VIX – BSE"],
+      "answer": 0,
+      "explanation": "Index of Eight Core Industries – Office of the Economic Adviser, DPIIT is correct.\nThe IIP is compiled by the National Statistics Office, not the RBI.\nThe HSBC India Manufacturing PMI is compiled by S&P Global, not the NSO.\nIndia VIX is computed by the NSE, not BSE.\nSo the answer is Index of Eight Core Industries – Office of the Economic Adviser, DPIIT."
+    },
+    {
+      "question": "Which one of the following has the lowest weight in the Index of Eight Core Industries?",
+      "options": ["Cement", "Fertilizers", "Natural gas", "Crude oil"],
+      "answer": 1,
+      "explanation": "Fertilizers have the lowest weight in the ICI (about 2.63%).\nCement (about 5.37%), natural gas (about 6.88%) and crude oil (about 8.98%) all carry more weight.\nSo the answer is Fertilizers."
+    },
+    {
+      "question": "The eight core industries together account for about what share of the weight of items included in the Index of Industrial Production?",
+      "options": ["77.63%", "14.37%", "28.04%", "40.27%"],
+      "answer": 3,
+      "explanation": "The eight core industries make up about 40.27% of the weight of items in the IIP.\n77.63% is the weight of manufacturing and 14.37% that of mining in the IIP; 28.04% is the weight of refinery products within the ICI.\nSo the answer is 40.27%."
+    },
+    {
+      "question": "Which one of the following pairs (Index – Feature) is correctly matched?",
+      "options": ["Nifty 50 – Base value of 1000", "Sensex – 50 constituent stocks", "India VIX – Based on Sensex options", "Index of Industrial Production – Measures the value of services output"],
+      "answer": 0,
+      "explanation": "Nifty 50 – Base value of 1000 is correct (base period 1995).\nThe Sensex has 30 stocks, not 50.\nIndia VIX is based on Nifty options, not Sensex options.\nThe IIP measures the volume of industrial production; it does not cover services.\nSo the answer is Nifty 50 – Base value of 1000."
+    },
+    {
+      "question": "In the manufacturing Purchasing Managers' Index, which sub-index carries the highest weight?",
+      "options": ["Output", "Employment", "New orders", "Stocks of purchases"],
+      "answer": 2,
+      "explanation": "New orders carry the highest weight (30%) in the manufacturing PMI.\nOutput carries 25%, employment 20% and stocks of purchases 10% (suppliers' delivery times make up the remaining 15%).\nSo the answer is New orders."
+    },
+    {
+      "question": "Which one of the following is NOT a category in the use-based classification of the Index of Industrial Production?",
+      "options": ["Capital goods", "Agricultural goods", "Consumer durables", "Infrastructure/construction goods"],
+      "answer": 1,
+      "explanation": "The six use-based categories of the IIP are primary goods, capital goods, intermediate goods, infrastructure/construction goods, consumer durables and consumer non-durables.\nCapital goods, consumer durables and infrastructure/construction goods are in the list; agricultural goods is not, as the IIP does not cover agriculture.\nSo the answer is Agricultural goods."
+    },
+    {
+      "question": "Which one of the following pairs (Indicator – Nature) is correctly matched?",
+      "options": ["PMI – Lagging indicator", "Sensex – Lagging indicator", "Index of Industrial Production – Measure of services output", "PMI – Diffusion index"],
+      "answer": 3,
+      "explanation": "PMI – Diffusion index is correct: it shows the share of firms reporting improvement against those reporting deterioration.\nThe PMI is a leading indicator, not a lagging one.\nThe Sensex, which reflects expectations, is also a leading indicator.\nThe IIP measures industrial output, not services.\nSo the answer is PMI – Diffusion index."
+    }
+  ]
+}

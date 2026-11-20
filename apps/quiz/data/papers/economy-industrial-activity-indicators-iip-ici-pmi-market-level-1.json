@@ -1,0 +1,68 @@
+{
+  "id": "economy-industrial-activity-indicators-iip-ici-pmi-market-level-1",
+  "name": "Economy – Industrial Activity Indicators IIP, ICI, PMI & Market (Level 1)",
+  "tags": ["economy", "level-1"],
+  "subtags": ["industrial-indicators", "iip", "core-industries", "pmi", "stock-market-indices"],
+  "questions": [
+    {
+      "question": "Which organisation compiles and releases the Index of Industrial Production (IIP) in India?",
+      "options": ["Securities and Exchange Board of India", "NITI Aayog", "National Statistics Office", "Election Commission of India"],
+      "answer": 2,
+      "explanation": "The IIP is compiled and released by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation.\nSEBI regulates the securities market, NITI Aayog is a policy think tank and the Election Commission conducts elections; none of them compiles the IIP.\nSo the answer is National Statistics Office."
+    },
+    {
+      "question": "What does the abbreviation PMI stand for?",
+      "options": ["Purchasing Managers' Index", "Public Market Index", "Price Monitoring Index", "Production Measurement Index"],
+      "answer": 0,
+      "explanation": "PMI stands for Purchasing Managers' Index, a monthly survey of purchasing managers in firms.\nPublic Market Index, Price Monitoring Index and Production Measurement Index are not real indicators.\nSo the answer is Purchasing Managers' Index."
+    },
+    {
+      "question": "How often is the Index of Industrial Production (IIP) released in India?",
+      "options": ["Once in ten years", "Once in five years", "Once a year", "Every month"],
+      "answer": 3,
+      "explanation": "The IIP is a monthly indicator: the NSO releases it every month.\nIt is not a ten-yearly, five-yearly or yearly figure.\nSo the answer is Every month."
+    },
+    {
+      "question": "The Sensex is the benchmark stock index of which stock exchange?",
+      "options": ["New York Stock Exchange", "BSE (Bombay Stock Exchange)", "London Stock Exchange", "Tokyo Stock Exchange"],
+      "answer": 1,
+      "explanation": "The Sensex (Sensitive Index) is the benchmark index of BSE, Mumbai.\nThe New York, London and Tokyo exchanges are foreign exchanges with their own indices.\nSo the answer is BSE (Bombay Stock Exchange)."
+    },
+    {
+      "question": "Which body regulates the securities (stock) market in India?",
+      "options": ["Securities and Exchange Board of India (SEBI)", "Election Commission of India", "Comptroller and Auditor General of India", "Indian Space Research Organisation"],
+      "answer": 0,
+      "explanation": "SEBI is the regulator of the securities market in India, set up under the SEBI Act, 1992.\nThe Election Commission conducts elections, the CAG audits government accounts and ISRO is the space agency.\nSo the answer is Securities and Exchange Board of India (SEBI)."
+    },
+    {
+      "question": "The Nifty 50 is the benchmark index of which stock exchange?",
+      "options": ["Nasdaq", "Singapore Exchange", "National Stock Exchange of India", "London Metal Exchange"],
+      "answer": 2,
+      "explanation": "The Nifty 50 is the benchmark index of the National Stock Exchange of India (NSE).\nNasdaq and the Singapore Exchange are foreign exchanges, and the London Metal Exchange trades metals.\nSo the answer is National Stock Exchange of India."
+    },
+    {
+      "question": "A Purchasing Managers' Index (PMI) reading above 50 indicates:",
+      "options": ["Contraction compared with the previous month", "Expansion compared with the previous month", "A rise in inflation", "A fall in exports"],
+      "answer": 1,
+      "explanation": "In a PMI, 50 is the dividing line: above 50 means expansion and below 50 means contraction compared with the previous month.\nA PMI does not measure inflation or exports.\nSo the answer is Expansion compared with the previous month."
+    },
+    {
+      "question": "How many industries are covered by the Index of Core Industries (ICI) in India?",
+      "options": ["Two", "Twenty", "Hundred", "Eight"],
+      "answer": 3,
+      "explanation": "The ICI is the Index of Eight Core Industries: coal, crude oil, natural gas, refinery products, fertilizers, steel, cement and electricity.\nTwo, twenty and hundred are wrong.\nSo the answer is Eight."
+    },
+    {
+      "question": "Which sector has the largest weight in the Index of Industrial Production (IIP)?",
+      "options": ["Agriculture", "Banking", "Manufacturing", "Tourism"],
+      "answer": 2,
+      "explanation": "Manufacturing has by far the largest weight in the IIP (about 77.63%).\nAgriculture, banking and tourism are not covered by the IIP at all, as it measures only industrial output.\nSo the answer is Manufacturing."
+    },
+    {
+      "question": "India VIX is popularly known as the:",
+      "options": ["Fear gauge", "Growth meter", "Inflation index", "Rainfall index"],
+      "answer": 0,
+      "explanation": "India VIX measures the market's expected volatility, so it is called the 'fear gauge': it tends to rise when investors are nervous.\nIt is not a growth meter, an inflation index or a rainfall index.\nSo the answer is Fear gauge."
+    }
+  ]
+}
