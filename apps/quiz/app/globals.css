@@ -3531,3 +3531,135 @@ a.heat-cell:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* Doubt box under each question */
+.doubt-box {
+  display: grid;
+  gap: 6px;
+  margin-top: 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.doubt-box small {
+  font-weight: 400;
+}
+
+.doubt-box textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+}
+
+.doubt-box textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Answer review tabs on the results page */
+.answer-review {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.review-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.review-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--surface-soft);
+}
+
+.review-tabs button {
+  padding: 7px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.review-tabs button.active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
+.review-copy {
+  padding: 7px 14px;
+  font-size: 0.88rem;
+}
+
+.review-summary,
+.review-answers {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-summary li {
+  display: flex;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+
+.review-answers li {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.review-question {
+  margin: 0 0 8px;
+  white-space: pre-line;
+}
+
+.review-chosen {
+  margin: 0;
+  font-weight: 600;
+}
+
+.review-doubt {
+  margin: 8px 0 0;
+  color: var(--accent-strong);
+  font-style: italic;
+}
+
+.verdict-correct strong,
+.review-chosen.verdict-correct {
+  color: var(--correct);
+}
+
+.verdict-wrong strong,
+.review-chosen.verdict-wrong {
+  color: var(--wrong);
+}
+
+.verdict-skipped strong,
+.review-chosen.verdict-skipped {
+  color: var(--muted);
+}

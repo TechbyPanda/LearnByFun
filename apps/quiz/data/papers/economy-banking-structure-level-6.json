@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-6",
+  "name": "Economy – Banking Structure (Level 6)",
+  "tags": [
+    "economy",
+    "level-6",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "public-sector-banks",
+    "private-banks-and-licensing",
+    "differentiated-banks",
+    "foreign-ownership-of-banks"
+  ],
+  "questions": [
+    {
+      "question": "With reference to Payments Banks in India, consider the following statements:\n1. They can accept demand deposits of up to ₹2 lakh per individual customer.\n2. They are exempt from maintaining the Cash Reserve Ratio.\n3. They can distribute mutual funds and insurance products.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the limit was raised from ₹1 lakh to ₹2 lakh in 2021.\nStatement 2 is incorrect: payments banks must maintain CRR like other banks. (Trap: they cannot lend, but they are still not exempt from CRR)\nStatement 3 is correct: they can distribute simple third-party products such as mutual funds, insurance and pension products.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to Regional Rural Banks, consider the following statements:\n1. Prathama Bank, the first RRB, was sponsored by Syndicate Bank.\n2. Their priority sector lending target is 75% of adjusted net bank credit.\n3. They are regulated by the Reserve Bank of India.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Prathama Bank, Moradabad (2 October 1975) was sponsored by Syndicate Bank.\nStatement 2 is correct: the RRB target is 75%, much higher than the 40% for domestic commercial banks. (Trap: students apply the 40% figure to every bank)\nStatement 3 is correct: the RBI regulates RRBs and NABARD supervises them.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to the evolution of banking in India, consider the following statements:\n1. The Imperial Bank of India was formed by merging the three Presidency banks.\n2. The Reserve Bank of India was nationalised in 1949.\n3. The State Bank of India was created on the recommendation of the Narasimham Committee.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Banks of Bengal, Bombay and Madras merged in 1921 to form the Imperial Bank.\nStatement 2 is correct: the RBI was nationalised on 1 January 1949.\nStatement 3 is incorrect: SBI (1955) came from the All India Rural Credit Survey Committee (A.D. Gorwala). (Trap: the Narasimham Committees belong to 1991 and 1998)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Which of the following banks were merged into other public sector banks during the consolidation of 2017 to 2020?\n1. Vijaya Bank\n2. Syndicate Bank\n3. Indian Overseas Bank\n4. Andhra Bank\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 3 only",
+        "2, 3 and 4 only",
+        "1, 2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": 2,
+      "explanation": "Vijaya Bank merged into Bank of Baroda (2019).\nSyndicate Bank merged into Canara Bank (2020).\nIndian Overseas Bank was not merged and is still one of the 12 PSBs. (Trap: it is often guessed because it is a smaller PSB)\nAndhra Bank merged into Union Bank of India (2020).\nSo the answer is 1, 2 and 4."
+    },
+    {
+      "question": "With reference to the licensing norms for new universal banks in India, consider the following statements:\n1. The minimum paid-up voting equity capital is ₹1,000 crore.\n2. Large industrial houses may invest up to 10% in a bank.\n3. The bank must list its shares within six years of starting business.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the RBI raised the minimum from ₹500 crore to ₹1,000 crore in 2021.\nStatement 2 is correct: large corporate houses may invest up to 10%, though they cannot promote a bank. (Trap: the exception is about promoting, not about investing)\nStatement 3 is correct: listing is required within six years.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to Small Finance Banks, consider the following statements:\n1. They can carry out basic banking activities, including accepting deposits and lending.\n2. They are not permitted to distribute mutual fund and insurance products.\n3. They are exempt from priority sector lending requirements.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Small Finance Banks are full banks focused on small borrowers.\nStatement 2 is incorrect: like payments banks, they can distribute simple products such as mutual funds, insurance and pensions.\nStatement 3 is incorrect: they have a higher priority sector target (75%) than commercial banks. (Trap: the special rule is a stricter one, not an exemption)\nSo only statement 1 is correct."
+    },
+    {
+      "question": "With reference to IDBI Bank, consider the following statements:\n1. It is not one of the 12 public sector banks.\n2. Its privatisation requires amending the Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980.\n3. LIC acquired a controlling stake in it in 2019.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "3 only"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: since 2019 the RBI has classified it as a private sector bank.\nStatement 2 is incorrect: IDBI Bank was not nationalised under those Acts, so its sale needs no amendment to them. (Trap: that amendment is needed only to privatise a nationalised bank such as Bank of India)\nStatement 3 is correct: LIC bought 51% in 2019.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to foreign banks in India, consider the following statements:\n1. A foreign bank operating through branches is a separate company incorporated in India.\n2. The RBI's 2013 framework encourages foreign banks to operate as wholly owned subsidiaries.\n3. DBS Bank India operates as a wholly owned subsidiary.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is incorrect: a branch is part of the foreign parent, not an Indian company. (Trap: that description fits a wholly owned subsidiary)\nStatement 2 is correct: the RBI prefers this route because the subsidiary's own capital and board ring-fence Indian depositors.\nStatement 3 is correct: DBS Bank India is a wholly owned subsidiary. It took over Lakshmi Vilas Bank in 2020.\nSo statements 2 and 3 are correct."
+    },
+    {
+      "question": "Under the RBI's 2024 criteria, a Small Finance Bank seeking to become a universal bank must have a minimum net worth of:",
+      "options": [
+        "₹1,000 crore",
+        "₹500 crore",
+        "₹200 crore",
+        "₹2,000 crore"
+      ],
+      "answer": 0,
+      "explanation": "The criteria require a net worth of at least ₹1,000 crore. They also require listed shares, net profit in the last two years, gross NPA of 3% or less and net NPA of 1% or less.\n₹200 crore is the minimum capital to start a Small Finance Bank. (Trap: the entry requirement and the graduation requirement are different figures)"
+    },
+    {
+      "question": "Consider the following pairs:\nBank – Category\n1. Federal Bank – Old private sector bank\n2. Bandhan Bank – Small Finance Bank\n3. Karur Vysya Bank – Old private sector bank\nWhich of the pairs given above is/are correctly matched?",
+      "options": [
+        "1 only",
+        "2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answer": 3,
+      "explanation": "Pair 1 is correctly matched: Federal Bank existed before 1969 but was too small to be nationalised.\nPair 2 is incorrectly matched: Bandhan Bank got a universal bank licence in 2014 and moved straight from microfinance to a full bank. (Trap: its microfinance roots make it look like a Small Finance Bank)\nPair 3 is correctly matched: Karur Vysya Bank is an old private sector bank.\nSo pairs 1 and 3 are correctly matched."
+    }
+  ]
+}

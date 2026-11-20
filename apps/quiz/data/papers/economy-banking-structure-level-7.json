@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-7",
+  "name": "Economy – Banking Structure (Level 7)",
+  "tags": [
+    "economy",
+    "level-7",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "evolution-of-indian-banking",
+    "private-banks-and-licensing",
+    "regional-rural-banks",
+    "differentiated-banks"
+  ],
+  "questions": [
+    {
+      "question": "Arrange the following events in chronological order (earliest to latest):\n1. Formation of the Imperial Bank of India\n2. Nationalisation of the Reserve Bank of India\n3. Introduction of the Lead Bank Scheme\n4. Establishment of NABARD\nSelect the correct order:",
+      "options": [
+        "1-2-3-4",
+        "2-1-3-4",
+        "1-2-4-3",
+        "2-1-4-3"
+      ],
+      "answer": 0,
+      "explanation": "Imperial Bank of India: 1921.\nNationalisation of the RBI: 1 January 1949.\nLead Bank Scheme: 1969.\nNABARD: 1982.\n(Trap: the RBI was founded in 1935 but nationalised only in 1949, so it comes after the Imperial Bank)\nSo the order is 1-2-3-4."
+    },
+    {
+      "question": "With reference to Payments Banks in India, consider the following statements:\n1. They can accept only demand deposits, such as savings and current deposits.\n2. They are prohibited from issuing credit cards.\n3. They can lend to NBFCs but not to individuals.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: payments banks cannot accept time (fixed) deposits, so 'only' holds here. (Trap: not every statement with 'only' is false)\nStatement 2 is correct: a credit card is a loan, and they cannot lend.\nStatement 3 is incorrect: they cannot lend to anyone, NBFCs included.\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to Regional Rural Banks, consider the following statements:\n1. The Central Government holds 50% of their share capital.\n2. Since the 2015 amendment, they can raise capital from sources other than the Centre, the State and the sponsor bank.\n3. Their sponsor bank is always a public sector bank.\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the split is Centre 50%, sponsor bank 35%, State 15%.\nStatement 2 is correct: the RRB (Amendment) Act, 2015 allows capital from other sources, provided the Centre and the sponsor bank together keep at least 51%.\nStatement 3 is incorrect: most sponsors are PSBs, but Jammu & Kashmir Bank, a private sector bank, sponsors the RRB in Jammu and Kashmir. (Trap: 'always')\nSo only two statements are correct."
+    },
+    {
+      "question": "Which of the following are among the RBI's 2024 criteria for a Small Finance Bank to become a universal bank?\n1. Its shares are listed on a stock exchange.\n2. It has made a net profit in each of the last two financial years.\n3. Its gross NPA is 3% or less and its net NPA is 1% or less.\n4. It has a minimum net worth of ₹5,000 crore.\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2, 3 and 4 only",
+        "1, 2 and 3 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": 2,
+      "explanation": "Criterion 1 is required: the bank must be listed.\nCriterion 2 is required: it must have net profit in the last two financial years.\nCriterion 3 is required: gross NPA must be 3% or less and net NPA 1% or less.\nCriterion 4 is wrong: the minimum net worth is ₹1,000 crore, not ₹5,000 crore. (Trap: close number)\nSo the answer is 1, 2 and 3."
+    },
+    {
+      "question": "With reference to bank ownership and licensing in India, consider the following statements:\n1. Anyone acquiring 5% or more of a bank's paid-up capital needs the RBI's prior approval.\n2. Large corporate houses are barred from holding any stake in a bank.\n3. Every promoter of a new bank must set up a Non-Operative Financial Holding Company (NOFHC).\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 only",
+        "3 only"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: acquiring 5% or more of a bank needs the RBI's prior approval.\nStatement 2 is incorrect: corporate houses may invest up to 10%. They are barred only from promoting a bank. (Trap: 'any stake')\nStatement 3 is incorrect: an NOFHC is needed only where the promoter group has other group entities. (Trap: 'every')\nSo only statement 1 is correct."
+    },
+    {
+      "question": "With reference to the governance of public sector banks, consider the following statements:\n1. The Banks Board Bureau was replaced by the Financial Services Institutions Bureau in 2022.\n2. The P.J. Nayak Committee recommended bringing the government's stake in PSBs below 50%.\n3. The Indradhanush plan of 2015 was meant to revive Regional Rural Banks.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the BBB (2016) was replaced by the FSIB in 2022.\nStatement 2 is correct: the P.J. Nayak Committee (2014) recommended a government stake below 50% and a Bank Investment Company to hold it.\nStatement 3 is incorrect: Indradhanush (2015) was a seven-point plan to revive public sector banks. (Trap: a real scheme attached to the wrong kind of bank)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Payments Banks are exempt from maintaining the Cash Reserve Ratio.\n2. Small Finance Banks must keep at least 75% of their loan portfolio in loans of up to ₹25 lakh.\n3. Regional Rural Banks have the same priority sector target (40%) as domestic commercial banks.\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: payments banks must maintain CRR.\nStatement 2 is incorrect: the rule is at least 50% of the loan portfolio in loans of up to ₹25 lakh. (Trap: 75% is the SFB priority sector target, not this rule)\nStatement 3 is incorrect: the RRB target is 75% of adjusted net bank credit.\nSo none of the statements is correct."
+    },
+    {
+      "question": "Arrange the following events in chronological order (earliest to latest):\n1. Merger of SBI's associate banks and Bharatiya Mahila Bank into SBI\n2. Merger of Vijaya Bank and Dena Bank into Bank of Baroda\n3. Merger of Oriental Bank of Commerce and United Bank of India into Punjab National Bank\n4. Reclassification of IDBI Bank as a private sector bank by the RBI\nSelect the correct order:",
+      "options": [
+        "1-2-4-3",
+        "1-4-2-3",
+        "4-1-2-3",
+        "1-2-3-4"
+      ],
+      "answer": 1,
+      "explanation": "SBI merger: April 2017.\nIDBI reclassification: January 2019, after LIC bought 51%.\nBank of Baroda merger: April 2019.\nPNB merger: April 2020.\n(Trap: the IDBI change and the Bank of Baroda merger both happened in 2019, but IDBI came first)\nSo the order is 1-4-2-3."
+    },
+    {
+      "question": "Which of the following are Small Finance Banks?\n1. Ujjivan\n2. Equitas\n3. Fino\n4. Capital\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2, 3 and 4",
+        "1, 2 and 4 only"
+      ],
+      "answer": 3,
+      "explanation": "Ujjivan is a Small Finance Bank. It was earlier a microfinance NBFC.\nEquitas is a Small Finance Bank. It was also earlier a microfinance NBFC.\nFino is a Payments Bank, not a Small Finance Bank. (Trap: both are 'differentiated banks')\nCapital is a Small Finance Bank. It converted from a Local Area Bank in 2016.\nSo the answer is 1, 2 and 4."
+    },
+    {
+      "question": "With reference to foreign investment in Indian banks, consider the following statements:\n1. FDI above 49% in a private sector bank requires government approval.\n2. A foreign investor that owns 60% of a private bank automatically gets 60% of the voting rights.\n3. In a public sector bank, the voting rights of any shareholder are capped at 10%.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: up to 49% is through the automatic route, and beyond that up to 74% is through the government route.\nStatement 2 is incorrect: voting rights in a private bank are capped at 26% unless the RBI relaxes it, so owning more shares does not mean more votes. (Trap: ownership is not the same as voting power)\nStatement 3 is correct: the voting cap in PSBs is 10%.\nSo statements 1 and 3 are correct."
+    }
+  ]
+}

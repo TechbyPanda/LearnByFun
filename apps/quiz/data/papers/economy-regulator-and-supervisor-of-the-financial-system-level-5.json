@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-5",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 5)",
+  "tags": ["economy", "level-5", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "cooperative-and-rural-banks", "bank-resolution-powers", "customer-protection"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Regional Rural Banks are regulated by the RBI but supervised by NABARD.\n2. State co-operative banks are regulated by the RBI but supervised by NABARD.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the RBI makes the rules for RRBs and NABARD checks compliance.\nStatement 2 is correct: the same split applies to state and district central co-operative banks.\nSo both are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Urban co-operative banks are supervised by NABARD.\n2. Housing finance companies were regulated by the National Housing Bank before 2019.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: urban co-operative banks are supervised by the RBI, especially after the 2020 amendment to the BR Act. (Trap: 'co-operative' does not always mean NABARD)\nStatement 2 is correct: the NHB regulated HFCs until the RBI took over in 2019.\nSo 2 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Board for Financial Supervision is chaired by the Union Finance Minister.\n2. The Financial Stability and Development Council is chaired by the RBI Governor.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the BFS is chaired by the RBI Governor.\nStatement 2 is incorrect: the FSDC is chaired by the Finance Minister.\nThe two chairs have been swapped, so neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. A moratorium on a bank under Section 45 of the Banking Regulation Act is imposed by the Union Government on the RBI's application.\n2. Under the RBI's digital lending rules, loans may be disbursed through a lending service provider's pool account.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: this is how Yes Bank was placed under moratorium in March 2020.\nStatement 2 is incorrect: digital loans must flow directly between the lender's and the borrower's bank accounts, with no pool account.\nSo 1 only."
+    },
+    {
+      "question": "Which of the following is NOT regulated by the Reserve Bank of India?",
+      "options": ["Credit information companies", "Nidhi companies", "Asset reconstruction companies", "Payments banks"],
+      "answer": 1,
+      "explanation": "Nidhi companies are regulated by the Ministry of Corporate Affairs.\nCredit information companies (CICRA, 2005), ARCs (SARFAESI, 2002) and payments banks are all regulated by the RBI."
+    },
+    {
+      "question": "Consider the following statements:\n1. Filing a complaint under the RBI Integrated Ombudsman Scheme is free of cost.\n2. A customer's liability for an unauthorised electronic transaction is limited if it is reported promptly.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: RB-IOS charges no fee.\nStatement 2 is correct: RBI rules limit the customer's liability if the fraud is reported quickly.\nSo both are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Commodity derivatives markets have been regulated by SEBI since the Forward Markets Commission merged with it in 2015.\n2. Money market and interest rate derivative instruments are regulated by SEBI.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the FMC merged with SEBI in 2015.\nStatement 2 is incorrect: money market and interest rate instruments are regulated by the RBI under Section 45W of the RBI Act. (Trap: these are markets, but RBI-regulated ones)\nSo 1 only."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["On-tap licensing for universal banks – 2019", "On-tap licensing for small finance banks – 2016", "Board for Financial Supervision – 2004", "RBI Integrated Ombudsman Scheme – 2021"],
+      "answer": 3,
+      "explanation": "RB-IOS was launched in 2021: correct.\nOn-tap licensing came in 2016 for universal banks and in 2019 for small finance banks; the two years are swapped here.\nThe BFS was set up in 1994, not 2004."
+    },
+    {
+      "question": "Consider the following statements:\n1. All-India financial institutions such as EXIM Bank and SIDBI are outside the RBI's regulation.\n2. NBFCs are regulated under the RBI Act, 1934.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: AIFIs (EXIM Bank, NABARD, NHB, SIDBI and NaBFID) are regulated by the RBI.\nStatement 2 is correct: NBFCs come under Chapter III-B of the RBI Act.\nSo 2 only."
+    },
+    {
+      "question": "The RBI regulates payment system operators under which Act?",
+      "options": ["Banking Regulation Act, 1949", "FEMA, 1999", "Payment and Settlement Systems Act, 2007", "Information Technology Act, 2000"],
+      "answer": 2,
+      "explanation": "Payment system operators, including NPCI, come under the PSS Act, 2007.\nThe BR Act covers banks.\nFEMA covers foreign exchange.\nThe IT Act covers electronic records and cyber offences."
+    }
+  ]
+}

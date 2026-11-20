@@ -1,0 +1,127 @@
+{
+  "id": "economy-banking-structure-level-1",
+  "name": "Economy – Banking Structure (Level 1)",
+  "tags": [
+    "economy",
+    "level-1",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "public-sector-banks",
+    "regional-rural-banks",
+    "differentiated-banks"
+  ],
+  "questions": [
+    {
+      "question": "Which institution is the central bank of India that regulates the other banks?",
+      "options": [
+        "State Bank of India",
+        "NABARD",
+        "Reserve Bank of India",
+        "Punjab National Bank"
+      ],
+      "answer": 2,
+      "explanation": "The Reserve Bank of India is India's central bank and the regulator of banks.\nState Bank of India and Punjab National Bank are commercial banks, and NABARD is a development bank for agriculture and rural credit."
+    },
+    {
+      "question": "Which is the largest public sector bank in India?",
+      "options": [
+        "State Bank of India",
+        "Bandhan Bank",
+        "Federal Bank",
+        "Citibank"
+      ],
+      "answer": 0,
+      "explanation": "State Bank of India is the largest public sector bank.\nBandhan Bank and Federal Bank are private sector banks, and Citibank is a foreign bank."
+    },
+    {
+      "question": "In which year were 14 major commercial banks nationalised in India?",
+      "options": [
+        "1947",
+        "1991",
+        "2016",
+        "1969"
+      ],
+      "answer": 3,
+      "explanation": "14 major banks were nationalised on 19 July 1969 to take banking to villages and priority sectors.\n1947 is the year of independence, 1991 marks the economic reforms, and 2016 is the year of the Insolvency and Bankruptcy Code."
+    },
+    {
+      "question": "What is the main purpose of Regional Rural Banks?",
+      "options": [
+        "Financing foreign trade",
+        "Providing credit to rural areas, especially small farmers and rural workers",
+        "Issuing currency notes",
+        "Running the stock market"
+      ],
+      "answer": 1,
+      "explanation": "Regional Rural Banks were created to give credit to small and marginal farmers, agricultural labourers and small rural businesses.\nCurrency notes are issued by the RBI, and banks do not run the stock market."
+    },
+    {
+      "question": "Which type of bank in India is not allowed to give loans to its customers?",
+      "options": [
+        "Small Finance Bank",
+        "Payments Bank",
+        "Public Sector Bank",
+        "Regional Rural Bank"
+      ],
+      "answer": 1,
+      "explanation": "A Payments Bank can take small deposits and handle payments, but it cannot lend.\nSmall Finance Banks, public sector banks and Regional Rural Banks all give loans."
+    },
+    {
+      "question": "Who holds the majority share in a public sector bank in India?",
+      "options": [
+        "Foreign investors",
+        "Private companies",
+        "State Governments",
+        "Central Government"
+      ],
+      "answer": 3,
+      "explanation": "A bank is called a public sector bank because the Central Government holds the majority of its shares.\nForeign investors and private companies can hold only minority stakes, and State Governments do not own these banks."
+    },
+    {
+      "question": "India Post Payments Bank is owned by the Government of India through which department?",
+      "options": [
+        "Department of Posts",
+        "Department of Telecommunications",
+        "Ministry of Railways",
+        "Department of Space"
+      ],
+      "answer": 0,
+      "explanation": "India Post Payments Bank is fully owned by the Government through the Department of Posts, and it uses post offices and postmen to reach people.\nThe other departments have no role in it."
+    },
+    {
+      "question": "Which of the following is a private sector bank in India?",
+      "options": [
+        "Bank of Baroda",
+        "Canara Bank",
+        "HDFC Bank",
+        "Indian Bank"
+      ],
+      "answer": 2,
+      "explanation": "HDFC Bank is a private sector bank, one of the new private banks licensed in the 1990s.\nBank of Baroda, Canara Bank and Indian Bank are public sector banks."
+    },
+    {
+      "question": "What does a bank mainly do with the deposits it collects from people?",
+      "options": [
+        "Keeps all of it locked in its vault",
+        "Gives it to the government as tax",
+        "Uses it to print currency notes",
+        "Lends a large part of it to borrowers"
+      ],
+      "answer": 3,
+      "explanation": "A bank keeps a part of its deposits as reserves and lends a large part to borrowers, earning interest.\nBanks do not hand deposits over as tax, and only the RBI issues currency notes."
+    },
+    {
+      "question": "Small Finance Banks were created mainly to serve which group?",
+      "options": [
+        "Small businesses, small farmers and low-income households",
+        "Large industrial houses",
+        "Foreign governments",
+        "Stock market traders"
+      ],
+      "answer": 0,
+      "explanation": "Small Finance Banks were set up to give credit and savings services to small borrowers, such as small businesses, small farmers and low-income households, whom big banks often ignore.\nThe other groups are not their target."
+    }
+  ]
+}

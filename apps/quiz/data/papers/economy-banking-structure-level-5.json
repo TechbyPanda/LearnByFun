@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-5",
+  "name": "Economy – Banking Structure (Level 5)",
+  "tags": [
+    "economy",
+    "level-5",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "private-banks-and-licensing",
+    "regional-rural-banks",
+    "differentiated-banks",
+    "foreign-ownership-of-banks"
+  ],
+  "questions": [
+    {
+      "question": "With reference to Regional Rural Banks, consider the following statements:\n1. They are regulated by NABARD.\n2. The State Government holds 35% of their share capital.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: RRBs are regulated by the RBI. NABARD only supervises them.\nStatement 2 is incorrect: the State Government holds 15%. The sponsor bank holds 35%.\nSo neither statement is correct."
+    },
+    {
+      "question": "With reference to Payments Banks, consider the following statements:\n1. They must invest at least 75% of their demand deposits in government securities or treasury bills.\n2. They can keep up to 50% of their deposits with other scheduled commercial banks.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: at least 75% of demand deposits must go into SLR-eligible government securities or treasury bills.\nStatement 2 is incorrect: at most 25% can be kept as deposits with other scheduled commercial banks.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "With reference to the licensing norms for new universal banks in India, consider the following statements:\n1. Promoters must hold at least 40% of the paid-up voting equity, locked in for the first five years.\n2. Promoters must bring their shareholding down to 26% within 15 years.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: promoters must hold at least 40%, locked in for five years.\nStatement 2 is correct: the holding must come down to 26% within 15 years. The RBI accepted this in 2021 after its Internal Working Group report.\nSo both statements are correct."
+    },
+    {
+      "question": "In a private sector bank in India, the voting rights that any single shareholder can exercise are capped at:",
+      "options": [
+        "10%",
+        "26%",
+        "49%",
+        "74%"
+      ],
+      "answer": 1,
+      "explanation": "Under the Banking Regulation Act, voting rights in a private bank are capped at 26% per shareholder.\n10% is the cap in public sector banks, 74% is the FDI limit in private banks, and 49% is the automatic-route part of that limit."
+    },
+    {
+      "question": "With reference to the appointment of heads of public sector banks, consider the following statements:\n1. The Financial Services Institutions Bureau recommends names for chairmen and whole-time directors.\n2. The Reserve Bank of India appoints the chairmen of public sector banks.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the FSIB, which replaced the Banks Board Bureau in 2022, recommends the names.\nStatement 2 is incorrect: the Government appoints them, through the Appointments Committee of the Cabinet. The RBI does not.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "With reference to Small Finance Banks, consider the following statements:\n1. At least 50% of their loan portfolio must be loans of up to ₹25 lakh.\n2. They must lend 75% of their adjusted net bank credit to the priority sector.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: at least half the loan book must be loans of up to ₹25 lakh, which keeps them focused on small borrowers.\nStatement 2 is correct: the priority sector target is 75%, against 40% for domestic commercial banks.\nSo both statements are correct."
+    },
+    {
+      "question": "A Payments Bank becomes eligible to apply for conversion into a Small Finance Bank after how many years of operation?",
+      "options": [
+        "1 year",
+        "3 years",
+        "10 years",
+        "5 years"
+      ],
+      "answer": 3,
+      "explanation": "Under the on-tap Small Finance Bank guidelines (2019), a payments bank can apply after 5 years of operation.\nThe other periods are wrong."
+    },
+    {
+      "question": "Consider the following statements:\n1. The banks nationalised in 1980 were those with deposits above ₹50 crore.\n2. The Lead Bank Scheme was introduced in 1969.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: in 1980 the threshold was ₹200 crore. ₹50 crore was the threshold in 1969.\nStatement 2 is correct: under the Lead Bank Scheme (1969), one bank was made responsible for each district.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "With reference to foreign investment in Indian banks, consider the following statements:\n1. FDI of up to 49% in private sector banks is allowed through the automatic route.\n2. FDI in public sector banks is capped at 20% through the government route.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the total FDI limit in private banks is 74%, of which up to 49% is through the automatic route.\nStatement 2 is correct: FDI in PSBs is capped at 20%, through the government route.\nSo both statements are correct."
+    },
+    {
+      "question": "Under the Regional Rural Banks (Amendment) Act, 2015, which two shareholders must together hold at least 51% of an RRB's shares?",
+      "options": [
+        "Central Government and the sponsor bank",
+        "Central Government and the State Government",
+        "State Government and the sponsor bank",
+        "NABARD and the sponsor bank"
+      ],
+      "answer": 0,
+      "explanation": "The 2015 amendment lets RRBs raise capital from other sources, but the Central Government and the sponsor bank together must keep at least 51%.\nNABARD supervises RRBs but is not one of their shareholders."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-3",
+  "name": "Economy – Banking Structure (Level 3)",
+  "tags": [
+    "economy",
+    "level-3",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "evolution-of-indian-banking",
+    "public-sector-banks",
+    "regional-rural-banks",
+    "differentiated-banks"
+  ],
+  "questions": [
+    {
+      "question": "The minimum paid-up capital required to set up a Payments Bank in India is:",
+      "options": [
+        "₹100 crore",
+        "₹200 crore",
+        "₹500 crore",
+        "₹1,000 crore"
+      ],
+      "answer": 0,
+      "explanation": "A Payments Bank needs a minimum paid-up capital of ₹100 crore.\n₹200 crore is the requirement for a Small Finance Bank, and ₹1,000 crore is the requirement for a new universal bank."
+    },
+    {
+      "question": "In the issued capital of a Regional Rural Bank, the share of the sponsor bank is:",
+      "options": [
+        "50%",
+        "15%",
+        "35%",
+        "51%"
+      ],
+      "answer": 2,
+      "explanation": "The ownership split is: Central Government 50%, sponsor bank 35%, State Government 15%.\n51% is the minimum that the Centre and the sponsor bank together must hold under the 2015 amendment."
+    },
+    {
+      "question": "The 14 banks nationalised in 1969 were those with deposits above:",
+      "options": [
+        "₹20 crore",
+        "₹50 crore",
+        "₹100 crore",
+        "₹200 crore"
+      ],
+      "answer": 1,
+      "explanation": "In 1969, banks with deposits above ₹50 crore were nationalised.\n₹200 crore was the threshold for the six banks nationalised in 1980."
+    },
+    {
+      "question": "On whose recommendation was the Imperial Bank of India converted into the State Bank of India?",
+      "options": [
+        "Hilton Young Commission",
+        "Narasimham Committee",
+        "Nachiket Mor Committee",
+        "All India Rural Credit Survey Committee"
+      ],
+      "answer": 3,
+      "explanation": "The All India Rural Credit Survey Committee (A.D. Gorwala, 1954) recommended a state-led bank to push credit into rural India, which led to SBI in 1955.\nThe Hilton Young Commission recommended a central bank (the RBI), the Narasimham Committee recommended the 1991 reforms, and the Nachiket Mor Committee recommended payments banks."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": [
+        "Nachiket Mor Committee – Governance of boards of public sector banks",
+        "P.J. Nayak Committee – Payments Banks",
+        "Hilton Young Commission – Nationalisation of banks",
+        "Narasimham Committee (1991) – Entry of new private sector banks"
+      ],
+      "answer": 3,
+      "explanation": "Narasimham Committee (1991) – Entry of new private sector banks is correct. Its report led to the first new private bank licences in 1993.\nThe Nachiket Mor Committee (2013) recommended payments banks, and the P.J. Nayak Committee (2014) dealt with governance of PSB boards. The two have been swapped.\nThe Hilton Young Commission (1926) recommended setting up a central bank, not nationalisation."
+    },
+    {
+      "question": "What share of their adjusted net bank credit must Small Finance Banks lend to the priority sector?",
+      "options": [
+        "40%",
+        "75%",
+        "60%",
+        "50%"
+      ],
+      "answer": 1,
+      "explanation": "Small Finance Banks must lend 75% of adjusted net bank credit to the priority sector.\n40% is the target for domestic commercial banks. 50% is a different SFB rule: at least half the loan portfolio must be loans of up to ₹25 lakh."
+    },
+    {
+      "question": "Which body recommends the names of persons to be appointed as chairmen and whole-time directors of public sector banks?",
+      "options": [
+        "Financial Services Institutions Bureau",
+        "Banks Board Bureau",
+        "Union Public Service Commission",
+        "Reserve Bank of India"
+      ],
+      "answer": 0,
+      "explanation": "The Financial Services Institutions Bureau (FSIB), set up in 2022, recommends the names, and the Government appoints them.\nThe Banks Board Bureau (2016) did this job earlier, but the FSIB replaced it."
+    },
+    {
+      "question": "Prathama Bank, the first Regional Rural Bank, was set up at:",
+      "options": [
+        "Jaipur",
+        "Malda",
+        "Moradabad",
+        "Bhiwani"
+      ],
+      "answer": 2,
+      "explanation": "Prathama Bank was set up at Moradabad (Uttar Pradesh) on 2 October 1975, sponsored by Syndicate Bank.\nThe other places also got RRBs in the first batch, but Prathama Bank was at Moradabad."
+    },
+    {
+      "question": "The limit on foreign direct investment in public sector banks is:",
+      "options": [
+        "20%",
+        "26%",
+        "49%",
+        "74%"
+      ],
+      "answer": 0,
+      "explanation": "FDI in public sector banks is capped at 20%, through the government route.\n74% is the limit for private sector banks, 49% is the part of it allowed through the automatic route, and 26% is the voting-rights cap in private banks."
+    },
+    {
+      "question": "Which one of the following pairs of year and event is correctly matched?",
+      "options": [
+        "1949 – Creation of the State Bank of India",
+        "1921 – Formation of the Imperial Bank of India",
+        "1955 – Nationalisation of the Reserve Bank of India",
+        "1980 – Nationalisation of 14 banks"
+      ],
+      "answer": 1,
+      "explanation": "1921 – Formation of the Imperial Bank of India is correct. The three Presidency banks merged that year.\nSBI was created in 1955 and the RBI was nationalised in 1949. These two have been swapped.\nIn 1980, 6 banks were nationalised. The 14 banks were nationalised in 1969."
+    }
+  ]
+}

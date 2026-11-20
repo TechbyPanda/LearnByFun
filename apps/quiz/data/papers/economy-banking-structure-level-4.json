@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-4",
+  "name": "Economy – Banking Structure (Level 4)",
+  "tags": [
+    "economy",
+    "level-4",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "public-sector-banks",
+    "private-banks-and-licensing",
+    "regional-rural-banks",
+    "differentiated-banks"
+  ],
+  "questions": [
+    {
+      "question": "With reference to bank nationalisation in India, consider the following statements:\n1. In 1969, 14 commercial banks were nationalised.\n2. In 1980, six more banks were nationalised.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: 14 banks with deposits above ₹50 crore were nationalised on 19 July 1969.\nStatement 2 is correct: 6 banks with deposits above ₹200 crore were nationalised on 15 April 1980.\nSo both statements are correct."
+    },
+    {
+      "question": "With reference to Payments Banks in India, consider the following statements:\n1. They can issue credit cards to their customers.\n2. They can issue debit cards to their customers.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: a credit card is a form of lending, and payments banks cannot lend.\nStatement 2 is correct: payments banks can issue ATM or debit cards.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "With reference to Regional Rural Banks, consider the following statements:\n1. They are wholly owned by the Central Government.\n2. They are supervised by SEBI.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: RRBs are owned jointly by the Central Government (50%), the sponsor bank (35%) and the State Government (15%).\nStatement 2 is incorrect: RRBs are regulated by the RBI and supervised by NABARD. SEBI regulates the securities market.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which law gives the Reserve Bank of India its main powers to license, inspect and regulate banks?",
+      "options": [
+        "Banking Regulation Act, 1949",
+        "Companies Act, 2013",
+        "SARFAESI Act, 2002",
+        "Insolvency and Bankruptcy Code, 2016"
+      ],
+      "answer": 0,
+      "explanation": "The Banking Regulation Act, 1949 (first called the Banking Companies Act) gives the RBI power to license, inspect and control banks.\nThe Companies Act governs companies in general, the SARFAESI Act helps banks recover bad loans, and the IBC deals with insolvency."
+    },
+    {
+      "question": "With reference to private sector banks in India, consider the following statements:\n1. Large industrial houses can promote new universal banks.\n2. HDFC Bank was among the new private banks licensed after the 1991 reforms.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: large industrial and corporate houses can invest up to 10% in a bank but cannot promote one.\nStatement 2 is correct: HDFC Bank was among the first new private banks licensed in the 1990s, after the Narasimham Committee (1991).\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Which committee recommended the creation of Payments Banks in India?",
+      "options": [
+        "Narasimham Committee",
+        "P.J. Nayak Committee",
+        "Hilton Young Commission",
+        "Nachiket Mor Committee"
+      ],
+      "answer": 3,
+      "explanation": "The Nachiket Mor Committee (2013) on financial inclusion recommended payments banks for small savings and payments.\nThe Narasimham Committee dealt with the 1991 and 1998 reforms, the P.J. Nayak Committee with PSB governance, and the Hilton Young Commission with setting up the RBI."
+    },
+    {
+      "question": "With reference to foreign banks in India, consider the following statements:\n1. A foreign bank can operate in India through branches.\n2. A foreign bank can operate in India through a wholly owned subsidiary.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: branches are the oldest route, used by banks such as Citi and HSBC.\nStatement 2 is correct: under the RBI's 2013 framework, a foreign bank can set up an Indian company that it owns 100%.\nSo both statements are correct."
+    },
+    {
+      "question": "For regulatory purposes, the RBI classifies IDBI Bank as a:",
+      "options": [
+        "Private sector bank",
+        "Public sector bank",
+        "Regional Rural Bank",
+        "Small Finance Bank"
+      ],
+      "answer": 0,
+      "explanation": "Since LIC bought a controlling stake in 2019, the RBI has classified IDBI Bank as a private sector bank, even though the Government and LIC together own most of it.\nIt is not one of the 12 public sector banks."
+    },
+    {
+      "question": "With reference to Small Finance Banks, consider the following statements:\n1. They are not allowed to accept deposits.\n2. The minimum paid-up capital for a Small Finance Bank is ₹100 crore.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Small Finance Banks are full banks that accept deposits and give loans.\nStatement 2 is incorrect: their minimum paid-up capital is ₹200 crore. ₹100 crore is the figure for payments banks.\nSo neither statement is correct."
+    },
+    {
+      "question": "In which year was the State Bank of India formed?",
+      "options": [
+        "1949",
+        "1955",
+        "1969",
+        "1935"
+      ],
+      "answer": 1,
+      "explanation": "SBI was formed on 1 July 1955 from the Imperial Bank of India.\n1949 is when the RBI was nationalised, 1969 is the first bank nationalisation, and 1935 is when the RBI was set up."
+    }
+  ]
+}

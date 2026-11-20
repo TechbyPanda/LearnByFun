@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-3",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 3)",
+  "tags": ["economy", "level-3", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "banking-laws", "financial-regulators-in-india", "nbfc-regulation"],
+  "questions": [
+    {
+      "question": "The Board for Financial Supervision was set up in:",
+      "options": ["1991", "1993", "1996", "1994"],
+      "answer": 3,
+      "explanation": "The BFS was set up in 1994 under the RBI to focus on supervision, separate from monetary policy.\n1991 is the year of the economic reforms; 1993 and 1996 are close but wrong."
+    },
+    {
+      "question": "Credit information companies such as CIBIL are regulated under:",
+      "options": ["SARFAESI Act, 2002", "Credit Information Companies (Regulation) Act, 2005", "Payment and Settlement Systems Act, 2007", "FEMA, 1999"],
+      "answer": 1,
+      "explanation": "Credit bureaus are regulated under CICRA, 2005.\nSARFAESI covers asset reconstruction companies.\nThe PSS Act covers payment systems.\nFEMA covers foreign exchange."
+    },
+    {
+      "question": "Regulation of housing finance companies moved from the National Housing Bank to the RBI in:",
+      "options": ["2016", "2017", "2019", "2021"],
+      "answer": 2,
+      "explanation": "The transfer happened in 2019.\n2021 is the year of scale-based regulation for NBFCs; 2016 and 2017 are wrong."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Asset reconstruction companies – SARFAESI Act, 2002", "Payment systems – Banking Regulation Act, 1949", "Credit bureaus – FEMA, 1999", "NBFCs – Payment and Settlement Systems Act, 2007"],
+      "answer": 0,
+      "explanation": "ARCs are regulated under SARFAESI, 2002: correct.\nPayment systems come under the PSS Act, 2007.\nCredit bureaus come under CICRA, 2005.\nNBFCs come under the RBI Act, 1934."
+    },
+    {
+      "question": "The RBI Integrated Ombudsman Scheme was launched in:",
+      "options": ["2021", "2019", "2014", "2006"],
+      "answer": 0,
+      "explanation": "RB-IOS was launched in 2021 ('One Nation, One Ombudsman').\n2014 is the year of the RBI's Charter of Customer Rights.\n2006 is when Section 45W was added to the RBI Act.\n2019 is wrong."
+    },
+    {
+      "question": "NBFCs are regulated under which chapter of the RBI Act, 1934?",
+      "options": ["Chapter II", "Chapter III-A", "Chapter III-B", "Chapter V"],
+      "answer": 2,
+      "explanation": "NBFCs are regulated under Chapter III-B of the RBI Act.\nThe other chapters deal with other matters."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Chit funds – SEBI", "Nidhi companies – Reserve Bank of India", "Commodity derivatives – Forward Markets Commission", "Pension funds – PFRDA"],
+      "answer": 3,
+      "explanation": "Pension funds are regulated by PFRDA: correct.\nChit funds are regulated by State Governments.\nNidhi companies come under the Ministry of Corporate Affairs.\nCommodity derivatives have been regulated by SEBI since the FMC merged with it in 2015."
+    },
+    {
+      "question": "Commodity derivatives markets have been regulated by SEBI since:",
+      "options": ["2012", "2015", "2017", "2019"],
+      "answer": 1,
+      "explanation": "The Forward Markets Commission merged with SEBI in 2015.\nThe other years are wrong."
+    },
+    {
+      "question": "The RBI's scale-based regulation framework for NBFCs was introduced in:",
+      "options": ["2018", "2019", "2021", "2023"],
+      "answer": 2,
+      "explanation": "Scale-based regulation came in 2021, with four layers: base, middle, upper and top.\n2019 is when housing finance companies came under the RBI."
+    },
+    {
+      "question": "Which section of the Banking Regulation Act, 1949 lets the RBI supersede the board of directors of a bank?",
+      "options": ["Section 36ACA", "Section 35A", "Section 45", "Section 42"],
+      "answer": 0,
+      "explanation": "Section 36ACA allows supersession of a bank's board.\nSection 35A lets the RBI issue directions.\nSection 45 deals with moratorium and amalgamation.\nSection 42 (of the RBI Act) deals with CRR."
+    }
+  ]
+}

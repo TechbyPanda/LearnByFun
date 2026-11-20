@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-2",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 2)",
+  "tags": ["economy", "level-2", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "financial-regulators-in-india", "banking-laws"],
+  "questions": [
+    {
+      "question": "Mutual funds in India are regulated by:",
+      "options": ["Reserve Bank of India", "SEBI", "IRDAI", "NABARD"],
+      "answer": 1,
+      "explanation": "Mutual funds are regulated by SEBI.\nThe RBI regulates banks and NBFCs.\nIRDAI regulates insurance.\nNABARD supervises rural banks and co-operative banks."
+    },
+    {
+      "question": "The RBI mainly regulates commercial banks under which law?",
+      "options": ["Companies Act, 2013", "FEMA, 1999", "Consumer Protection Act, 2019", "Banking Regulation Act, 1949"],
+      "answer": 3,
+      "explanation": "Commercial banks are regulated under the Banking Regulation Act, 1949.\nThe Companies Act governs companies in general.\nFEMA covers foreign exchange.\nThe Consumer Protection Act protects consumers in general."
+    },
+    {
+      "question": "Which body supervises Regional Rural Banks?",
+      "options": ["NABARD", "SEBI", "SIDBI", "IRDAI"],
+      "answer": 0,
+      "explanation": "RRBs are regulated by the RBI but supervised by NABARD.\nSEBI regulates securities markets.\nSIDBI finances small industries.\nIRDAI regulates insurance."
+    },
+    {
+      "question": "Housing finance companies are now regulated by:",
+      "options": ["SEBI", "IRDAI", "Reserve Bank of India", "PFRDA"],
+      "answer": 2,
+      "explanation": "Since 2019, housing finance companies have been regulated by the RBI (earlier, by the National Housing Bank).\nSEBI, IRDAI and PFRDA regulate securities, insurance and pensions."
+    },
+    {
+      "question": "Which law governs foreign exchange transactions in India?",
+      "options": ["SARFAESI Act, 2002", "Companies Act, 2013", "Banking Regulation Act, 1949", "FEMA, 1999"],
+      "answer": 3,
+      "explanation": "FEMA, 1999 (the Foreign Exchange Management Act) governs foreign exchange.\nSARFAESI covers asset reconstruction and the recovery of secured loans.\nThe Companies Act governs companies.\nThe BR Act governs banks."
+    },
+    {
+      "question": "The Board for Financial Supervision functions under:",
+      "options": ["Ministry of Finance", "Reserve Bank of India", "SEBI", "Parliament"],
+      "answer": 1,
+      "explanation": "The Board for Financial Supervision functions under the RBI and is chaired by the RBI Governor.\nThe Ministry of Finance, SEBI and Parliament do not run it."
+    },
+    {
+      "question": "Payment systems such as UPI are regulated by:",
+      "options": ["Reserve Bank of India", "SEBI", "IRDAI", "TRAI"],
+      "answer": 0,
+      "explanation": "Payment systems are regulated by the RBI under the Payment and Settlement Systems Act, 2007.\nSEBI regulates securities.\nIRDAI regulates insurance.\nTRAI regulates telecom."
+    },
+    {
+      "question": "What does NBFC stand for?",
+      "options": ["National Bank for Financial Credit", "New Banking Finance Corporation", "Non-Banking Financial Company", "Net Banking Finance Code"],
+      "answer": 2,
+      "explanation": "NBFC stands for Non-Banking Financial Company: a company that lends or invests but is not a bank. NBFCs are regulated by the RBI.\nThe other expansions are made up."
+    },
+    {
+      "question": "Which scheme lets customers file complaints against banks and NBFCs through a single system?",
+      "options": ["Pradhan Mantri Jan Dhan Yojana", "RBI Integrated Ombudsman Scheme", "Pradhan Mantri Mudra Yojana", "Atal Pension Yojana"],
+      "answer": 1,
+      "explanation": "The RBI Integrated Ombudsman Scheme, 2021 ('One Nation, One Ombudsman') gives a single complaint system.\nJan Dhan Yojana is about bank accounts.\nMudra Yojana gives small business loans.\nAtal Pension Yojana is a pension scheme."
+    },
+    {
+      "question": "The Financial Stability and Development Council is chaired by:",
+      "options": ["Union Finance Minister", "RBI Governor", "Prime Minister", "SEBI Chairperson"],
+      "answer": 0,
+      "explanation": "The FSDC is chaired by the Union Finance Minister.\nThe RBI Governor chairs the Board for Financial Supervision, not the FSDC.\nThe Prime Minister and the SEBI Chairperson do not chair it."
+    }
+  ]
+}

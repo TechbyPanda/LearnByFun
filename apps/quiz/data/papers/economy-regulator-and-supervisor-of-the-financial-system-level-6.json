@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-6",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 6)",
+  "tags": ["economy", "level-6", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "cooperative-and-rural-banks", "banking-laws", "bank-resolution-powers", "customer-protection"],
+  "questions": [
+    {
+      "question": "With reference to banks in India, consider the following statements:\n1. Regional Rural Banks are supervised by NABARD.\n2. Urban co-operative banks are supervised by NABARD.\n3. State co-operative banks are supervised by NABARD.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: RRBs are regulated by the RBI and supervised by NABARD.\nStatement 2 is incorrect: urban co-operative banks are supervised by the RBI. (Trap: they are the exception among co-operative banks)\nStatement 3 is correct: state co-operative banks are supervised by NABARD.\nSo 1 and 3 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Board for Financial Supervision was set up in 1994.\n2. The Board for Financial Supervision is chaired by the RBI Governor.\n3. The Financial Stability and Development Council is chaired by the RBI Governor.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the BFS was set up in 1994 under the RBI.\nStatement 2 is correct: the RBI Governor chairs it.\nStatement 3 is incorrect: the FSDC is chaired by the Union Finance Minister. (Trap: the chair of a different body)\nSo 1 and 2 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. Asset reconstruction companies are regulated under the SARFAESI Act, 2002.\n2. Credit information companies are regulated under the Credit Information Companies (Regulation) Act, 2005.\n3. Payment systems are regulated under the Payment and Settlement Systems Act, 2007.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1, 2 and 3", "2 and 3 only"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: ARCs come under SARFAESI.\nStatement 2 is correct: credit bureaus come under CICRA, 2005.\nStatement 3 is correct: payment systems come under the PSS Act, 2007.\nSo all three are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Chit funds are regulated by the Reserve Bank of India.\n2. Commodity derivatives markets are regulated by the Forward Markets Commission.\n3. Nidhi companies are regulated by the Ministry of Corporate Affairs.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "2 only", "2 and 3 only", "3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: chit funds are regulated by State Governments. (Trap: they take deposits, yet the RBI does not regulate them)\nStatement 2 is incorrect: the FMC merged with SEBI in 2015, so SEBI regulates commodity derivatives.\nStatement 3 is correct.\nSo 3 only."
+    },
+    {
+      "question": "Which of the following are part of the RBI's toolkit for supervising banks?\n1. On-site inspection\n2. Off-site monitoring of returns\n3. Prompt Corrective Action\n4. Fixing GST rates\nSelect the correct answer using the code given below.",
+      "options": ["1, 2 and 3 only", "2 and 4 only", "1, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": 0,
+      "explanation": "1 is correct: on-site inspection is a core supervisory tool.\n2 is correct: off-site monitoring of returns is too.\n3 is correct: PCA is the early-warning stage of supervision.\n4 is not: GST rates are set by the GST Council.\nSo 1, 2 and 3 only."
+    },
+    {
+      "question": "With reference to NBFCs and housing finance companies, consider the following statements:\n1. Housing finance companies have been regulated by the RBI since 2019.\n2. Under scale-based regulation, NBFCs are placed in four layers.\n3. NBFCs are regulated under the Banking Regulation Act, 1949.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: regulation moved from the NHB to the RBI in 2019.\nStatement 2 is correct: the four layers are base, middle, upper and top (2021).\nStatement 3 is incorrect: NBFCs come under Chapter III-B of the RBI Act, 1934, not the BR Act. (Trap: the wrong law)\nSo 1 and 2 only."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Section 35A, Banking Regulation Act – Moratorium on a bank", "Section 45, Banking Regulation Act – Supersession of a bank's board", "Section 36ACA, Banking Regulation Act – Directions to banks", "Section 45W, RBI Act – Regulation of interest rate and money market instruments"],
+      "answer": 3,
+      "explanation": "Section 45W (added in 2006) covers interest rate and money market instruments: correct.\nSection 35A is about issuing directions.\nSection 45 is about moratorium and amalgamation.\nSection 36ACA is about superseding the board.\nThe first three options have their subjects swapped."
+    },
+    {
+      "question": "With reference to customer protection, consider the following statements:\n1. The RBI Integrated Ombudsman Scheme covers banks, NBFCs and payment system participants.\n2. A fee is charged for filing a complaint under the RBI Integrated Ombudsman Scheme.\n3. Under the RBI's digital lending rules, loans must flow directly between the lender's and the borrower's bank accounts.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: 'One Nation, One Ombudsman'.\nStatement 2 is incorrect: complaints are free.\nStatement 3 is correct: there is no pass-through through a lending service provider's account.\nSo 1 and 3 only."
+    },
+    {
+      "question": "With reference to the governance of private banks, consider the following statements:\n1. The RBI approves the appointment of CEOs of private banks.\n2. Large corporate houses are currently permitted to own banks.\n3. The RBI sets limits on promoter shareholding in private banks.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: CEO and director appointments need RBI approval.\nStatement 2 is incorrect: large corporate houses are not allowed to own banks, because of conflict-of-interest concerns.\nStatement 3 is correct: the RBI caps promoter shareholding.\nSo 1 and 3 only."
+    },
+    {
+      "question": "Which one of the following banks has been identified by the RBI as a Domestic Systemically Important Bank?",
+      "options": ["ICICI Bank", "Axis Bank", "Kotak Mahindra Bank", "Punjab National Bank"],
+      "answer": 0,
+      "explanation": "ICICI Bank is a D-SIB, along with SBI and HDFC Bank.\nAxis Bank, Kotak Mahindra Bank and PNB are large banks but not D-SIBs. (Trap: being large does not make a bank a D-SIB)"
+    }
+  ]
+}

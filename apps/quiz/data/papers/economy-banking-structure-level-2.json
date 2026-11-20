@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-2",
+  "name": "Economy – Banking Structure (Level 2)",
+  "tags": [
+    "economy",
+    "level-2",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "evolution-of-indian-banking",
+    "public-sector-banks",
+    "regional-rural-banks",
+    "differentiated-banks"
+  ],
+  "questions": [
+    {
+      "question": "In which year was the Reserve Bank of India established?",
+      "options": [
+        "1921",
+        "1935",
+        "1949",
+        "1955"
+      ],
+      "answer": 1,
+      "explanation": "The RBI started work on 1 April 1935 under the RBI Act, 1934.\n1921 is when the Imperial Bank of India was formed, 1949 is when the RBI was nationalised, and 1955 is when SBI was created."
+    },
+    {
+      "question": "The State Bank of India was formed in 1955 by converting which bank?",
+      "options": [
+        "Bank of Bombay",
+        "Allahabad Bank",
+        "Punjab National Bank",
+        "Imperial Bank of India"
+      ],
+      "answer": 3,
+      "explanation": "The Imperial Bank of India became the State Bank of India on 1 July 1955.\nThe Bank of Bombay had already merged into the Imperial Bank in 1921, and Allahabad Bank and Punjab National Bank stayed separate banks."
+    },
+    {
+      "question": "How many more banks were nationalised in 1980?",
+      "options": [
+        "Six",
+        "Fourteen",
+        "Two",
+        "Twenty"
+      ],
+      "answer": 0,
+      "explanation": "Six more banks were nationalised on 15 April 1980.\nFourteen is the number nationalised in 1969, and twenty is the total of both rounds."
+    },
+    {
+      "question": "In which year were Regional Rural Banks first set up?",
+      "options": [
+        "1969",
+        "1982",
+        "1975",
+        "1991"
+      ],
+      "answer": 2,
+      "explanation": "The first Regional Rural Banks were set up on 2 October 1975, and the RRB Act followed in 1976.\n1969 is the first bank nationalisation, 1982 is when NABARD was set up, and 1991 is the start of the reforms."
+    },
+    {
+      "question": "Which body supervises Regional Rural Banks?",
+      "options": [
+        "SEBI",
+        "Ministry of Rural Development",
+        "NABARD",
+        "State Bank of India"
+      ],
+      "answer": 2,
+      "explanation": "NABARD supervises Regional Rural Banks, while the RBI regulates them.\nSEBI regulates the securities market, and the other two have no supervisory role."
+    },
+    {
+      "question": "What is the maximum balance an individual customer can hold in a Payments Bank account at the end of the day?",
+      "options": [
+        "₹2 lakh",
+        "₹50,000",
+        "₹10 lakh",
+        "There is no limit"
+      ],
+      "answer": 0,
+      "explanation": "The limit is ₹2 lakh per customer. It was raised from ₹1 lakh in 2021.\nThe other figures are wrong, and there is a limit because payments banks are meant for small savers."
+    },
+    {
+      "question": "Which of the following is an example of a Payments Bank?",
+      "options": [
+        "AU Small Finance Bank",
+        "HDFC Bank",
+        "Canara Bank",
+        "India Post Payments Bank"
+      ],
+      "answer": 3,
+      "explanation": "India Post Payments Bank is a payments bank.\nAU Small Finance Bank is a small finance bank, HDFC Bank is a private bank and Canara Bank is a public sector bank."
+    },
+    {
+      "question": "How many public sector banks has India had since the mergers completed in 2020?",
+      "options": [
+        "27",
+        "12",
+        "19",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "After the mergers of 2017 to 2020, the number of public sector banks fell from 27 to 12.\n27 is the number before the mergers."
+    },
+    {
+      "question": "In which year was NABARD set up to provide credit for agriculture and rural development?",
+      "options": [
+        "1982",
+        "1969",
+        "1935",
+        "2005"
+      ],
+      "answer": 0,
+      "explanation": "NABARD was set up in 1982 as the apex bank for agriculture and rural credit.\n1969 is the first bank nationalisation and 1935 is the founding of the RBI."
+    },
+    {
+      "question": "The nationalisation of 14 banks in 1969 took place under which Prime Minister?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Lal Bahadur Shastri",
+        "Morarji Desai",
+        "Indira Gandhi"
+      ],
+      "answer": 3,
+      "explanation": "The 14 banks were nationalised in July 1969 under Prime Minister Indira Gandhi.\nNehru and Shastri had died before 1969, and Morarji Desai became Prime Minister in 1977."
+    }
+  ]
+}

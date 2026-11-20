@@ -50,6 +50,8 @@ export default function Quiz({
   const [answers, setAnswers] = useState<Array<number | null>>(() =>
     allQuestions.map(() => null),
   );
+  // The student's doubt per question in this round. Kept only in memory, never saved.
+  const [doubts, setDoubts] = useState<string[]>(() => allQuestions.map(() => ""));
   // Game state for this attempt.
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
@@ -72,6 +74,7 @@ export default function Quiz({
     setIndex(0);
     setTimerOn(true);
     setAnswers(nextOrder.map(() => null));
+    setDoubts(nextOrder.map(() => ""));
     setStreak(0);
     setBestStreak(0);
     setXpEarned(0);
@@ -148,6 +151,9 @@ export default function Quiz({
           level={level}
           next={next}
           wrongCount={questions.length - score}
+          questions={questions}
+          answers={answers}
+          doubts={doubts}
           onPromote={setPromotion}
           onRetry={() => startRound(allQuestions.map((_, i) => i))}
           onRetryWrong={() =>
@@ -331,6 +337,19 @@ export default function Quiz({
               </div>
             )}
 
+            <label className="doubt-box">
+              <span>Your doubt <small className="muted">(optional, shown on the results page)</small></span>
+              <textarea
+                rows={2}
+                placeholder="Anything unclear about this question? Note it here…"
+                value={doubts[index] ?? ""}
+                onChange={(event) => {
+                  const text = event.target.value;
+                  setDoubts((current) => current.map((d, i) => (i === index ? text : d)));
+                }}
+              />
+            </label>
+
             <div className="question-actions">
               <Link href="/" className="quit-link">← Leave practice</Link>
               {answered && answeredCount === questions.length ? (
@@ -397,6 +416,9 @@ function Results({
   level,
   next,
   wrongCount,
+  questions,
+  answers,
+  doubts,
   onPromote,
   onRetry,
   onRetryWrong,
@@ -411,6 +433,9 @@ function Results({
   level: number | null;
   next: { id: string; level: number } | null;
   wrongCount: number;
+  questions: Question[];
+  answers: Array<number | null>;
+  doubts: string[];
   onPromote: (rank: string) => void;
   onRetry: () => void;
   onRetryWrong: () => void;
@@ -503,7 +528,100 @@ function Results({
         )}
         <Link href="/" className="button secondary">Back to missions</Link>
       </div>
+      <AnswerReview questions={questions} answers={answers} doubts={doubts} />
     </section>
+  );
+}
+
+type Verdict = "Correct" | "Wrong" | "Skipped";
+
+function verdictOf(question: Question, answer: number | null): Verdict {
+  if (answer === null) return "Skipped";
+  return answer === question.answer ? "Correct" : "Wrong";
+}
+
+function optionText(question: Question, answer: number | null) {
+  if (answer === null) return "Not answered";
+  return `${String.fromCharCode(65 + answer)}. ${question.options[answer]}`;
+}
+
+/** Two tabs under the results: a quick right/wrong list, and each question with the chosen answer and doubt. */
+function AnswerReview({
+  questions,
+  answers,
+  doubts,
+}: {
+  questions: Question[];
+  answers: Array<number | null>;
+  doubts: string[];
+}) {
+  const [tab, setTab] = useState<"summary" | "answers">("summary");
+  const [copied, setCopied] = useState(false);
+
+  function copyAll() {
+    const text = questions
+      .map((q, i) => {
+        const doubt = doubts[i]?.trim();
+        return [
+          `Q${i + 1}. ${q.question}`,
+          `Your answer: ${optionText(q, answers[i] ?? null)} (${verdictOf(q, answers[i] ?? null)})`,
+          doubt ? `[Doubt: ${doubt}]` : null,
+        ].filter(Boolean).join("\n");
+      })
+      .join("\n\n");
+    navigator.clipboard.writeText(text).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  }
+
+  return (
+    <div className="answer-review">
+      <div className="review-toolbar">
+        <div className="review-tabs" role="tablist">
+          <button role="tab" aria-selected={tab === "summary"} className={tab === "summary" ? "active" : ""} onClick={() => setTab("summary")}>
+            Summary
+          </button>
+          <button role="tab" aria-selected={tab === "answers"} className={tab === "answers" ? "active" : ""} onClick={() => setTab("answers")}>
+            Questions &amp; your answers
+          </button>
+        </div>
+        <button className="button secondary review-copy" onClick={copyAll}>
+          {copied ? "Copied!" : "Copy all"}
+        </button>
+      </div>
+
+      {tab === "summary" ? (
+        <ol className="review-summary">
+          {questions.map((q, i) => {
+            const verdict = verdictOf(q, answers[i] ?? null);
+            return (
+              <li key={i} className={`verdict-${verdict.toLowerCase()}`}>
+                <span>Question {i + 1}</span>
+                <strong>{verdict}</strong>
+              </li>
+            );
+          })}
+        </ol>
+      ) : (
+        <ol className="review-answers">
+          {questions.map((q, i) => {
+            const answer = answers[i] ?? null;
+            const verdict = verdictOf(q, answer);
+            const doubt = doubts[i]?.trim();
+            return (
+              <li key={i}>
+                <p className="review-question"><strong>Q{i + 1}.</strong> {q.question}</p>
+                <p className={`review-chosen verdict-${verdict.toLowerCase()}`}>
+                  Your answer: {optionText(q, answer)}
+                </p>
+                {doubt && <p className="review-doubt">[Doubt: {doubt}]</p>}
+              </li>
+            );
+          })}
+        </ol>
+      )}
+    </div>
   );
 }
 

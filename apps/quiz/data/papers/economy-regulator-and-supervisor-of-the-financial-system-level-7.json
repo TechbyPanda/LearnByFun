@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-7",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 7)",
+  "tags": ["economy", "level-7", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "financial-regulators-in-india", "bank-resolution-powers", "customer-protection", "systemic-oversight"],
+  "questions": [
+    {
+      "question": "With reference to financial regulation in India, consider the following statements:\n1. All NBFCs in India are regulated by the Reserve Bank of India.\n2. Regional Rural Banks are supervised by NABARD.\n3. Commodity derivatives markets are regulated only by SEBI.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 and 3 only", "1, 2 and 3", "2 and 3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: some NBFC-type entities come under other regulators. Chit funds come under State Governments, Nidhi companies under the MCA, and merchant bankers under SEBI. (Trap: 'all')\nStatement 2 is correct.\nStatement 3 is correct: since the FMC merged with SEBI in 2015, SEBI is the sole regulator. (Here 'only' is true)\nSo 2 and 3 only."
+    },
+    {
+      "question": "Arrange the following in the order in which they were set up or enacted, from earliest to latest:\n1. Board for Financial Supervision\n2. Payment and Settlement Systems Act\n3. RBI Integrated Ombudsman Scheme\n4. Credit Information Companies (Regulation) Act\nSelect the correct answer using the code given below.",
+      "options": ["1-2-4-3", "4-1-2-3", "1-4-2-3", "1-4-3-2"],
+      "answer": 2,
+      "explanation": "BFS: 1994.\nCICRA: 2005.\nPSS Act: 2007.\nRB-IOS: 2021.\nSo 1-4-2-3. (Trap: CICRA (2005) and the PSS Act (2007) are close in time)"
+    },
+    {
+      "question": "Consider the following statements:\n1. The Board for Financial Supervision is chaired by the RBI Governor.\n2. The Financial Stability and Development Council is chaired by the Union Finance Minister.\n3. The Financial Stability and Development Council is a statutory body set up by an Act of Parliament.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct.\nStatement 2 is correct.\nStatement 3 is incorrect: the FSDC was set up by the government in 2010 and is not statutory. (Trap: confusing a non-statutory body with a statutory one)\nSo 1 and 2 only."
+    },
+    {
+      "question": "With reference to co-operative banks and housing finance companies, consider the following statements:\n1. Housing finance companies have been regulated by the RBI since 2019.\n2. State co-operative banks are regulated and supervised exclusively by NABARD.\n3. The Banking Regulation (Amendment) Act, 2020 brought urban co-operative banks under fuller RBI supervision.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct.\nStatement 2 is incorrect: state co-operative banks are regulated by the RBI and only supervised by NABARD. (Trap: 'exclusively')\nStatement 3 is correct.\nSo only two statements are correct."
+    },
+    {
+      "question": "Which of the following are regulated by the Reserve Bank of India?\n1. Payments banks\n2. Credit information companies\n3. Nidhi companies\n4. Asset reconstruction companies\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "2, 3 and 4 only", "1, 2 and 4 only", "1, 2, 3 and 4"],
+      "answer": 2,
+      "explanation": "1 is RBI-regulated: payments banks.\n2 is RBI-regulated: credit information companies, under CICRA, 2005.\n3 is not: Nidhi companies come under the Ministry of Corporate Affairs. (Trap: they accept deposits from members)\n4 is RBI-regulated: ARCs, under SARFAESI.\nSo 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to the RBI's powers over troubled banks, consider the following statements:\n1. Prompt Corrective Action applies only to public sector banks.\n2. A moratorium under Section 45 of the Banking Regulation Act is imposed by the RBI on its own.\n3. The RBI can supersede the board of directors of a bank under Section 36ACA of the Banking Regulation Act.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: PCA applies to banks in both the public and private sectors. (Trap: 'only')\nStatement 2 is incorrect: the Union Government imposes the moratorium on the RBI's application, as with Yes Bank in 2020.\nStatement 3 is correct.\nSo 3 only."
+    },
+    {
+      "question": "With reference to customer protection, consider the following statements:\n1. Filing a complaint under the RBI Integrated Ombudsman Scheme is free of cost.\n2. The RBI issued a Charter of Customer Rights in 2014.\n3. The RBI Integrated Ombudsman Scheme covers complaints against insurance companies.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct.\nStatement 2 is correct.\nStatement 3 is incorrect: insurance complaints go to the Insurance Ombudsman under IRDAI's framework. RB-IOS covers banks, NBFCs and payment system participants. (Trap: a true scheme stretched to the wrong sector)\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. On-tap licensing for universal banks was introduced in 2016.\n2. Domestic Systemically Important Banks are required to hold additional capital.\n3. Money market instruments are regulated by the RBI under Section 45W of the RBI Act, 1934.\nWhich of the statements given above is/are correct?",
+      "options": ["1, 2 and 3", "1 and 2 only", "2 and 3 only", "1 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: universal banks 2016, small finance banks 2019.\nStatement 2 is correct: D-SIBs carry an extra capital requirement because their failure would hurt the whole system.\nStatement 3 is correct: Section 45W was added in 2006.\nSo all three are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Pension funds in India are regulated by IRDAI.\n2. Chit funds are regulated exclusively by the Reserve Bank of India.\n3. Insurance companies are regulated by the RBI because they collect money from the public.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: pension funds are regulated by PFRDA.\nStatement 2 is incorrect: chit funds are regulated by State Governments.\nStatement 3 is incorrect: insurance is regulated by IRDAI. Collecting money from the public does not by itself bring an entity under the RBI. (Trap: a plausible-sounding reason)\nSo none of the statements is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Regulation is about framing rules, while supervision is about checking compliance and acting on problems.\n2. Regional Rural Banks are regulated by NABARD.\n3. All-India financial institutions such as EXIM Bank and NaBFID are regulated by the RBI.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct.\nStatement 2 is incorrect: RRBs are regulated by the RBI and supervised by NABARD. (Trap: regulator and supervisor swapped)\nStatement 3 is correct.\nSo 1 and 3 only."
+    }
+  ]
+}

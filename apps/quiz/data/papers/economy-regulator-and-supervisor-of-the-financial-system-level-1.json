@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-1",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 1)",
+  "tags": ["economy", "level-1", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "financial-regulators-in-india"],
+  "questions": [
+    {
+      "question": "Which institution regulates commercial banks in India?",
+      "options": ["SEBI", "IRDAI", "Reserve Bank of India", "NITI Aayog"],
+      "answer": 2,
+      "explanation": "The Reserve Bank of India regulates commercial banks.\nSEBI regulates the securities market.\nIRDAI regulates insurance.\nNITI Aayog is a policy think tank, not a regulator."
+    },
+    {
+      "question": "Which body regulates the insurance sector in India?",
+      "options": ["IRDAI", "Election Commission", "NITI Aayog", "Reserve Bank of India"],
+      "answer": 0,
+      "explanation": "IRDAI (Insurance Regulatory and Development Authority of India) regulates insurance.\nThe Election Commission conducts elections.\nNITI Aayog is a policy think tank.\nThe RBI regulates banks, not insurance companies."
+    },
+    {
+      "question": "Which body regulates the stock market in India?",
+      "options": ["Reserve Bank of India", "Finance Commission", "UPSC", "SEBI"],
+      "answer": 3,
+      "explanation": "SEBI regulates the securities (stock) market.\nThe RBI regulates banks.\nThe Finance Commission recommends how taxes are shared between the Centre and the States.\nUPSC recruits civil servants."
+    },
+    {
+      "question": "Who heads the Reserve Bank of India?",
+      "options": ["Union Finance Minister", "Governor", "Prime Minister", "Chief Justice of India"],
+      "answer": 1,
+      "explanation": "The RBI is headed by its Governor.\nThe Finance Minister heads the Ministry of Finance.\nThe Prime Minister heads the Union Government.\nThe Chief Justice heads the Supreme Court."
+    },
+    {
+      "question": "Making the rules that banks must follow is called:",
+      "options": ["Taxation", "Regulation", "Disinvestment", "Census"],
+      "answer": 1,
+      "explanation": "Regulation means making the rules, for example how much capital a bank must hold.\nTaxation is collecting taxes.\nDisinvestment is the government selling its stake in companies.\nA census counts the population."
+    },
+    {
+      "question": "Which body regulates pension funds such as the National Pension System?",
+      "options": ["Election Commission", "UPSC", "CAG", "PFRDA"],
+      "answer": 3,
+      "explanation": "PFRDA (Pension Fund Regulatory and Development Authority) regulates pension funds.\nThe Election Commission conducts elections.\nUPSC recruits civil servants.\nThe CAG audits government accounts."
+    },
+    {
+      "question": "Where can a bank customer complain free of cost if the bank does not solve the complaint?",
+      "options": ["RBI Ombudsman", "Lok Sabha", "Election Commission", "Census Office"],
+      "answer": 0,
+      "explanation": "The RBI Ombudsman handles customers' complaints against banks free of cost.\nThe Lok Sabha makes laws.\nThe Election Commission conducts elections.\nThe Census Office counts the population."
+    },
+    {
+      "question": "Which of the following is a bank regulated by the Reserve Bank of India?",
+      "options": ["Life Insurance Corporation", "SEBI", "State Bank of India", "PFRDA"],
+      "answer": 2,
+      "explanation": "State Bank of India is a commercial bank regulated by the RBI.\nLIC is an insurance company, regulated by IRDAI.\nSEBI and PFRDA are regulators themselves, not banks."
+    },
+    {
+      "question": "Checking whether banks are following the rules is called:",
+      "options": ["Supervision", "Legislation", "Disinvestment", "Devaluation"],
+      "answer": 0,
+      "explanation": "Supervision means checking compliance, for example through inspections.\nLegislation is making laws in Parliament.\nDisinvestment is the government selling its stake in companies.\nDevaluation is lowering a currency's official value."
+    },
+    {
+      "question": "Chit funds in India are regulated by:",
+      "options": ["Election Commission", "Supreme Court", "UPSC", "State Governments"],
+      "answer": 3,
+      "explanation": "Chit funds are regulated by State Governments.\nThe Election Commission conducts elections.\nThe Supreme Court is a court, not a regulator.\nUPSC recruits civil servants."
+    }
+  ]
+}

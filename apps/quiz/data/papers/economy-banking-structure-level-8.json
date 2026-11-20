@@ -1,0 +1,128 @@
+{
+  "id": "economy-banking-structure-level-8",
+  "name": "Economy – Banking Structure (Level 8)",
+  "tags": [
+    "economy",
+    "level-8",
+    "obsidian"
+  ],
+  "subtags": [
+    "banking-structure",
+    "public-sector-banks",
+    "private-banks-and-licensing",
+    "regional-rural-banks",
+    "foreign-ownership-of-banks"
+  ],
+  "questions": [
+    {
+      "question": "With reference to Payments Banks in India, consider the following statements:\n1. The deposit limit per individual customer was raised from ₹1 lakh to ₹2 lakh in 2021.\n2. A payments bank can apply to become a Small Finance Bank after five years of operation.\n3. A payments bank can lend to small businesses up to ₹25 lakh.\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the RBI raised the limit to ₹2 lakh in 2021 so these banks could serve small businesses better.\nStatement 2 is correct: the on-tap Small Finance Bank guidelines (2019) allow a payments bank to convert after five years.\nStatement 3 is incorrect: payments banks cannot lend at all. ₹25 lakh is the Small Finance Bank loan-size rule. (Trap: a true figure attached to the wrong bank)\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nBank – Category under RBI classification\n1. IDBI Bank – Public sector bank\n2. Bandhan Bank – Small Finance Bank\n3. Jammu & Kashmir Bank – Public sector bank\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "All three pairs",
+        "None of the pairs"
+      ],
+      "answer": 3,
+      "explanation": "Pair 1 is incorrectly matched: since LIC bought 51% in 2019, the RBI has classified IDBI Bank as a private sector bank. (Trap: the Government and LIC together still own most of it)\nPair 2 is incorrectly matched: Bandhan Bank was given a universal bank licence in 2014.\nPair 3 is incorrectly matched: J&K Bank is classified as a private sector bank, even though the J&K Government is its largest shareholder.\nSo none of the pairs is correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Payments Banks must invest at least 75% of their demand deposits in government securities and treasury bills.\nStatement-II: Payments Banks are not permitted to lend, so they need a safe and liquid way to deploy the deposits they collect.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Statement-I is correct: at least 75% of demand deposits must go into SLR-eligible government securities or treasury bills, and at most 25% can be kept with other banks.\nStatement-II is correct: payments banks are barred from lending.\nStatement-II explains Statement-I: with no lending business, the only way to keep depositors' money safe and earning is to park it in government paper."
+    },
+    {
+      "question": "With reference to Regional Rural Banks, consider the following statements:\n1. They were set up on the recommendation of a working group chaired by M. Narasimham.\n2. Under the 'One State, One RRB' exercise, their number came down to 28 from 1 May 2025.\n3. They are regulated by the RBI but supervised by NABARD.\n4. The State Government is their largest shareholder.\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Narasimham Working Group (1975) recommended RRBs. (Trap: the same person's 1991 committee is better known)\nStatement 2 is correct: the fourth round of mergers reduced RRBs from 43 to 28, so most states now have one RRB.\nStatement 3 is correct: regulation and supervision are split between the RBI and NABARD.\nStatement 4 is incorrect: the Central Government (50%) is the largest shareholder. The State holds only 15%.\nSo only three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nCommittee – Recommendation\n1. Narasimham Committee (1991) – Entry of new private sector banks\n2. Nachiket Mor Committee (2013) – A Bank Investment Company to hold the government's stake in PSBs\n3. Hilton Young Commission (1926) – Conversion of the Imperial Bank of India into the State Bank of India\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "All three pairs",
+        "None of the pairs"
+      ],
+      "answer": 0,
+      "explanation": "Pair 1 is correctly matched: the 1991 report led to the 1993 licences for HDFC Bank, ICICI Bank, UTI Bank (now Axis Bank) and others.\nPair 2 is incorrectly matched: the Bank Investment Company was proposed by the P.J. Nayak Committee (2014). The Nachiket Mor Committee recommended payments banks. (Trap: two banking committees from consecutive years swapped)\nPair 3 is incorrectly matched: the Hilton Young Commission recommended a central bank (the RBI). SBI came from the All India Rural Credit Survey Committee (1954).\nSo only one pair is correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Large industrial and corporate houses are permitted to promote universal banks in India.\nStatement-II: Lending by a bank to companies of its own promoter group (connected lending) can put depositors' money at risk.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 3,
+      "explanation": "Statement-I is incorrect: corporate houses can invest up to 10% in a bank but cannot promote one. The RBI's Internal Working Group suggested allowing it in 2020, but the RBI did not accept this in 2021.\nStatement-II is correct: connected lending is the main reason for keeping corporates out. A bank owned by a business group could fund that group's own companies with public deposits.\nSo Statement-I is incorrect but Statement-II is correct."
+    },
+    {
+      "question": "With reference to foreign ownership of Indian banks, consider the following statements:\n1. Foreign investment above 49% in a private sector bank requires government approval.\n2. Acquiring 5% or more of a bank's paid-up capital requires the RBI's prior approval.\n3. Because of the 26% voting-rights cap, no foreign investor can own more than 26% of a private sector bank.\n4. Emirates NBD, which agreed in 2025 to acquire a majority stake in RBL Bank, is based in the UAE.\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: up to 49% is through the automatic route, and up to 74% through the government route.\nStatement 2 is correct: this RBI approval rule applies to every investor, Indian or foreign.\nStatement 3 is incorrect: the 26% cap limits voting power, not ownership. A foreign investor can own up to 74%, or more if the RBI allows it case by case. (Trap: ownership is not the same as voting power)\nStatement 4 is correct: Emirates NBD is a Dubai-based bank. Its stake in RBL Bank is described as the largest FDI in Indian banking.\nSo only three statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: IDBI Bank can be privatised without amending the Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980.\nStatement-II: The RBI reclassified IDBI Bank as a private sector bank in 2019, after LIC acquired a controlling stake in it.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Statement-I is correct: those Acts apply only to the banks nationalised in 1969 and 1980. IDBI Bank was never nationalised under them, so its sale does not depend on amending them.\nStatement-II is correct: the reclassification followed LIC's purchase of 51% in 2019.\nStatement-II is not the explanation: Statement-I is true because of IDBI Bank's legal origin, not because of how the RBI classifies it. (Trap: two true facts about the same bank that are not cause and effect)"
+    },
+    {
+      "question": "Arrange the following events in chronological order (earliest to latest):\n1. Universal bank licences to IDFC Bank and Bandhan Bank\n2. Introduction of 'on-tap' licensing of universal banks\n3. RBI criteria for voluntary transition of Small Finance Banks into universal banks\n4. In-principle approval to AU Small Finance Bank to become a universal bank\nSelect the correct order:",
+      "options": [
+        "1-2-3-4",
+        "2-1-3-4",
+        "1-2-4-3",
+        "2-1-4-3"
+      ],
+      "answer": 0,
+      "explanation": "IDFC Bank and Bandhan Bank licences: 2014.\nOn-tap universal licensing: 2016.\nSFB-to-universal criteria: April 2024.\nAU Small Finance Bank in-principle approval: August 2025, the first SFB to get one.\n(Trap: the rules for transition had to come before any SFB could be approved under them)\nSo the order is 1-2-3-4."
+    },
+    {
+      "question": "Which of the following are among the 12 public sector banks in India today?\n1. Punjab & Sind Bank\n2. IDBI Bank\n3. UCO Bank\n4. Bank of Maharashtra\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 3 only",
+        "1, 3 and 4 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": 1,
+      "explanation": "Punjab & Sind Bank is a PSB. It was not merged in 2017 to 2020.\nIDBI Bank is not a PSB. The RBI has classified it as a private sector bank since 2019, and its strategic sale is a separate process. (Trap: it is government-controlled but not a PSB)\nUCO Bank is a PSB.\nBank of Maharashtra is a PSB.\nSo the answer is 1, 3 and 4."
+    }
+  ]
+}

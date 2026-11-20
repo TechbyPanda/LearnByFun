@@ -1,0 +1,68 @@
+{
+  "id": "economy-regulator-and-supervisor-of-the-financial-system-level-4",
+  "name": "Economy – Regulator and Supervisor of the Financial System (Level 4)",
+  "tags": ["economy", "level-4", "obsidian"],
+  "subtags": ["rbi-regulation-and-supervision", "financial-regulators-in-india", "customer-protection", "prompt-corrective-action"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. The Reserve Bank of India regulates small finance banks.\n2. The Reserve Bank of India regulates insurance companies.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: small finance banks are licensed and regulated by the RBI.\nStatement 2 is incorrect: insurance companies are regulated by IRDAI.\nSo 1 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Board for Financial Supervision is chaired by the RBI Governor.\n2. The Financial Stability and Development Council is chaired by the Union Finance Minister.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the RBI Governor chairs the BFS.\nStatement 2 is correct: the Finance Minister chairs the FSDC.\nSo both are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Mutual funds are regulated by the Reserve Bank of India.\n2. Pension funds are regulated by PFRDA.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: mutual funds are regulated by SEBI.\nStatement 2 is correct: pension funds are regulated by PFRDA.\nSo 2 only."
+    },
+    {
+      "question": "Consider the following statements:\n1. Chit funds are regulated by the Reserve Bank of India.\n2. Nidhi companies are regulated by SEBI.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: chit funds are regulated by State Governments.\nStatement 2 is incorrect: Nidhi companies come under the Ministry of Corporate Affairs.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which Act brought urban co-operative banks under fuller supervision of the RBI?",
+      "options": ["SARFAESI Act, 2002", "FEMA, 1999", "Banking Regulation (Amendment) Act, 2020", "Payment and Settlement Systems Act, 2007"],
+      "answer": 2,
+      "explanation": "The Banking Regulation (Amendment) Act, 2020 strengthened RBI supervision of urban co-operative banks.\nSARFAESI covers asset reconstruction.\nFEMA covers foreign exchange.\nThe PSS Act covers payment systems."
+    },
+    {
+      "question": "Which of the following has been identified by the RBI as a Domestic Systemically Important Bank (D-SIB)?",
+      "options": ["State Bank of India", "Yes Bank", "Federal Bank", "IDBI Bank"],
+      "answer": 0,
+      "explanation": "SBI is a D-SIB (along with HDFC Bank and ICICI Bank) and must hold extra capital.\nYes Bank, Federal Bank and IDBI Bank are not D-SIBs."
+    },
+    {
+      "question": "Consider the following statements:\n1. Regulation means checking whether banks follow the rules through inspections.\n2. Supervision includes on-site inspection and off-site monitoring of banks.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: that describes supervision. Regulation means making the rules.\nStatement 2 is correct: supervision uses on-site inspection and off-site monitoring.\nSo 2 only."
+    },
+    {
+      "question": "Consider the following statements about the RBI Integrated Ombudsman Scheme, 2021:\n1. A complainant must pay a fee to file a complaint.\n2. It covers only complaints against commercial banks.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: filing a complaint is free of cost.\nStatement 2 is incorrect: the scheme covers banks, NBFCs and payment system participants.\nSo neither statement is correct."
+    },
+    {
+      "question": "Prompt Corrective Action (PCA) is a framework for:",
+      "options": ["early intervention in banks that cross set risk thresholds", "licensing new banks", "setting the repo rate", "printing currency notes"],
+      "answer": 0,
+      "explanation": "PCA is an early-warning tool: the RBI steps in when a bank crosses thresholds on capital, asset quality or leverage.\nLicensing, monetary policy and currency printing are separate RBI functions."
+    },
+    {
+      "question": "Asset reconstruction companies are regulated under:",
+      "options": ["FEMA, 1999", "Credit Information Companies (Regulation) Act, 2005", "SARFAESI Act, 2002", "Government Securities Act, 2006"],
+      "answer": 2,
+      "explanation": "ARCs are regulated under the SARFAESI Act, 2002.\nFEMA covers foreign exchange.\nCICRA covers credit bureaus.\nThe Government Securities Act covers G-secs."
+    }
+  ]
+}
