@@ -52,6 +52,8 @@ export default function Quiz({
   );
   // The student's doubt per question in this round. Kept only in memory, never saved.
   const [doubts, setDoubts] = useState<string[]>(() => allQuestions.map(() => ""));
+  // The student's confidence (1–3) per question in this round. Also kept only in memory.
+  const [confidence, setConfidence] = useState<Array<number | null>>(() => allQuestions.map(() => null));
   // Game state for this attempt.
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
@@ -75,6 +77,7 @@ export default function Quiz({
     setTimerOn(true);
     setAnswers(nextOrder.map(() => null));
     setDoubts(nextOrder.map(() => ""));
+    setConfidence(nextOrder.map(() => null));
     setStreak(0);
     setBestStreak(0);
     setXpEarned(0);
@@ -154,6 +157,7 @@ export default function Quiz({
           questions={questions}
           answers={answers}
           doubts={doubts}
+          confidence={confidence}
           onPromote={setPromotion}
           onRetry={() => startRound(allQuestions.map((_, i) => i))}
           onRetryWrong={() =>
@@ -337,6 +341,31 @@ export default function Quiz({
               </div>
             )}
 
+            <div className="confidence-box" role="group" aria-label="How confident are you?">
+              <span>Your confidence <small className="muted">(optional, shown on the results page)</small></span>
+              <div className="confidence-options">
+                {CONFIDENCE_LEVELS.map((label, i) => {
+                  const value = i + 1;
+                  const active = confidence[index] === value;
+                  return (
+                    <button
+                      key={value}
+                      type="button"
+                      className={active ? `confidence-option level-${value} active` : `confidence-option level-${value}`}
+                      aria-pressed={active}
+                      onClick={() =>
+                        setConfidence((current) =>
+                          current.map((c, ci) => (ci === index ? (active ? null : value) : c)),
+                        )
+                      }
+                    >
+                      <strong>{value}</strong> {label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
             <label className="doubt-box">
               <span>Your doubt <small className="muted">(optional, shown on the results page)</small></span>
               <textarea
@@ -419,6 +448,7 @@ function Results({
   questions,
   answers,
   doubts,
+  confidence,
   onPromote,
   onRetry,
   onRetryWrong,
@@ -436,6 +466,7 @@ function Results({
   questions: Question[];
   answers: Array<number | null>;
   doubts: string[];
+  confidence: Array<number | null>;
   onPromote: (rank: string) => void;
   onRetry: () => void;
   onRetryWrong: () => void;
@@ -528,9 +559,17 @@ function Results({
         )}
         <Link href="/" className="button secondary">Back to missions</Link>
       </div>
-      <AnswerReview questions={questions} answers={answers} doubts={doubts} />
+      <AnswerReview questions={questions} answers={answers} doubts={doubts} confidence={confidence} />
     </section>
   );
+}
+
+/** Confidence labels for ratings 1, 2 and 3. */
+const CONFIDENCE_LEVELS = ["No", "Good", "Very good"] as const;
+
+function confidenceText(value: number | null | undefined) {
+  if (!value) return null;
+  return `${value} - ${CONFIDENCE_LEVELS[value - 1]}`;
 }
 
 type Verdict = "Correct" | "Wrong" | "Skipped";
@@ -545,15 +584,17 @@ function optionText(question: Question, answer: number | null) {
   return `${String.fromCharCode(65 + answer)}. ${question.options[answer]}`;
 }
 
-/** Two tabs under the results: a quick right/wrong list, and each question with the chosen answer and doubt. */
+/** Two tabs under the results: a quick right/wrong list, and each question with the chosen answer, confidence and doubt. */
 function AnswerReview({
   questions,
   answers,
   doubts,
+  confidence,
 }: {
   questions: Question[];
   answers: Array<number | null>;
   doubts: string[];
+  confidence: Array<number | null>;
 }) {
   const [tab, setTab] = useState<"summary" | "answers">("summary");
   const [copied, setCopied] = useState(false);
@@ -562,9 +603,11 @@ function AnswerReview({
     const text = questions
       .map((q, i) => {
         const doubt = doubts[i]?.trim();
+        const sure = confidenceText(confidence[i]);
         return [
           `Q${i + 1}. ${q.question}`,
           `Your answer: ${optionText(q, answers[i] ?? null)} (${verdictOf(q, answers[i] ?? null)})`,
+          sure ? `[Confidence: ${sure}]` : null,
           doubt ? `[Doubt: ${doubt}]` : null,
         ].filter(Boolean).join("\n");
       })
@@ -609,12 +652,14 @@ function AnswerReview({
             const answer = answers[i] ?? null;
             const verdict = verdictOf(q, answer);
             const doubt = doubts[i]?.trim();
+            const sure = confidenceText(confidence[i]);
             return (
               <li key={i}>
                 <p className="review-question"><strong>Q{i + 1}.</strong> {q.question}</p>
                 <p className={`review-chosen verdict-${verdict.toLowerCase()}`}>
                   Your answer: {optionText(q, answer)}
                 </p>
+                {sure && <p className="review-confidence">[Confidence: {sure}]</p>}
                 {doubt && <p className="review-doubt">[Doubt: {doubt}]</p>}
               </li>
             );

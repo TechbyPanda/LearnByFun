@@ -3532,6 +3532,62 @@ a.heat-cell:focus-visible {
   }
 }
 
+/* Confidence rating (1–3) under each question */
+.confidence-box {
+  display: grid;
+  gap: 6px;
+  margin-top: 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.confidence-box small {
+  font-weight: 400;
+}
+
+.confidence-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.confidence-option {
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.confidence-option.level-1.active {
+  border-color: var(--wrong);
+  color: var(--wrong);
+}
+
+.confidence-option.level-2.active {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.confidence-option.level-3.active {
+  border-color: var(--correct);
+  color: var(--correct);
+}
+
+.confidence-option.active {
+  border-width: 2px;
+  font-weight: 700;
+}
+
+.review-confidence {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-weight: 600;
+}
+
 /* Doubt box under each question */
 .doubt-box {
   display: grid;
