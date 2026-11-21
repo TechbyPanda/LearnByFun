@@ -39,6 +39,7 @@ export default function Dashboard() {
         <div className="header-actions">
           <a href="#papers" className="header-link">Papers</a>
           <Link href="/progress" className="header-link">Progress</Link>
+          <Link href="/mains" className="header-link">Mains</Link>
           <XpBadge />
           <SettingsButton />
         </div>

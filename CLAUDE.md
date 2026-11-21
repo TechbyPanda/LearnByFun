@@ -14,6 +14,7 @@ Read **only** `apps/quiz/data/papers/PAPER_GUIDE.md` and follow it. It produces 
 - `app/recommend.ts` — decides each paper's next step (retry, level-up, revise, start, later, cleared, mastered) and the list order.
 - `app/analytics.ts` — per-subject stats, topic heatmap, score trend, focus list and mistake notebook, from saved progress. `app/progress/` — the `/progress` page that shows them (`Analytics.tsx`, client). `/quiz?paper=<id>&review=mistakes` plays only that paper's open mistakes.
 - `app/globals.css` — all styles.
+- Mains (written answers), separate from the MCQ quiz: `data/mains/*.json` (guide: `data/mains/MAINS_GUIDE.md`), loaded by `data/mains.ts`. `app/mains/` — list page, `write/Writer.tsx` (one question + textarea at a time, then all answers with copy buttons), `mains.css`.
 
 ## Commands (run from `apps/quiz`)
 - `npm run dev` — http://localhost:3005

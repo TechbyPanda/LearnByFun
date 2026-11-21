@@ -1,0 +1,18 @@
+{
+  "id": "polity-federalism-centre-state-relations",
+  "name": "Polity – Federalism & Centre-State Relations",
+  "tags": ["gs2", "polity"],
+  "subtags": ["federalism", "centre-state-relations", "governor"],
+  "questions": [
+    { "question": "Indian federalism is often described as 'quasi-federal'. Examine the constitutional features that justify this description.", "marks": 10, "words": 150 },
+    { "question": "Discuss the role of the Governor as a link between the Union and the States. Has the office lived up to the expectations of the Constituent Assembly?", "marks": 15, "words": 250 },
+    { "question": "Critically analyse the use of Article 356 since the S.R. Bommai judgment (1994).", "marks": 15, "words": 250 },
+    { "question": "How has the Goods and Services Tax changed fiscal federalism in India? Discuss the role of the GST Council.", "marks": 10, "words": 150 },
+    { "question": "Explain the significance of the Inter-State Council under Article 263. Why has it remained largely underused?", "marks": 10, "words": 150 },
+    { "question": "Examine the key recommendations of the Sarkaria and Punchhi Commissions on Centre-State relations.", "marks": 15, "words": 250 },
+    { "question": "'Cooperative federalism is gradually giving way to competitive federalism in India.' Comment.", "marks": 10, "words": 150 },
+    { "question": "Discuss the constitutional mechanisms for resolving inter-state river water disputes and the challenges in their working.", "marks": 15, "words": 250 },
+    { "question": "Evaluate the role of the Finance Commission in addressing vertical and horizontal fiscal imbalances.", "marks": 10, "words": 150 },
+    { "question": "Examine the issues arising from the use of All India Services and Central agencies in States, and their impact on federal relations.", "marks": 10, "words": 150 }
+  ]
+}

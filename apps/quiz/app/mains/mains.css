@@ -1,0 +1,72 @@
+/* Mains answer writing. Builds on the shared classes in app/globals.css. */
+
+.mains-card {
+  margin-top: 18px;
+}
+
+.mains-question {
+  white-space: pre-line;
+}
+
+.mains-answer {
+  display: block;
+  margin-top: 18px;
+}
+
+.mains-answer textarea {
+  display: block;
+  width: 100%;
+  min-height: 55vh;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.mains-answer textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.mains-words {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.mains-words.over {
+  color: var(--wrong);
+  font-weight: 700;
+}
+
+.mains-review {
+  text-align: left;
+}
+
+.mains-review-list {
+  margin-top: 24px;
+}
+
+.mains-review-answer {
+  margin: 4px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  white-space: pre-wrap;
+  line-height: 1.65;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
