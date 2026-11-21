@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-3",
+  "name": "History – English, French & Danish Companies (Level 3)",
+  "tags": ["history", "level-3"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company"],
+  "questions": [
+    {
+      "question": "In the Battle of Swally (1612), near Surat, the English under Captain Thomas Best defeated the:",
+      "options": ["Dutch", "French", "Danes", "Portuguese"],
+      "answer": 3,
+      "explanation": "At Swally (1612), Captain Thomas Best defeated a Portuguese fleet. This weakened the Portuguese hold on the west coast and helped the English get a permanent factory at Surat in 1613."
+    },
+    {
+      "question": "The 'Golden Farman' of 1632, which let the English trade freely in the ports of a kingdom, was issued by the:",
+      "options": ["Mughal emperor Shah Jahan", "Sultan of Golconda", "Raja of Chandragiri", "Nawab of Bengal"],
+      "answer": 1,
+      "explanation": "The Golden Farman (1632) was issued by the Sultan of Golconda for trade in the ports of Golconda.\nThe Raja of Chandragiri granted Madras (1639); the Mughal emperor and the Bengal rulers were not involved in this farman."
+    },
+    {
+      "question": "In 1668 Charles II transferred Bombay to the English East India Company at an annual rent of:",
+      "options": ["£1", "£100", "£10", "£1,000"],
+      "answer": 2,
+      "explanation": "Bombay was given to the Company in 1668 for a nominal rent of £10 a year."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Mahe – Malabar coast", "Chandernagore – Coromandel coast", "Karaikal – Bengal", "Yanam – Malabar coast"],
+      "answer": 0,
+      "explanation": "Mahe – Malabar coast is correct (French, 1725).\nChandernagore is on the Hooghly in Bengal, Karaikal is on the Coromandel coast, and Yanam is in the Godavari delta on the east coast."
+    },
+    {
+      "question": "In 1651 Shah Shuja, the subahdar of Bengal, allowed the English to trade in Bengal in return for a fixed annual payment of:",
+      "options": ["Rs 1,200", "Rs 10,000", "Rs 1.5 lakh", "Rs 3,000"],
+      "answer": 3,
+      "explanation": "Shah Shuja allowed the English to trade in Bengal for Rs 3,000 a year.\nRs 1,200 was paid for the zamindari of the three villages in 1698; Rs 10,000 was the payment at Surat under the 1717 farman; Rs 1.5 lakh was the fine after the Child's War."
+    },
+    {
+      "question": "The English East India Company shifted its western headquarters from Surat to Bombay in:",
+      "options": ["1668", "1661", "1687", "1717"],
+      "answer": 2,
+      "explanation": "The headquarters moved from Surat to Bombay in 1687.\n1661 is when Bombay came to Charles II as dowry, 1668 is when the Company got Bombay, and 1717 is Farrukhsiyar's farman."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Armagaon – Bengal", "Hariharpur – Odisha", "Masulipatnam – Malabar coast", "Hooghly – Gujarat"],
+      "answer": 1,
+      "explanation": "Hariharpur – Odisha is correct (English factory, 1633).\nArmagaon is near Pulicat on the east coast, Masulipatnam is on the Coromandel coast (Krishna delta), and Hooghly is in Bengal."
+    },
+    {
+      "question": "The Danes built which fort at Tranquebar?",
+      "options": ["Fort Dansborg", "Fort St David", "Fort St Angelo", "Fort Geldria"],
+      "answer": 0,
+      "explanation": "Fort Dansborg is the Danish fort at Tranquebar.\nFort St David (Cuddalore) was English, Fort St Angelo (Kannur) was Portuguese, and Fort Geldria (Pulicat) was Dutch."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Francois Caron – Pondicherry", "Shaista Khan – Chandernagore", "Sher Khan Lodi – Mahe", "Raja of Chandragiri – Hooghly"],
+      "answer": 1,
+      "explanation": "Shaista Khan – Chandernagore is correct: the Mughal subahdar of Bengal allowed the French to settle there.\nFrancois Caron set up the French factory at Surat, Sher Khan Lodi gave the site of Pondicherry, and the Raja of Chandragiri gave Madras."
+    },
+    {
+      "question": "The Dutch captured Pondicherry in 1693. It was returned to the French by the:",
+      "options": ["Treaty of Utrecht", "Treaty of Paris", "Treaty of Ryswick", "Treaty of Aix-la-Chapelle"],
+      "answer": 2,
+      "explanation": "The Treaty of Ryswick (1697) restored Pondicherry to the French.\nThe Treaty of Utrecht (1713), Aix-la-Chapelle (1748) and Paris (1763) belong to later European wars."
+    }
+  ]
+}

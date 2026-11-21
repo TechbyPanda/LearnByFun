@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-7",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 7)",
+  "tags": ["history", "level-7"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "chronology", "causes-of-french-failure", "northern-circars"],
+  "questions": [
+    {
+      "question": "Arrange the following events in chronological order, from earliest to latest:\n1. Battle of Ambur\n2. Capture of Madras by the French\n3. Siege of Arcot\n4. Battle of Wandiwash\nSelect the correct answer using the code given below.",
+      "options": ["1-2-3-4", "2-3-1-4", "1-2-4-3", "2-1-3-4"],
+      "answer": 3,
+      "explanation": "Capture of Madras: 1746 (First War).\nBattle of Ambur: 1749 (Second War).\nSiege of Arcot: 1751 (Second War).\nBattle of Wandiwash: 1760 (Third War).\nSo the order is 2-1-3-4. (Trap: Ambur came before Arcot, though both are in the Second War.)"
+    },
+    {
+      "question": "With reference to the First Carnatic War, consider the following statements:\n1. The English asked Nawab Anwaruddin to restrain the French from attacking Madras.\n2. Anwaruddin sent an army against the French, which was defeated at St Thome.\n3. Madras was returned to the English by the peace that ended the war.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the English appealed to the Nawab, in whose territory Madras lay.\nStatement 2 is correct: angered that the French ignored him, the Nawab sent an army, which a small French force defeated at St Thome.\nStatement 3 is correct: the Treaty of Aix-la-Chapelle (1748) returned Madras.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. During the Second Carnatic War, the English and French companies fought each other in India even though their home countries were at peace in Europe.\n2. In the First Carnatic War, the French were led only by Dupleix, and no French naval commander took part.\n3. The Battle of Ambur was fought during the Second Carnatic War.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Second War (1749–54) came between the War of the Austrian Succession and the Seven Years' War, when England and France were at peace.\nStatement 2 is incorrect: the French fleet under La Bourdonnais captured Madras. (Trap: the word 'only'.)\nStatement 3 is correct: Ambur (1749) opened the Second War.\nSo statements 1 and 3 are correct."
+    },
+    {
+      "question": "Which of the following were English officers who played a major role in the Carnatic Wars?\n1. Stringer Lawrence\n2. Eyre Coote\n3. Bussy\n4. Robert Clive\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2, 3 and 4 only", "1, 2 and 4 only", "1, 2, 3 and 4"],
+      "answer": 2,
+      "explanation": "Stringer Lawrence is correct: he commanded the English forces in the Second War.\nEyre Coote is correct: he won at Wandiwash in 1760.\nBussy is incorrect: he was a French general, known for his role at Hyderabad. (Trap: a French name among English ones.)\nRobert Clive is correct: he captured Arcot in 1751.\nSo 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to the Battle of Wandiwash, consider the following statements:\n1. It was fought on 22 January 1760.\n2. The English force was commanded by Robert Clive.\n3. The French general Bussy was taken prisoner in the battle.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Wandiwash was fought on 22 January 1760.\nStatement 2 is incorrect: Sir Eyre Coote led the English. Clive is linked with Arcot and Plassey. (Trap: the most famous English name.)\nStatement 3 is correct: Bussy was captured.\nSo only two statements are correct."
+    },
+    {
+      "question": "With reference to the reasons for French failure in India, consider the following statements:\n1. The English had three important bases, Calcutta, Madras and Bombay, whereas the French depended mainly on Pondicherry.\n2. The French government was more concerned with its ambitions in Europe than with India.\n3. Count de Lally was known for his tact and his good relations with French officers and Indian allies.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the English had three Presidency towns, so the loss of one base did not cripple them.\nStatement 2 is correct: France kept spending its strength on wars in Europe.\nStatement 3 is incorrect: Lally was known for his harsh temper and quarrelled with his own officers. (Trap: the opposite claim.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Bussy secured the Northern Circars for the French from Salabat Jung.\n2. Lally recalled Bussy from Hyderabad to strengthen the French in the Carnatic.\n3. An English force under Colonel Forde captured Masulipatnam in 1759.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the Northern Circars were granted to the French through Bussy's influence.\nStatement 2 is correct: Lally called Bussy south, which weakened the French in the Deccan.\nStatement 3 is correct: Forde took Masulipatnam in 1759, and the Northern Circars then passed into English hands.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nTreaty – War it ended\n1. Treaty of Aix-la-Chapelle – First Carnatic War\n2. Treaty of Pondicherry – Second Carnatic War\n3. Treaty of Paris (1763) – First Carnatic War\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: Aix-la-Chapelle (1748) ended the First War.\nPair 2 is correctly matched: Pondicherry ended the Second War.\nPair 3 is incorrectly matched: the Treaty of Paris (1763) ended the Third War.\nSo only two pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\n1. Chanda Sahib was the son-in-law of Dost Ali, a former Nawab of Carnatic.\n2. Muhammad Ali, the English-backed claimant, was a son of Anwaruddin.\n3. Nasir Jung was supported by the French in his claim to Hyderabad.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Chanda Sahib based his claim on being Dost Ali's son-in-law.\nStatement 2 is correct: Muhammad Ali was Anwaruddin's son.\nStatement 3 is incorrect: the French backed Muzaffar Jung. Nasir Jung was his rival. (Trap: the two Hyderabad claimants swapped.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the Treaty of Paris (1763), consider the following statements:\n1. The French could keep their trading settlements in India, but only as unfortified trading centres.\n2. Chandernagore was among the settlements returned to the French.\n3. The French gave up all their settlements in India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the factories were restored but could not be fortified. (Note: 'only' is true here.)\nStatement 2 is correct: Chandernagore, captured by Clive in 1757, was given back.\nStatement 3 is incorrect: Pondicherry, Mahe, Chandernagore and others went back to France. (Trap: 'all'.)\nSo statements 1 and 2 are correct."
+    }
+  ]
+}

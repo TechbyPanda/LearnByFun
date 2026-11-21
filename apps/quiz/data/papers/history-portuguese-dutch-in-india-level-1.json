@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-1",
+  "name": "History – Portuguese & Dutch in India (Level 1)",
+  "tags": ["history", "level-1"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch"],
+  "questions": [
+    {
+      "question": "Who was the first European to reach India by the sea route?",
+      "options": ["Christopher Columbus", "Ferdinand Magellan", "Vasco da Gama", "James Cook"],
+      "answer": 2,
+      "explanation": "Vasco da Gama, a Portuguese sailor, reached Calicut in 1498 by sailing around Africa.\nChristopher Columbus reached America in 1492, Magellan led the first voyage around the world, and James Cook explored the Pacific much later."
+    },
+    {
+      "question": "At which Indian port did Vasco da Gama land in 1498?",
+      "options": ["Calicut", "Surat", "Madras", "Calcutta"],
+      "answer": 0,
+      "explanation": "Vasco da Gama landed at Calicut on the Malabar coast (present-day Kerala) in 1498.\nSurat, Madras and Calcutta became important later, mainly as English trading centres."
+    },
+    {
+      "question": "Vasco da Gama came from which European country?",
+      "options": ["Spain", "England", "France", "Portugal"],
+      "answer": 3,
+      "explanation": "Vasco da Gama was a Portuguese navigator sent by the King of Portugal.\nSpain, England and France sent their own explorers and companies, but not Vasco da Gama."
+    },
+    {
+      "question": "What was the title of the ruler of Calicut who received Vasco da Gama?",
+      "options": ["Nizam", "Zamorin", "Peshwa", "Nawab"],
+      "answer": 1,
+      "explanation": "The Hindu ruler of Calicut was called the Zamorin.\nNizam was the title of the ruler of Hyderabad, Peshwa was the chief minister of the Marathas, and Nawab was a title of Muslim governors such as those of Bengal."
+    },
+    {
+      "question": "The Dutch traders who came to India belonged to which present-day country?",
+      "options": ["Italy", "Netherlands", "Russia", "Spain"],
+      "answer": 1,
+      "explanation": "The Dutch are the people of the Netherlands (Holland). They formed the Dutch East India Company in 1602.\nItaly, Russia and Spain did not set up trading companies in India like the Dutch."
+    },
+    {
+      "question": "Which place became the capital of the Portuguese in India?",
+      "options": ["Pondicherry", "Bombay", "Goa", "Surat"],
+      "answer": 2,
+      "explanation": "Goa was the capital of Portuguese possessions in India from 1530.\nPondicherry was the French centre, Surat was an important English and Mughal port, and Bombay went to the English."
+    },
+    {
+      "question": "Which of the following crops was brought to India by the Portuguese?",
+      "options": ["Tobacco", "Rice", "Wheat", "Cotton"],
+      "answer": 0,
+      "explanation": "The Portuguese brought tobacco from the Americas to India.\nRice, wheat and cotton were grown in India for thousands of years before the Europeans arrived."
+    },
+    {
+      "question": "In which year did Goa become a part of India after Portuguese rule ended?",
+      "options": ["1947", "1950", "1971", "1961"],
+      "answer": 3,
+      "explanation": "Goa was freed from Portuguese rule in 1961.\nIndia became independent in 1947, the Constitution came into force in 1950, and 1971 is the year of the Bangladesh war."
+    },
+    {
+      "question": "Where did the Dutch set up their first factory (trading post) in India?",
+      "options": ["Masulipatnam", "Delhi", "Agra", "Lahore"],
+      "answer": 0,
+      "explanation": "The Dutch set up their first factory at Masulipatnam, a port on the east coast (present-day Andhra Pradesh), in 1605.\nDelhi, Agra and Lahore are inland cities, not sea ports."
+    },
+    {
+      "question": "Bombay was given to the King of England as part of a wedding gift (dowry) by which country?",
+      "options": ["France", "Portugal", "Netherlands", "Denmark"],
+      "answer": 1,
+      "explanation": "Portugal gave Bombay to King Charles II of England in 1661 when he married the Portuguese princess Catherine of Braganza.\nFrance, the Netherlands and Denmark had no role in this marriage."
+    }
+  ]
+}

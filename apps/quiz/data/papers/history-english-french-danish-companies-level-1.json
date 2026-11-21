@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-1",
+  "name": "History – English, French & Danish Companies (Level 1)",
+  "tags": ["history", "level-1"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company"],
+  "questions": [
+    {
+      "question": "In which year did the English East India Company receive its royal charter?",
+      "options": ["1757", "1857", "1600", "1947"],
+      "answer": 2,
+      "explanation": "The English East India Company received its charter on 31 December 1600.\n1757 is the Battle of Plassey, 1857 is the Revolt, and 1947 is Independence."
+    },
+    {
+      "question": "Which English ruler granted the charter to the English East India Company?",
+      "options": ["Queen Elizabeth I", "Queen Victoria", "Queen Mary II", "Queen Anne"],
+      "answer": 0,
+      "explanation": "Queen Elizabeth I granted the charter in 1600.\nQueen Victoria ruled much later (1837-1901) and became Empress of India in 1877. Mary II and Anne ruled in the late 17th and early 18th centuries."
+    },
+    {
+      "question": "Pondicherry was the main settlement in India of which European power?",
+      "options": ["The English", "The Danes", "The Portuguese", "The French"],
+      "answer": 3,
+      "explanation": "Pondicherry (Puducherry) was the chief French settlement in India.\nThe English had Madras, Bombay and Calcutta; the Danes had Tranquebar and Serampore; the Portuguese had Goa."
+    },
+    {
+      "question": "Fort St George was built by the English at:",
+      "options": ["Surat", "Madras", "Goa", "Pondicherry"],
+      "answer": 1,
+      "explanation": "Fort St George was built at Madras (Chennai) after Francis Day obtained the site in 1639.\nSurat was an English factory without this fort, Goa was Portuguese and Pondicherry was French."
+    },
+    {
+      "question": "Which present-day city grew out of the villages of Sutanuti, Gobindapur and Kalikata?",
+      "options": ["Mumbai", "Kolkata", "Chennai", "Surat"],
+      "answer": 1,
+      "explanation": "Kolkata (Calcutta) grew out of the three villages Sutanuti, Gobindapur and Kalikata, which the English obtained in 1698.\nMumbai grew from Bombay island, Chennai from Madras, and Surat is an old port of Gujarat."
+    },
+    {
+      "question": "The Danish settlement of Tranquebar lies on the coast of present-day:",
+      "options": ["Gujarat", "Kerala", "West Bengal", "Tamil Nadu"],
+      "answer": 3,
+      "explanation": "Tranquebar (Tharangambadi) is on the Coromandel coast in present-day Tamil Nadu.\nThe other Danish settlement, Serampore, is in West Bengal, but Tranquebar is not."
+    },
+    {
+      "question": "Sir Thomas Roe, an English ambassador, visited the court of which Mughal emperor?",
+      "options": ["Jahangir", "Babur", "Aurangzeb", "Bahadur Shah Zafar"],
+      "answer": 0,
+      "explanation": "Sir Thomas Roe stayed at the court of Jahangir from 1615 to 1619.\nBabur founded the Mughal Empire in 1526, Aurangzeb ruled 1658-1707, and Bahadur Shah Zafar was the last Mughal emperor."
+    },
+    {
+      "question": "Which Indian product, used to make a blue dye, was bought in large amounts by European companies?",
+      "options": ["Tea", "Coffee", "Indigo", "Rubber"],
+      "answer": 2,
+      "explanation": "Indigo gives a blue dye and was a major export from India.\nTea, coffee and rubber are not dyes."
+    },
+    {
+      "question": "The island of Bombay came to the English king Charles II as dowry when he married a princess of:",
+      "options": ["France", "Denmark", "Holland", "Portugal"],
+      "answer": 3,
+      "explanation": "Bombay came to Charles II in 1661 as dowry on his marriage to Catherine of Braganza, a Portuguese princess.\nFrance, Denmark and Holland had no part in this."
+    },
+    {
+      "question": "Which port in Gujarat was the main early centre of the English East India Company on the west coast?",
+      "options": ["Surat", "Madras", "Calcutta", "Pondicherry"],
+      "answer": 0,
+      "explanation": "Surat in Gujarat was the early chief English centre on the west coast (factory set up in 1613).\nMadras and Pondicherry are on the east coast and Calcutta is in Bengal."
+    }
+  ]
+}

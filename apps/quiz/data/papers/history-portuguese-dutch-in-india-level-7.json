@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-7",
+  "name": "History – Portuguese & Dutch in India (Level 7)",
+  "tags": ["history", "level-7"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "european-trade", "decline-of-portuguese"],
+  "questions": [
+    {
+      "question": "Arrange the following events in chronological order (earliest to latest):\n1. Capture of Goa by Albuquerque\n2. Battle of Diu won by Almeida\n3. Shifting of the Portuguese capital from Cochin to Goa\n4. Acquisition of Bassein from Bahadur Shah\nSelect the correct answer using the code given below.",
+      "options": ["2-1-3-4", "1-2-3-4", "2-1-4-3", "1-2-4-3"],
+      "answer": 0,
+      "explanation": "Battle of Diu: 1509.\nCapture of Goa: 1510.\nCapital shifted to Goa by Nino da Cunha: 1530.\nBassein acquired: 1534.\n(Trap: Diu came one year before Goa, and Goa became the capital twenty years after its capture.)\nSo the order is 2-1-3-4."
+    },
+    {
+      "question": "With reference to the Portuguese cartaz system, consider the following statements:\n1. It was a pass issued by the Portuguese to Asian ships sailing in the Arabian Sea.\n2. Ships found sailing without a cartaz were liable to be seized.\n3. It was introduced by the Dutch to control the spice trade of the Indonesian islands.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1, 2 and 3", "1 and 2 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the cartaz was a Portuguese licence that Asian ships had to buy.\nStatement 2 is correct: ships without it could be captured and their cargo confiscated.\nStatement 3 is incorrect: the cartaz was a Portuguese system of the sixteenth century, not a Dutch one. (Trap: a true idea of sea control attached to the wrong power.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the Dutch East India Company, consider the following statements:\n1. Its main interest was the spice trade of the Indonesian archipelago, with Batavia as its chief Asian centre.\n2. In India, textiles became the most important item of its exports.\n3. It captured Cochin from the Portuguese only in the second half of the seventeenth century.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Dutch focused on the spice islands, with Batavia (Jakarta) as the centre of their Asian trade.\nStatement 2 is correct: Indian textiles, bought to exchange for spices and to sell in Europe, became their main export from India.\nStatement 3 is correct: Cochin fell to the Dutch in 1663. (Trap: the word 'only' does not make this statement false.)\nSo all three statements are correct."
+    },
+    {
+      "question": "Which of the following places had Dutch factories or settlements?\n1. Chinsurah\n2. Balasore\n3. Tranquebar\n4. Bimlipatam\nSelect the correct answer using the code given below.",
+      "options": ["1 and 4 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": 1,
+      "explanation": "Item 1 is correct: Chinsurah in Bengal was a Dutch settlement with Fort Gustavus.\nItem 2 is correct: Balasore in Odisha had a Dutch factory.\nItem 3 is incorrect: Tranquebar (Tamil Nadu) was a Danish settlement. (Trap: two small northern European companies are easily confused.)\nItem 4 is correct: Bimlipatam on the Andhra coast was a Dutch factory.\nSo the answer is 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to Afonso de Albuquerque, consider the following statements:\n1. He was the first Portuguese official to hold the title of viceroy in India.\n2. He captured Goa from the Adil Shahi Sultan of Bijapur.\n3. He prohibited the practice of sati in Goa.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "1 only", "1, 2 and 3", "2 and 3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Francisco de Almeida (1505) was the first viceroy; Albuquerque succeeded him as governor. (Trap: 'real founder' is not the same as 'first viceroy'.)\nStatement 2 is correct: Goa was taken from Bijapur in 1510.\nStatement 3 is correct: he banned sati in Goa.\nSo statements 2 and 3 only are correct."
+    },
+    {
+      "question": "With reference to the decline of the Portuguese in India, consider the following statements:\n1. The union of the crowns of Portugal and Spain in 1580 weakened Portuguese interests in the East.\n2. The Portuguese followed a tolerant religious policy that won them the support of Indian rulers.\n3. The Portuguese lost Bassein to the Mughals in 1739.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: after 1580 Portugal was drawn into Spain's wars with the Dutch and English, who attacked Portuguese posts in Asia.\nStatement 2 is incorrect: religious intolerance, including forced conversions and the Goa Inquisition, made Indian rulers hostile.\nStatement 3 is incorrect: Bassein was captured by the Marathas under Chimaji Appa. (Trap: the year is right but the power is wrong.)\nSo only one statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Bombay was transferred to the English Crown in 1661 as part of the dowry of Catherine of Braganza.\n2. Charles II later leased Bombay to the English East India Company.\n3. The Portuguese settlement at Hooghly was established with the permission of Shah Jahan.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Bombay came to Charles II on his marriage to the Portuguese princess Catherine of Braganza.\nStatement 2 is correct: in 1668 the Crown leased Bombay to the East India Company.\nStatement 3 is incorrect: Akbar allowed the settlement; Shah Jahan was the emperor who captured it in 1632. (Trap: the right emperor for the wrong event.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Arrange the following European trading companies in the order of their formation (earliest to latest):\n1. Danish East India Company\n2. Dutch East India Company\n3. French East India Company\n4. English East India Company\nSelect the correct answer using the code given below.",
+      "options": ["2-4-1-3", "4-2-1-3", "4-2-3-1", "2-4-3-1"],
+      "answer": 1,
+      "explanation": "English East India Company: 1600.\nDutch East India Company (VOC): 1602.\nDanish East India Company: 1616.\nFrench East India Company: 1664.\n(Trap: the Dutch reached the eastern seas early, but the English company was formed two years before the VOC.)\nSo the order is 4-2-1-3."
+    },
+    {
+      "question": "Consider the following statements:\n1. In the Battle of Colachel (1741), Marthanda Varma of Travancore defeated the Dutch.\n2. The Battle of Bedara (1759) was fought in Bengal between the English and the Dutch.\n3. The Battle of Diu (1509) was fought exclusively between the Portuguese and the navy of the Sultan of Gujarat.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Colachel ended Dutch power on the Malabar coast.\nStatement 2 is correct: at Bedara, near Chinsurah, the English defeated the Dutch.\nStatement 3 is incorrect: the Portuguese fought a combined fleet of Gujarat, Mamluk Egypt and the Zamorin of Calicut. (Trap: the word 'exclusively'.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Which of the following places were under Portuguese control when India became independent in 1947?\n1. Goa\n2. Daman\n3. Diu\n4. Bombay\nSelect the correct answer using the code given below.",
+      "options": ["1 only", "1 and 2 only", "1, 2 and 3 only", "1, 2, 3 and 4"],
+      "answer": 2,
+      "explanation": "Goa, Daman and Diu stayed Portuguese until 1961, when they were freed and joined India.\nBombay is incorrect: it passed to the English Crown in 1661 as dowry, nearly three centuries earlier. (Trap: Bombay was once Portuguese.)\nSo the answer is 1, 2 and 3 only."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-5",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 5)",
+  "tags": ["history", "level-5"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "dupleix", "causes-of-french-failure"],
+  "questions": [
+    {
+      "question": "With reference to the capture of Madras in 1746, consider the following statements:\n1. The French fleet was commanded by La Bourdonnais, the French Governor of Mauritius.\n2. Dupleix and La Bourdonnais disagreed over whether Madras should be kept or ransomed back to the English.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: La Bourdonnais, Governor of Mauritius (Ile de France), brought the fleet that took Madras.\nStatement 2 is correct: La Bourdonnais agreed to give Madras back for a ransom, but Dupleix wanted to keep it, and they quarrelled.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements about the Battle of St Thome (1746):\n1. The French force in this battle was commanded by Dupleix himself.\n2. The battle was fought on the Adyar river near Madras.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the small French force was led by Captain Paradis. Dupleix stayed at Pondicherry as Governor.\nStatement 2 is correct: the battle was fought on the Adyar river near Madras.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Treaty of Aix-la-Chapelle gave Madras permanently to the French.\n2. The First Carnatic War was fought from 1749 to 1754.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the treaty returned Madras to the English.\nStatement 2 is incorrect: the First Carnatic War lasted from 1746 to 1748. The years 1749–54 are the Second War.\nSo neither statement is correct."
+    },
+    {
+      "question": "With reference to the Second Carnatic War, consider the following statements:\n1. In Hyderabad, the French backed Muzaffar Jung, a grandson of Nizam-ul-Mulk.\n2. In the Carnatic, the English backed Chanda Sahib against Anwaruddin.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the French backed Muzaffar Jung (grandson) against Nasir Jung (son of Nizam-ul-Mulk).\nStatement 2 is incorrect: the French backed Chanda Sahib. The English stood with Anwaruddin and then his son Muhammad Ali.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Clive's capture of Arcot in 1751 is seen as a turning point of the Second Carnatic War mainly because it:",
+      "options": ["Ended the War of the Austrian Succession", "Gave the English the Northern Circars", "Forced Chanda Sahib to divert troops from the siege of Trichinopoly", "Led to the immediate fall of Pondicherry"],
+      "answer": 2,
+      "explanation": "Chanda Sahib sent a large part of his army to retake Arcot, his capital. This eased the siege of Trichinopoly, where Muhammad Ali was holding out, and the English position improved. The Northern Circars and Pondicherry belong to the Third War."
+    },
+    {
+      "question": "Which one of the following pairs (Person – Associated with) is correctly matched?",
+      "options": ["Eyre Coote – Siege of Arcot", "Count de Lally – Capture of Madras in 1746", "Godeheu – Battle of Ambur", "Bussy – French influence at the Hyderabad court"],
+      "answer": 3,
+      "explanation": "Bussy kept French influence at the court of Salabat Jung in Hyderabad. Clive, not Coote, is linked with Arcot. La Bourdonnais, not Lally, captured Madras. Godeheu came in 1754, long after Ambur (1749)."
+    },
+    {
+      "question": "With reference to the Third Carnatic War, consider the following statements:\n1. It began after the Seven Years' War in Europe had ended.\n2. Count de Lally captured the English fort of Fort St David in 1758.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Third Carnatic War (1758–63) was fought during the Seven Years' War (1756–63), not after it.\nStatement 2 is correct: soon after arriving, Lally captured Fort St David in 1758.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Lally's recall of Bussy from Hyderabad weakened the French position in the Deccan.\n2. The Battle of Wandiwash was fought in 1761.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: when Bussy was called away, French influence at Hyderabad weakened, and the English moved into the Northern Circars.\nStatement 2 is incorrect: Wandiwash was fought in January 1760. 1761 is the fall of Pondicherry.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Which of the following was a main reason why the French East India Company was weaker than the English Company?",
+      "options": ["It depended heavily on the French government for money and decisions", "It had no settlement on the Coromandel coast", "It was not allowed to trade in Indian textiles", "It had no ships of its own"],
+      "answer": 0,
+      "explanation": "The French Company was controlled by the French government, so it was slow, short of money and affected by the government's other priorities. The English Company was a private company that ran its own affairs. The French did have Pondicherry on the Coromandel coast, traded in textiles and had ships."
+    },
+    {
+      "question": "Consider the following statements:\n1. After Plassey (1757), the English could use Bengal's resources for the war in the south.\n2. The Treaty of Paris (1763) returned the French factories in India, but they could not be fortified.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Bengal's wealth helped the English pay for troops in the Third Carnatic War.\nStatement 2 is correct: the French got back their factories only as unfortified trading centres.\nSo both statements are correct."
+    }
+  ]
+}

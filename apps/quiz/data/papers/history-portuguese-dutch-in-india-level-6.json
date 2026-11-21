@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-6",
+  "name": "History – Portuguese & Dutch in India (Level 6)",
+  "tags": ["history", "level-6"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "portuguese-governors", "european-trade"],
+  "questions": [
+    {
+      "question": "With reference to the arrival of the Portuguese in India, consider the following statements:\n1. Vasco da Gama reached Calicut in 1498 and was received by the Zamorin.\n2. Pedro Alvares Cabral led the second Portuguese expedition to India in 1500.\n3. Vasco da Gama's first voyage to India passed through the Red Sea.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Zamorin of Calicut received Vasco da Gama in 1498.\nStatement 2 is correct: Cabral led the next expedition in 1500.\nStatement 3 is incorrect: he sailed around the Cape of Good Hope; the Red Sea route was controlled by Arab and Egyptian traders. (Trap: the whole point of the voyage was to avoid the Middle Eastern routes.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to Francisco de Almeida, consider the following statements:\n1. He was the first Portuguese viceroy in India.\n2. His Blue Water Policy stressed supremacy at sea rather than territorial expansion.\n3. His son was killed in the Battle of Diu in 1509.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Almeida came as the first viceroy in 1505.\nStatement 2 is correct: the Blue Water Policy aimed to control the Indian Ocean.\nStatement 3 is incorrect: his son Lourenco was killed in the Battle of Chaul (1508); Diu (1509) was the battle in which Almeida took revenge and won. (Trap: Chaul vs Diu.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to Afonso de Albuquerque, consider the following statements:\n1. He captured Goa from the Sultan of Bijapur.\n2. He encouraged Portuguese men to marry Indian women.\n3. He captured Hormuz in the Persian Gulf.\nWhich of the statements given above is/are correct?",
+      "options": ["1, 2 and 3", "1 and 2 only", "2 and 3 only", "1 and 3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Goa was taken from Bijapur in 1510.\nStatement 2 is correct: he encouraged mixed marriages to create a settled population loyal to Portugal.\nStatement 3 is correct: he captured Hormuz in 1515, after Malacca in 1511, to control the entries of the Indian Ocean trade.\nSo all three statements are correct."
+    },
+    {
+      "question": "Which of the following crops were introduced into India by the Portuguese?\n1. Tobacco\n2. Maize\n3. Pineapple\n4. Cotton\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2, 3 and 4 only", "1, 2, 3 and 4", "1, 2 and 3 only"],
+      "answer": 3,
+      "explanation": "Tobacco, maize and pineapple came from the Americas and were brought to India by the Portuguese.\nCotton is incorrect: it was grown and woven in India since the Harappan age. (Trap: a famous trade item is not the same as an introduced crop.)\nSo the answer is 1, 2 and 3 only."
+    },
+    {
+      "question": "With reference to the Portuguese and Gujarat, consider the following statements:\n1. Bahadur Shah of Gujarat ceded Bassein to the Portuguese in 1534.\n2. Bahadur Shah sought Portuguese help because of the threat from the Mughal ruler Humayun.\n3. The Portuguese obtained Diu by defeating Bahadur Shah in an open battle.\nWhich of the statements given above is/are correct?",
+      "options": ["2 only", "1 and 2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Bassein was ceded in 1534 by the Treaty of Bassein.\nStatement 2 is correct: facing Humayun's attack, Bahadur Shah turned to the Portuguese for help.\nStatement 3 is incorrect: in 1535 Bahadur Shah allowed them to build a fort at Diu by agreement; he was later killed (1537) during talks with the Portuguese. (Trap: Diu came by treaty, not conquest.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nDutch settlement – Region\n1. Pulicat – Coromandel coast\n2. Chinsurah – Bengal\n3. Bimlipatam – Malabar coast\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "1 and 2 only"],
+      "answer": 3,
+      "explanation": "Pair 1 is correctly matched: Pulicat, north of Chennai, was the Dutch centre on the Coromandel coast.\nPair 2 is correctly matched: Chinsurah is on the Hooghly river in Bengal.\nPair 3 is incorrectly matched: Bimlipatam is on the Andhra coast of the Bay of Bengal, not the Malabar coast. (Trap: the Dutch Malabar base was Cochin.)\nSo pairs 1 and 2 only are correctly matched."
+    },
+    {
+      "question": "With reference to the Dutch in India, consider the following statements:\n1. The Dutch East India Company was formed in 1602, two years after the English East India Company.\n2. The Dutch captured Cochin from the Portuguese in 1663.\n3. The Dutch made Surat their headquarters in India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the English company was formed in 1600 and the Dutch VOC in 1602.\nStatement 2 is correct: the Dutch took Cochin from the Portuguese in 1663.\nStatement 3 is incorrect: Surat was only a factory; the Dutch headquarters was Pulicat, later Nagapatnam. (Trap: Surat was the English headquarters on the west coast for a time.)\nSo statements 1 and 2 only are correct."
+    },
+    {
+      "question": "With reference to the Portuguese in India, consider the following statements:\n1. The Portuguese settled at Hooghly in Bengal with Akbar's permission.\n2. The Portuguese were expelled from Hooghly by Aurangzeb.\n3. Even after losing Hooghly, the Portuguese held Goa, Daman and Diu until 1961.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Akbar allowed the Portuguese to settle at Hooghly.\nStatement 2 is incorrect: Hooghly was captured in 1632 under Shah Jahan. (Trap: Aurangzeb is the emperor most remembered for harsh policy, but he was not on the throne then.)\nStatement 3 is correct: Goa, Daman and Diu were freed only in 1961, making the Portuguese the last Europeans to leave.\nSo statements 1 and 3 only are correct."
+    },
+    {
+      "question": "Which of the following were among the items the Dutch exported from India?\n1. Indigo\n2. Saltpetre\n3. Raw silk\n4. Opium\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "1, 2, 3 and 4", "2, 3 and 4 only", "1, 3 and 4 only"],
+      "answer": 1,
+      "explanation": "Item 1 is correct: indigo was bought mainly from north India and Gujarat.\nItem 2 is correct: saltpetre, used for gunpowder, came mainly from Bihar.\nItem 3 is correct: raw silk came from Bengal.\nItem 4 is correct: opium from Bihar and Bengal was traded in the Indonesian archipelago.\nSo all four are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Battle of Colachel (1741) was fought between Travancore and the Dutch.\n2. In the Battle of Bedara (1759), the English defeated the Dutch.\n3. Under the Anglo-Dutch Treaty of 1824, the Dutch withdrew from India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Marthanda Varma of Travancore defeated the Dutch at Colachel.\nStatement 2 is correct: the English defeated the Dutch at Bedara in Bengal in 1759.\nStatement 3 is correct: by the 1824 treaty the Dutch handed their Indian settlements to the British and kept the Indonesian islands.\nSo all three statements are correct."
+    }
+  ]
+}

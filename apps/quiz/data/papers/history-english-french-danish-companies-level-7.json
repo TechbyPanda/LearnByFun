@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-7",
+  "name": "History – English, French & Danish Companies (Level 7)",
+  "tags": ["history", "level-7"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company"],
+  "questions": [
+    {
+      "question": "Arrange the following events from earliest to latest:\n1. Battle of Swally\n2. Golden Farman of the Sultan of Golconda\n3. Grant of Madras to Francis Day\n4. Arrival of Sir Thomas Roe at Jahangir's court\nSelect the correct answer using the code given below.",
+      "options": ["4-1-2-3", "1-2-4-3", "1-4-3-2", "1-4-2-3"],
+      "answer": 3,
+      "explanation": "Battle of Swally: 1612.\nThomas Roe at Jahangir's court: 1615.\nGolden Farman: 1632.\nGrant of Madras: 1639.\nSo the order is 1-4-2-3. (Trap: Roe's mission came after Swally, not before it.)"
+    },
+    {
+      "question": "With reference to the French in India, consider the following statements:\n1. The French East India Company depended heavily on royal patronage and state funds.\n2. Pondicherry was the only French settlement on the Coromandel coast.\n3. Chandernagore lies on the Hooghly river.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 and 2 only", "2 and 3 only", "3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the company was set up by the state under Colbert and relied on royal support.\nStatement 2 is incorrect: Karaikal was also a French settlement on the Coromandel coast. (Trap: 'only'.)\nStatement 3 is correct: Chandernagore is on the Hooghly in Bengal.\nSo only 1 and 3 are correct."
+    },
+    {
+      "question": "With reference to the Danes in India, consider the following statements:\n1. The Danish settlement at Serampore in Bengal was set up in 1755.\n2. The Baptist missionaries William Carey, Joshua Marshman and William Ward worked from Danish Serampore.\n3. Bartholomaeus Ziegenbalg translated the New Testament into Tamil at Tranquebar.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Serampore became Danish in 1755.\nStatement 2 is correct: the 'Serampore trio' worked under Danish protection, since the English company then discouraged missionaries in its territory.\nStatement 3 is correct: Ziegenbalg, a Lutheran missionary who came to Tranquebar in 1706, translated the New Testament into Tamil.\nSo all three statements are correct."
+    },
+    {
+      "question": "Which of the following grants to the English were made by a Mughal emperor or a Mughal subahdar?\n1. Grant of Madras (1639)\n2. Trading rights in Bengal (1651)\n3. The Golden Farman (1632)\n4. Duty-free trade in Bengal (1717)\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "2 and 4 only", "2, 3 and 4 only", "1, 2 and 4 only"],
+      "answer": 1,
+      "explanation": "Grant 1 is not Mughal: Madras was granted by the Raja of Chandragiri.\nGrant 2 is Mughal: Shah Shuja, subahdar of Bengal.\nGrant 3 is not Mughal: the Sultan of Golconda issued it. (Trap: the word 'farman' suggests a Mughal order.)\nGrant 4 is Mughal: Emperor Farrukhsiyar.\nSo 2 and 4 only."
+    },
+    {
+      "question": "With reference to the rise of Calcutta, consider the following statements:\n1. The English obtained the zamindari of Sutanuti, Gobindapur and Kalikata in 1698.\n2. Fort William was named after King William III.\n3. Job Charnock himself obtained the zamindari of the three villages in 1698.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the zamindari was obtained in 1698 from the subahdar Azim-us-Shan.\nStatement 2 is correct: Fort William honoured William III.\nStatement 3 is incorrect: Job Charnock died in 1693; he founded Sutanuti in 1690 but did not obtain the 1698 zamindari. (Trap: a true person attached to the wrong event.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The charter of 1600 gave the English East India Company a permanent monopoly of eastern trade.\n2. Sir Thomas Roe obtained trading privileges from Emperor Shah Jahan.\n3. The first English factory on the east coast was set up at Madras in 1639.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the monopoly was for 15 years. (Trap: 'permanent'.)\nStatement 2 is incorrect: Roe (1615-1619) dealt with Jahangir.\nStatement 3 is incorrect: the first English factory on the east coast was at Masulipatnam (1611); Madras came in 1639. (Trap: 'first'.)\nSo none of the statements is correct."
+    },
+    {
+      "question": "With reference to the English and the Mughals, consider the following statements:\n1. The Child's War took place during the reign of Aurangzeb.\n2. At the end of the Child's War the Mughals permanently expelled the English from Bombay.\n3. The English moved their western headquarters to Bombay only after the Child's War ended.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the war (1686-1690) was fought against Aurangzeb.\nStatement 2 is incorrect: the English were pardoned after paying a fine and kept Bombay.\nStatement 3 is incorrect: the shift from Surat to Bombay took place in 1687, while the war was going on. (Trap: sequence.)\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following pairs:\nSettlement – Local authority who granted it\n1. Pondicherry – Sher Khan Lodi\n2. Chandernagore – Shaista Khan\n3. Tranquebar – Nayak of Thanjavur\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: Sher Khan Lodi, the Bijapur governor, granted the site of Pondicherry (1674).\nPair 2 is correctly matched: Shaista Khan, subahdar of Bengal, allowed the French settlement at Chandernagore.\nPair 3 is correctly matched: the Nayak of Thanjavur granted Tranquebar to the Danes (1620).\nSo all three pairs are correctly matched."
+    },
+    {
+      "question": "With reference to the formation of the European East India companies, consider the following statements:\n1. The English company was formed before the Dutch company.\n2. The Danish company was formed before the French company.\n3. The Danish company was formed before the English company.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "1 and 2 only", "2 and 3 only"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: English 1600, Dutch 1602. (Trap: the Dutch reached India earlier, but their company was formed later.)\nStatement 2 is correct: Danish 1616, French 1664.\nStatement 3 is incorrect: the Danish company (1616) came after the English one (1600).\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the French settlements in India, consider the following statements:\n1. Mahe is on the Malabar coast.\n2. Yanam is in the Godavari delta.\n3. Karaikal was acquired by the French before Pondicherry.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Mahe (1725) is on the Malabar coast.\nStatement 2 is correct: Yanam is near the mouth of the Godavari.\nStatement 3 is incorrect: Karaikal came in 1739, long after Pondicherry (1674).\nSo only 1 and 2 are correct."
+    }
+  ]
+}

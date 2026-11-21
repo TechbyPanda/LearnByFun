@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-4",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 4)",
+  "tags": ["history", "level-4"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "siege-of-arcot", "treaty-of-paris"],
+  "questions": [
+    {
+      "question": "With reference to the First Carnatic War, consider the following statements:\n1. It was fought in the background of the War of the Austrian Succession in Europe.\n2. It was ended by the Treaty of Paris.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the First Carnatic War (1746–48) was the Indian part of the War of the Austrian Succession.\nStatement 2 is incorrect: it was ended by the Treaty of Aix-la-Chapelle (1748). The Treaty of Paris (1763) ended the Third War.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Robert Clive's capture of Arcot in 1751 was mainly meant to:",
+      "options": ["Help the Nizam against the Marathas", "Capture the French headquarters at Pondicherry", "Relieve pressure on Muhammad Ali, who was besieged at Trichinopoly", "Protect Madras from the Dutch"],
+      "answer": 2,
+      "explanation": "Muhammad Ali, the English-backed claimant, was besieged at Trichinopoly by Chanda Sahib and the French. Clive attacked Arcot, Chanda Sahib's capital, to force him to divert troops away from Trichinopoly."
+    },
+    {
+      "question": "With reference to the Second Carnatic War, consider the following statements:\n1. The English supported Chanda Sahib's claim to be Nawab of Carnatic.\n2. Muhammad Ali, son of Anwaruddin, was backed by the English.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Chanda Sahib was backed by the French.\nStatement 2 is correct: the English backed Muhammad Ali, son of Anwaruddin.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Battle of Wandiwash was fought in 1757.\n2. The French at Wandiwash were led by Dupleix.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Wandiwash was fought in 1760. 1757 is the year of Plassey.\nStatement 2 is incorrect: the French were led by Count de Lally. Dupleix had been recalled in 1754.\nSo neither statement is correct."
+    },
+    {
+      "question": "In the 18th century, the Nawab of Carnatic was formally a subordinate of:",
+      "options": ["The Peshwa", "The Nizam of Hyderabad (Subahdar of the Deccan)", "The Nawab of Bengal", "The Raja of Mysore"],
+      "answer": 1,
+      "explanation": "The Carnatic was a part of the Mughal Deccan, so its Nawab was formally under the Nizam of Hyderabad, the Subahdar of the Deccan. This is why the Hyderabad and Carnatic disputes became linked."
+    },
+    {
+      "question": "Consider the following statements about the Battle of St Thome (1746):\n1. It showed that a small, disciplined European-trained force could defeat a much larger Indian army.\n2. In this battle the English defeated the army of the Nawab of Carnatic.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: a small French force defeated the Nawab's much larger army, which showed the strength of European-trained troops.\nStatement 2 is incorrect: it was the French, under Captain Paradis, who defeated the Nawab Anwaruddin's army.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "After which battle did the English gain the wealth of Bengal, which helped them win the Third Carnatic War?",
+      "options": ["Battle of Wandiwash", "Battle of Ambur", "Battle of Buxar", "Battle of Plassey"],
+      "answer": 3,
+      "explanation": "After Plassey (1757) the English controlled Bengal's resources and could fund the war in the south. Buxar (1764) came after the Third Carnatic War had ended, and Wandiwash and Ambur were battles in the Carnatic itself."
+    },
+    {
+      "question": "Consider the following statements:\n1. Dupleix was recalled to France in 1754.\n2. Godeheu, who replaced Dupleix, made peace with the English through the Treaty of Pondicherry.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the French Company recalled Dupleix in 1754 because of the cost of his wars.\nStatement 2 is correct: Godeheu concluded the Treaty of Pondicherry, which ended the Second Carnatic War.\nSo both statements are correct."
+    },
+    {
+      "question": "With reference to the Treaty of Paris (1763), consider the following statements:\n1. It restored Pondicherry to the French.\n2. Under it, the French could not fortify their settlements in India.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Pondicherry and the other French factories were returned.\nStatement 2 is correct: they were returned only as trading centres and could not be fortified.\nSo both statements are correct."
+    },
+    {
+      "question": "Which French general was taken prisoner by the English at the Battle of Wandiwash?",
+      "options": ["Count de Lally", "Bussy", "Dupleix", "Paradis"],
+      "answer": 1,
+      "explanation": "Bussy was captured at Wandiwash. Lally, the French commander, escaped to Pondicherry and surrendered there in 1761. Dupleix had left India in 1754."
+    }
+  ]
+}

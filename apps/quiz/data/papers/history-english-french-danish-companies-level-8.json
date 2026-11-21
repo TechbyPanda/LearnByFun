@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-8",
+  "name": "History – English, French & Danish Companies (Level 8)",
+  "tags": ["history", "level-8"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company", "colonial-trade"],
+  "questions": [
+    {
+      "question": "With reference to the trade of the European companies in 17th and early 18th century India, consider the following statements:\n1. Imports of Indian calicoes into England grew so large that laws were later passed in England to restrict them.\n2. Saltpetre was in demand in Europe because it was needed to make gunpowder.\n3. The companies paid for Indian goods largely in silver bullion.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Calico Acts (1700 and 1721) restricted Indian printed cottons to protect English textile makers.\nStatement 2 is correct: saltpetre was the key ingredient of gunpowder.\nStatement 3 is correct: Europe had few goods India wanted, so the companies paid mostly in silver.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nPerson – Role\n1. William Hawkins – English envoy at the court of Jahangir\n2. Francois Martin – Founder of Pondicherry\n3. Francis Day – Founder of Fort William\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: Hawkins reached Jahangir's court in 1609.\nPair 2 is correctly matched: Francois Martin founded Pondicherry in 1674.\nPair 3 is incorrectly matched: Francis Day founded Madras and Fort St George (1639); Fort William is at Calcutta. (Trap: two English forts.)\nSo only two pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: In 1687 the English East India Company made Bombay its chief centre on the west coast in place of Surat.\nStatement-II: Bombay, an island with a fine natural harbour, was safer than Surat, which had been sacked by Shivaji.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 0,
+      "explanation": "Statement-I is correct: the western headquarters moved from Surat to Bombay in 1687.\nStatement-II is correct: Shivaji sacked Surat in 1664 and 1670, while Bombay's island position and harbour made it easier to defend.\nThe security of Bombay is the reason for the shift, so Statement-II explains Statement-I."
+    },
+    {
+      "question": "With reference to the farman issued by Farrukhsiyar in 1717, consider the following statements:\n1. It was obtained from Emperor Aurangzeb by the Surman mission.\n2. Under it, the Company paid Rs 10,000 a year for duty-free trade in Bengal.\n3. It barred the Company from issuing dastaks (trade passes).\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: Aurangzeb died in 1707; the farman came from Farrukhsiyar.\nStatement 2 is incorrect: the payment for Bengal was Rs 3,000 a year; Rs 10,000 was the yearly payment for Surat. (Trap: figures swapped.)\nStatement 3 is incorrect: the farman allowed the Company to issue dastaks, which were later misused for private trade.\nSo none of the statements is correct."
+    },
+    {
+      "question": "With reference to the Danes in India, consider the following statements:\n1. Tranquebar was obtained from the Nayak of Thanjavur.\n2. Serampore College was founded by the Serampore missionaries in Danish territory.\n3. The Danes kept Serampore until India became independent.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the Nayak of Thanjavur granted Tranquebar in 1620.\nStatement 2 is correct: Carey, Marshman and Ward founded Serampore College in 1818.\nStatement 3 is incorrect: the Danes sold Serampore and Tranquebar to the British in 1845. (Trap: confusing with the French, who held their settlements till after 1947.)\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nSettlement – Location\n1. Chandernagore – Hooghly river\n2. Masulipatnam – Malabar coast\n3. Karaikal – Konkan coast\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 0,
+      "explanation": "Pair 1 is correctly matched: Chandernagore is on the Hooghly in Bengal.\nPair 2 is incorrectly matched: Masulipatnam is on the Coromandel coast, in the Krishna delta.\nPair 3 is incorrectly matched: Karaikal is on the Coromandel coast, south of Pondicherry.\nSo only one pair is correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Pondicherry was out of French hands for a few years in the 1690s.\nStatement-II: The English captured Pondicherry in 1693.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 2,
+      "explanation": "Statement-I is correct: Pondicherry was lost in 1693 and restored by the Treaty of Ryswick in 1697.\nStatement-II is incorrect: it was the Dutch, not the English, who captured Pondicherry in 1693. (Trap: the English are the obvious rival, but not the right one here.)"
+    },
+    {
+      "question": "With reference to the English in Bengal and Odisha, consider the following statements:\n1. Factories were set up at Hariharpur and Balasore in 1633.\n2. Shah Shuja allowed the English to trade in Bengal in 1651 for Rs 3,000 a year.\n3. Job Charnock set up a factory at Sutanuti in 1690.\n4. Fort William became the seat of a separate Bengal Presidency in 1700.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "Only three", "All four"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Hariharpur and Balasore (Odisha) date from 1633.\nStatement 2 is correct: Shah Shuja's grant of 1651 fixed Rs 3,000 a year.\nStatement 3 is correct: Charnock founded the Sutanuti factory in 1690.\nStatement 4 is correct: in 1700 Bengal became a separate presidency with Fort William as its seat.\nSo all four statements are correct."
+    },
+    {
+      "question": "Arrange the following European trading companies in the order in which they were formed, from earliest to latest:\n1. French East India Company\n2. Danish East India Company\n3. English East India Company\n4. Dutch East India Company\nSelect the correct answer using the code given below.",
+      "options": ["3-4-2-1", "4-3-2-1", "3-4-1-2", "4-3-1-2"],
+      "answer": 0,
+      "explanation": "English East India Company: 1600.\nDutch East India Company (VOC): 1602.\nDanish East India Company: 1616.\nFrench East India Company: 1664.\nSo the order is 3-4-2-1. (Trap: the Dutch reached India before the English, but their company was formed two years later.)"
+    },
+    {
+      "question": "Which of the following European settlements were located on the Coromandel coast?\n1. Pondicherry\n2. Mahe\n3. Karaikal\n4. Tranquebar\nSelect the correct answer using the code given below.",
+      "options": ["1 and 3 only", "1, 3 and 4 only", "1, 2 and 3 only", "2, 3 and 4 only"],
+      "answer": 1,
+      "explanation": "Pondicherry is correct: French, on the Coromandel coast.\nMahe is incorrect: French, but on the Malabar coast. (Trap: same power, other coast.)\nKaraikal is correct: French, on the Coromandel coast.\nTranquebar is correct: Danish, on the Coromandel coast.\nSo the answer is 1, 3 and 4 only."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-3",
+  "name": "History – Portuguese & Dutch in India (Level 3)",
+  "tags": ["history", "level-3"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "portuguese-governors", "dutch-settlements"],
+  "questions": [
+    {
+      "question": "In the naval Battle of Diu (1509), the Portuguese under Francisco de Almeida defeated the combined fleet of:",
+      "options": ["Gujarat, Egypt and the Zamorin", "Bijapur, Golconda and the Zamorin", "Gujarat, Persia and Bijapur", "The Mughals, Gujarat and Egypt"],
+      "answer": 0,
+      "explanation": "In 1509 Almeida defeated the joint fleet of the Sultan of Gujarat, the Mamluk Sultan of Egypt and the Zamorin of Calicut, giving the Portuguese control of the Arabian Sea.\nBijapur, Golconda and Persia were not part of this alliance, and the Mughal empire was founded only in 1526."
+    },
+    {
+      "question": "The policy of Francisco de Almeida, which aimed at Portuguese supremacy on the sea rather than conquest of land, is known as the:",
+      "options": ["Policy of Ring Fence", "Policy of Subsidiary Alliance", "Blue Water Policy", "Forward Policy"],
+      "answer": 2,
+      "explanation": "Almeida's Blue Water Policy sought control of the Indian Ocean through naval power.\nRing Fence was Warren Hastings' policy, Subsidiary Alliance was Lord Wellesley's, and Forward Policy is linked with later British frontier policy."
+    },
+    {
+      "question": "In 1530, Nino da Cunha shifted the Portuguese headquarters in India:",
+      "options": ["From Calicut to Goa", "From Cochin to Goa", "From Cannanore to Goa", "From Goa to Bassein"],
+      "answer": 1,
+      "explanation": "Nino da Cunha moved the Portuguese capital from Cochin to Goa in 1530.\nCalicut was ruled by the hostile Zamorin, Cannanore was only a factory, and Bassein was acquired later, in 1534."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Francisco de Almeida – Capture of Goa", "Afonso de Albuquerque – Battle of Diu (1509)", "Nino da Cunha – Capture of Malacca", "Afonso de Albuquerque – Capture of Hormuz"],
+      "answer": 3,
+      "explanation": "Albuquerque captured Hormuz in the Persian Gulf in 1515, so this pair is correct.\nGoa (1510) and Malacca (1511) were captured by Albuquerque, not by Almeida or Nino da Cunha, and the Battle of Diu (1509) was won by Almeida."
+    },
+    {
+      "question": "The Dutch fort at Chinsurah in Bengal was named:",
+      "options": ["Fort Geldria", "Fort St. George", "Fort William", "Fort Gustavus"],
+      "answer": 3,
+      "explanation": "The Dutch fort at Chinsurah was Fort Gustavus.\nFort Geldria was the Dutch fort at Pulicat, while Fort St. George (Madras) and Fort William (Calcutta) were English forts."
+    },
+    {
+      "question": "Which one of the following pairs of Dutch settlement and region is correctly matched?",
+      "options": ["Pulicat – Malabar coast", "Chinsurah – Bengal", "Masulipatnam – Gujarat coast", "Bimlipatam – Konkan coast"],
+      "answer": 1,
+      "explanation": "Chinsurah lies on the Hooghly river in Bengal, so this pair is correct.\nPulicat is on the Coromandel coast, and Masulipatnam and Bimlipatam are on the Andhra coast of the Bay of Bengal, not on the west coast."
+    },
+    {
+      "question": "The Portuguese settlement at Hooghly in Bengal was captured in 1632 by which Mughal emperor?",
+      "options": ["Shah Jahan", "Jahangir", "Aurangzeb", "Akbar"],
+      "answer": 0,
+      "explanation": "Shah Jahan's forces captured Hooghly from the Portuguese in 1632.\nAkbar had earlier allowed the Portuguese to settle there, Jahangir died in 1627, and Aurangzeb became emperor only in 1658."
+    },
+    {
+      "question": "The Battle of Bedara (1759) was fought between:",
+      "options": ["The English and the French", "The English and the Portuguese", "The English and the Dutch", "The Dutch and the Portuguese"],
+      "answer": 2,
+      "explanation": "At Bedara in Bengal in 1759 the English defeated the Dutch, ending Dutch ambitions in Bengal.\nThe English fought the French in the Carnatic Wars, and the Dutch had fought the Portuguese mainly in the seventeenth century."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Goa Inquisition begins – 1560", "First printing press at Goa – 1600", "Bombay given as dowry to the English – 1611", "Bassein captured by the Marathas – 1761"],
+      "answer": 0,
+      "explanation": "The Goa Inquisition began in 1560, so this pair is correct.\nThe first printing press was set up at Goa in 1556, Bombay was given as dowry in 1661, and the Marathas took Bassein in 1739 (1761 is the Third Battle of Panipat)."
+    },
+    {
+      "question": "The Dutch later shifted their main centre on the Coromandel coast from Pulicat to:",
+      "options": ["Masulipatnam", "Nagapatnam", "Karaikal", "Chinsurah"],
+      "answer": 1,
+      "explanation": "The Dutch moved their Coromandel headquarters from Pulicat to Nagapatnam.\nMasulipatnam was their first factory, Karaikal was a smaller factory that later became French, and Chinsurah is in Bengal, not on the Coromandel coast."
+    }
+  ]
+}

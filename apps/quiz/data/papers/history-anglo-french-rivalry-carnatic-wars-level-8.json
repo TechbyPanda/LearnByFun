@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-8",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 8)",
+  "tags": ["history", "level-8"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "hyderabad-succession", "causes-of-french-failure", "chronology"],
+  "questions": [
+    {
+      "question": "With reference to the political background of the Anglo-French conflict in South India, consider the following statements:\n1. Nizam-ul-Mulk's death in 1748 was followed by a succession struggle between his son Nasir Jung and his grandson Muzaffar Jung.\n2. In 1746, the Nawab of Carnatic held office directly from the Mughal emperor, without any role of the Nizam.\n3. The Second Carnatic War began after a formal declaration of war between England and France in Europe.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the son and the grandson of Nizam-ul-Mulk fought over Hyderabad.\nStatement 2 is incorrect: Anwaruddin had been appointed Nawab by the Nizam, under whom the Carnatic formally lay. (Trap: the Nizam's role is removed.)\nStatement 3 is incorrect: the Second War (1749–54) was fought while England and France were at peace in Europe. It grew out of Indian succession disputes.\nSo only one statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: The French could raise more resources than the English for the Third Carnatic War because they controlled the revenues of Bengal.\nStatement-II: After the Battle of Plassey, the English East India Company gained access to the vast resources of Bengal.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 3,
+      "explanation": "Statement-I is incorrect: it was the English, not the French, who controlled Bengal's resources. The French had even lost Chandernagore in 1757.\nStatement-II is correct: after Plassey (1757), Bengal's wealth helped the English pay for the war in the Carnatic.\nSo Statement-I is incorrect but Statement-II is correct."
+    },
+    {
+      "question": "Consider the following pairs:\nPerson – Role in the Carnatic Wars\n1. Paradis – Led the French force that defeated the Nawab's army at St Thome\n2. Stringer Lawrence – Commanded the French forces at Trichinopoly\n3. Godeheu – Replaced Dupleix and negotiated peace with the English\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: Captain Paradis won at St Thome in 1746.\nPair 2 is incorrectly matched: Stringer Lawrence was the English commander in the Second War. (Trap: the right person on the wrong side.)\nPair 3 is correctly matched: Godeheu replaced Dupleix in 1754 and concluded the Treaty of Pondicherry.\nSo only two pairs are correctly matched."
+    },
+    {
+      "question": "With reference to the Second Carnatic War, consider the following statements:\n1. The Battle of Ambur (1749) resulted in the death of Anwaruddin.\n2. After Ambur, Muhammad Ali took shelter in Trichinopoly.\n3. Clive's seizure of Arcot forced Chanda Sahib to divert part of his army from Trichinopoly.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Anwaruddin was killed at Ambur by the forces of Chanda Sahib, Muzaffar Jung and the French.\nStatement 2 is correct: his son Muhammad Ali held out at Trichinopoly with English support.\nStatement 3 is correct: Arcot was Chanda Sahib's capital, so its capture pulled his troops away from Trichinopoly. This was the cause-and-effect link that turned the war.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: Dupleix was recalled to France in 1754.\nStatement-II: The Battle of Wandiwash ended French hopes of building an empire in India.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 1,
+      "explanation": "Statement-I is correct: the French Company recalled Dupleix in 1754, mainly because his wars were costly and the directors wanted peace.\nStatement-II is correct: Wandiwash (1760) settled the contest in favour of the English.\nBut Wandiwash came six years after Dupleix's recall, so it cannot explain it. (Trap: two true facts with no causal link.)\nSo both are correct, but Statement-II is not the explanation."
+    },
+    {
+      "question": "With reference to the Third Carnatic War, consider the following statements:\n1. It began only after the Seven Years' War had ended in Europe.\n2. Count de Lally strengthened the French position in the Deccan by sending Bussy back to Hyderabad with more troops.\n3. Pondicherry fell to the English in 1763.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the war (1758–63) was fought during the Seven Years' War (1756–63).\nStatement 2 is incorrect: Lally recalled Bussy from Hyderabad, which weakened the French in the Deccan and opened the Northern Circars to the English. (Trap: the opposite claim.)\nStatement 3 is incorrect: Pondicherry fell in 1761. 1763 is the Treaty of Paris, which returned it to France. (Trap: close years.)\nSo none of the statements is correct."
+    },
+    {
+      "question": "Arrange the following events in chronological order, from earliest to latest:\n1. Treaty of Aix-la-Chapelle\n2. Battle of Plassey\n3. Siege of Arcot\n4. Fall of Pondicherry to the English\nSelect the correct answer using the code given below.",
+      "options": ["1-3-2-4", "3-1-2-4", "1-2-3-4", "1-3-4-2"],
+      "answer": 0,
+      "explanation": "Treaty of Aix-la-Chapelle: 1748.\nSiege of Arcot: 1751.\nBattle of Plassey: 1757.\nFall of Pondicherry: 1761.\nSo the order is 1-3-2-4. (Trap: placing Plassey, a Bengal event, inside the Carnatic sequence.)"
+    },
+    {
+      "question": "Consider the following pairs:\nPlace – Associated event\n1. Fort St David – English fort captured by Lally in 1758\n2. Wandiwash – Defeat of Lally by Eyre Coote\n3. St Thome – Defeat of the Nawab's army by a small French force\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 2,
+      "explanation": "Pair 1 is correctly matched: Lally took Fort St David soon after arriving in 1758.\nPair 2 is correctly matched: Eyre Coote defeated Lally at Wandiwash in 1760.\nPair 3 is correctly matched: Paradis's small French force defeated the Nawab's army at St Thome in 1746.\nSo all three pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements regarding the reasons for the French defeat in the Carnatic Wars:\n1. The French East India Company was controlled by the state and depended on the French government's support.\n2. The English had stronger naval power, which let them bring troops and supplies by sea.\n3. The English could draw on the resources of Bengal after 1757.\n4. The French government was more engaged with its ambitions on the European continent.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "Only three", "All four"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: unlike the private English Company, the French Company was state-controlled and short of money.\nStatement 2 is correct: English naval superiority kept French forces in India cut off.\nStatement 3 is correct: after Plassey, Bengal's revenues paid for the English war effort in the south.\nStatement 4 is correct: France kept spending its strength in Europe, at the cost of its position in India.\nSo all four statements are correct."
+    },
+    {
+      "question": "Which of the following were outcomes of the Carnatic Wars?\n1. The English emerged as the dominant European power in India.\n2. The French lost Pondicherry permanently to the English in 1763.\n3. The wars showed that small, disciplined European-trained forces could defeat much larger Indian armies.\n4. Muhammad Ali, backed by the English, became Nawab of Carnatic.\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "1, 3 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": 1,
+      "explanation": "1 is correct: the French were left with trade alone, and the English had no European rival in India.\n2 is incorrect: Pondicherry was returned to France by the Treaty of Paris (1763) and stayed French until after Indian independence. (Trap: the fall of Pondicherry in 1761 confused with permanent loss.)\n3 is correct: battles like St Thome showed this, and Indian rulers began to seek European-trained troops.\n4 is correct: Muhammad Ali became Nawab with English support.\nSo 1, 3 and 4 only."
+    }
+  ]
+}

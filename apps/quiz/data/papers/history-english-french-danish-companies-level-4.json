@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-4",
+  "name": "History – English, French & Danish Companies (Level 4)",
+  "tags": ["history", "level-4"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company", "colonial-trade"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. The English East India Company received its charter from Queen Elizabeth I in 1600.\n2. The charter gave the Company a monopoly of eastern trade for 50 years.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Elizabeth I granted the charter on 31 December 1600.\nStatement 2 is incorrect: the monopoly was for 15 years, not 50.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Sir Thomas Roe came to the Mughal court as the ambassador of which English king?",
+      "options": ["Charles I", "Charles II", "James I", "Henry VIII"],
+      "answer": 2,
+      "explanation": "Thomas Roe was sent by James I and stayed at Jahangir's court from 1615 to 1619.\nCharles II is linked with Bombay (1661-68); Charles I and Henry VIII did not send Roe."
+    },
+    {
+      "question": "Consider the following statements:\n1. Francis Day obtained the site of Madras from the Nawab of Bengal.\n2. The fortified English factory at Madras was named Fort St George.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Madras was granted in 1639 by the Raja of Chandragiri.\nStatement 2 is correct: the fort at Madras was Fort St George.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Job Charnock set up the English factory at Sutanuti in Bengal in:",
+      "options": ["1651", "1700", "1717", "1690"],
+      "answer": 3,
+      "explanation": "Job Charnock set up the factory at Sutanuti in 1690.\n1651 is the Hooghly factory, 1700 is linked with Fort William, and 1717 is Farrukhsiyar's farman."
+    },
+    {
+      "question": "Consider the following statements:\n1. The French East India Company was a private company free of state control.\n2. The first French factory in India was set up at Pondicherry.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the French company (1664) was created and funded by the state under Colbert.\nStatement 2 is incorrect: the first French factory was at Surat (1668), set up by Francois Caron.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Danish East India Company was formed in 1664.\n2. The Danes had a settlement at Serampore in Bengal.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Danish company was formed in 1616. 1664 is the French company.\nStatement 2 is correct: Serampore became Danish in 1755.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "In 1698 the English obtained the zamindari of Sutanuti, Gobindapur and Kalikata. This happened during the reign of the Mughal emperor:",
+      "options": ["Aurangzeb", "Shah Jahan", "Jahangir", "Farrukhsiyar"],
+      "answer": 0,
+      "explanation": "Aurangzeb ruled from 1658 to 1707, so the 1698 grant came in his reign.\nJahangir and Shah Jahan ruled earlier, and Farrukhsiyar later (1713-1719)."
+    },
+    {
+      "question": "Consider the following statements:\n1. Saltpetre from Bihar was an important item bought by the English company.\n2. The word 'calico' comes from the name of the port of Calicut.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Bihar was the main source of saltpetre, used for gunpowder.\nStatement 2 is correct: 'calico', a cotton cloth, is named after Calicut.\nSo both statements are correct."
+    },
+    {
+      "question": "The farman of 1717 that gave the English major trade privileges was issued by the Mughal emperor:",
+      "options": ["Farrukhsiyar", "Aurangzeb", "Bahadur Shah I", "Muhammad Shah"],
+      "answer": 0,
+      "explanation": "Farrukhsiyar issued the farman in 1717 to the English mission led by John Surman.\nAurangzeb died in 1707, Bahadur Shah I ruled 1707-1712, and Muhammad Shah came after Farrukhsiyar."
+    },
+    {
+      "question": "Consider the following statements:\n1. The English got Bombay from the Dutch as dowry.\n2. Charles II handed Bombay over to the East India Company in 1668.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Bombay came from the Portuguese, as the dowry of Catherine of Braganza (1661).\nStatement 2 is correct: Charles II transferred it to the Company in 1668.\nSo only statement 2 is correct."
+    }
+  ]
+}

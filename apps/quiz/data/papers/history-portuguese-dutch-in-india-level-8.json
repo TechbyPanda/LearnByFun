@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-8",
+  "name": "History – Portuguese & Dutch in India (Level 8)",
+  "tags": ["history", "level-8"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "european-trade", "decline-of-portuguese"],
+  "questions": [
+    {
+      "question": "With reference to the arrival of the Portuguese in India, consider the following statements:\n1. The capture of Constantinople by the Ottoman Turks in 1453 was among the factors that pushed Europeans to look for a sea route to the East.\n2. Vasco da Gama reached India by rounding the Cape of Good Hope, which had been rounded earlier by Bartholomew Dias.\n3. While the Zamorin allowed Vasco da Gama to land at Calicut, the Arab merchants there opposed the Portuguese.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Ottoman control of the land and Mediterranean routes made the spice trade costly and pushed the search for a direct sea route.\nStatement 2 is correct: Dias rounded the Cape in 1487-88; Vasco da Gama followed and reached Calicut in 1498.\nStatement 3 is correct: the Arab merchants who dominated Malabar trade saw the Portuguese as rivals and opposed them.\nSo all three statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nPortuguese official – Associated development\n1. Francisco de Almeida – Blue Water Policy\n2. Afonso de Albuquerque – Capture of Malacca\n3. Nino da Cunha – Capture of Goa\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: Almeida's policy aimed at naval supremacy in the Indian Ocean.\nPair 2 is correctly matched: Albuquerque captured Malacca in 1511.\nPair 3 is incorrectly matched: Albuquerque captured Goa in 1510; Nino da Cunha made it the capital in 1530. (Trap: capture vs capital.)\nSo only two pairs are correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: The Portuguese obtained Diu by defeating Bahadur Shah of Gujarat in the Battle of Diu in 1509.\nStatement-II: Bahadur Shah of Gujarat, threatened by the Mughal ruler Humayun, allowed the Portuguese to build a fort at Diu.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 3,
+      "explanation": "Statement-I is incorrect: the Battle of Diu (1509) was against the combined fleet of Gujarat, Egypt and the Zamorin and did not give the Portuguese Diu; Bahadur Shah became Sultan only in 1526.\nStatement-II is correct: in 1535 Bahadur Shah, seeking help against Humayun, allowed the Portuguese to build a fort at Diu.\n(Trap: the place and the battle share a name, but Diu was gained by agreement, not conquest.)\nSo Statement-I is incorrect but Statement-II is correct."
+    },
+    {
+      "question": "With reference to the Portuguese influence in India, consider the following statements:\n1. The first printing press in India was set up by the Portuguese at Goa in 1556.\n2. The Goa Inquisition was started by Albuquerque soon after he captured Goa.\n3. Chillies, maize and cashew were introduced into India by the Dutch.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the first printing press was set up at Goa in 1556.\nStatement 2 is incorrect: the Inquisition began in 1560, decades after Albuquerque's death in 1515.\nStatement 3 is incorrect: these American crops were brought by the Portuguese. (Trap: right crops, wrong European power.)\nSo only one statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: The Dutch later shifted their headquarters on the Coromandel coast from Pulicat to Nagapatnam.\nStatement-II: The Dutch captured Cochin from the Portuguese in 1663.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 1,
+      "explanation": "Statement-I is correct: Pulicat (Fort Geldria) was the first Dutch headquarters on the Coromandel coast, later replaced by Nagapatnam.\nStatement-II is correct: Cochin fell to the Dutch in 1663.\nBut Cochin is on the Malabar coast, so its capture does not explain a change of headquarters on the Coromandel coast. (Trap: two true facts with no causal link.)\nSo both statements are correct but Statement-II is not the explanation."
+    },
+    {
+      "question": "Which of the following places had Dutch factories?\n1. Chinsurah\n2. Kasimbazar\n3. Patna\n4. Tranquebar\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2, 3 and 4 only", "1, 2 and 3 only", "1, 2, 3 and 4"],
+      "answer": 2,
+      "explanation": "Item 1 is correct: Chinsurah was the main Dutch settlement in Bengal.\nItem 2 is correct: Kasimbazar, near Murshidabad, had a Dutch factory for raw silk.\nItem 3 is correct: Patna had a Dutch factory, important for saltpetre and opium from Bihar.\nItem 4 is incorrect: Tranquebar was Danish. (Trap: a northern European company, but not the Dutch.)\nSo the answer is 1, 2 and 3 only."
+    },
+    {
+      "question": "Consider the following pairs:\nPlace – European power that settled there\n1. Tranquebar – Dutch\n2. Chinsurah – Portuguese\n3. Bimlipatam – French\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 3,
+      "explanation": "Pair 1 is incorrectly matched: Tranquebar was a Danish settlement.\nPair 2 is incorrectly matched: Chinsurah was Dutch; the Portuguese were at nearby Hooghly. (Trap: neighbouring settlements on the same river.)\nPair 3 is incorrectly matched: Bimlipatam on the Andhra coast was a Dutch factory.\nSo none of the pairs is correctly matched."
+    },
+    {
+      "question": "Consider the following statements:\nStatement-I: In 1632, Shah Jahan's forces captured the Portuguese settlement at Hooghly.\nStatement-II: The Portuguese at Hooghly had misused their trading privileges and were involved in piracy and the slave trade.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I", "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I", "Statement-I is correct but Statement-II is incorrect", "Statement-I is incorrect but Statement-II is correct"],
+      "answer": 0,
+      "explanation": "Statement-I is correct: Hooghly, settled with Akbar's permission, was captured in 1632.\nStatement-II is correct: the Portuguese abuse of privileges, piracy and kidnapping of people for slavery angered the Mughals.\nThese actions were the reason Shah Jahan acted against them, so Statement-II explains Statement-I.\nSo both statements are correct and Statement-II is the correct explanation."
+    },
+    {
+      "question": "With reference to the decline of the Portuguese in India, consider the following statements:\n1. The union of the crowns of Portugal and Spain in 1580 drew Portugal into Spain's conflicts with the Dutch and the English.\n2. The Marathas captured Bassein from the Portuguese in 1739.\n3. By the end of the eighteenth century the Portuguese had lost all their Indian possessions to the British.\nHow many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Spain's enemies then attacked Portuguese posts in Asia, and the Dutch in particular took several of them.\nStatement 2 is correct: Chimaji Appa captured Bassein in 1739.\nStatement 3 is incorrect: the Portuguese kept Goa, Daman and Diu until 1961, outlasting the British. (Trap: the word 'all'.)\nSo only two statements are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nEvent – Outcome\n1. Anglo-Dutch Treaty of 1824 – The Dutch withdrew from India\n2. Marriage of Catherine of Braganza (1661) – The Portuguese gained Bombay\n3. Battle of Colachel (1741) – The Dutch defeated Travancore\nHow many of the pairs given above are correctly matched?",
+      "options": ["Only one pair", "Only two pairs", "All three pairs", "None of the pairs"],
+      "answer": 0,
+      "explanation": "Pair 1 is correctly matched: by the 1824 treaty the Dutch handed their Indian settlements to the British and kept the Indonesian islands.\nPair 2 is incorrectly matched: the Portuguese gave Bombay to the English Crown as dowry; they lost it, not gained it.\nPair 3 is incorrectly matched: Marthanda Varma of Travancore defeated the Dutch at Colachel. (Trap: the outcome is reversed.)\nSo only one pair is correctly matched."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-1",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 1)",
+  "tags": ["history", "level-1"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "dupleix", "battle-of-wandiwash"],
+  "questions": [
+    {
+      "question": "Which two European powers fought each other in the Carnatic Wars?",
+      "options": ["Portuguese and Dutch", "Dutch and Danes", "English and French", "Spanish and Portuguese"],
+      "answer": 2,
+      "explanation": "The three Carnatic Wars (1746–1763) were fought between the English and French East India Companies for control of trade and influence in South India."
+    },
+    {
+      "question": "The Carnatic region, where the Carnatic Wars were fought, lies in which part of India?",
+      "options": ["South-eastern coast (Coromandel coast)", "North-western frontier", "Bengal delta", "Kashmir valley"],
+      "answer": 0,
+      "explanation": "The Carnatic was the region along the Coromandel coast of south-eastern India and its hinterland, roughly modern Tamil Nadu and nearby areas."
+    },
+    {
+      "question": "Which was the main settlement and headquarters of the French in India?",
+      "options": ["Bombay", "Calcutta", "Goa", "Pondicherry"],
+      "answer": 3,
+      "explanation": "Pondicherry was the French headquarters in India. Bombay and Calcutta were English, and Goa was Portuguese."
+    },
+    {
+      "question": "How many Carnatic Wars were fought between the English and the French?",
+      "options": ["Two", "Three", "Five", "Seven"],
+      "answer": 1,
+      "explanation": "There were three Carnatic Wars: First (1746–48), Second (1749–54) and Third (1758–63)."
+    },
+    {
+      "question": "Which French Governor is famous for his plan to build a French political empire in India?",
+      "options": ["Vasco da Gama", "Dupleix", "Robert Clive", "Albuquerque"],
+      "answer": 1,
+      "explanation": "Dupleix, the French Governor at Pondicherry, tried to win power by backing Indian rulers. Vasco da Gama and Albuquerque were Portuguese, and Robert Clive was English."
+    },
+    {
+      "question": "Which English officer became famous for capturing and defending Arcot in 1751?",
+      "options": ["Dupleix", "Bussy", "Robert Clive", "Count de Lally"],
+      "answer": 2,
+      "explanation": "Robert Clive captured Arcot in 1751 and held it against a siege. Dupleix, Bussy and Lally were all French."
+    },
+    {
+      "question": "The Battle of Wandiwash (1760) was fought between:",
+      "options": ["The English and the French", "The English and the Marathas", "The French and the Dutch", "The Portuguese and the Mughals"],
+      "answer": 0,
+      "explanation": "At Wandiwash in 1760 the English defeated the French. It was the decisive battle of the Third Carnatic War."
+    },
+    {
+      "question": "Who finally won the struggle in the Carnatic Wars?",
+      "options": ["The French", "The Dutch", "The Nawab of Carnatic", "The English"],
+      "answer": 3,
+      "explanation": "The English won. After the Third Carnatic War the French were left with only a few trading settlements in India."
+    },
+    {
+      "question": "Which English settlement was captured by the French during the First Carnatic War?",
+      "options": ["Madras", "Surat", "Calcutta", "Bombay"],
+      "answer": 0,
+      "explanation": "The French captured Madras in 1746 during the First Carnatic War. It was returned to the English when the war ended."
+    },
+    {
+      "question": "Which town was the capital of the Nawabs of Carnatic?",
+      "options": ["Delhi", "Lahore", "Arcot", "Agra"],
+      "answer": 2,
+      "explanation": "Arcot was the capital of the Carnatic Nawabs. That is why Clive's capture of Arcot in 1751 was so important."
+    }
+  ]
+}

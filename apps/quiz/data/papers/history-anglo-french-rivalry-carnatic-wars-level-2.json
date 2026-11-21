@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-2",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 2)",
+  "tags": ["history", "level-2"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "treaties", "battle-of-wandiwash"],
+  "questions": [
+    {
+      "question": "The First Carnatic War in India was an extension of which war in Europe?",
+      "options": ["Seven Years' War", "War of the Austrian Succession", "Thirty Years' War", "Hundred Years' War"],
+      "answer": 1,
+      "explanation": "The First Carnatic War (1746–48) was the Indian part of the War of the Austrian Succession, in which England and France were on opposite sides."
+    },
+    {
+      "question": "The Third Carnatic War in India was linked to which war in Europe?",
+      "options": ["War of the Austrian Succession", "War of the Spanish Succession", "Napoleonic Wars", "Seven Years' War"],
+      "answer": 3,
+      "explanation": "The Third Carnatic War (1758–63) was the Indian part of the Seven Years' War (1756–63). The War of the Austrian Succession was linked to the First Carnatic War."
+    },
+    {
+      "question": "Which French commander captured Madras in 1746?",
+      "options": ["La Bourdonnais", "Count de Lally", "Bussy", "Godeheu"],
+      "answer": 0,
+      "explanation": "La Bourdonnais, the French Governor of Mauritius, came with a fleet and captured Madras in 1746. Lally came later in the Third War, Bussy worked at Hyderabad, and Godeheu replaced Dupleix in 1754."
+    },
+    {
+      "question": "In which year was the Battle of Wandiwash fought?",
+      "options": ["1746", "1757", "1760", "1764"],
+      "answer": 2,
+      "explanation": "Wandiwash was fought in 1760. 1746 was the capture of Madras, 1757 was Plassey and 1764 was Buxar."
+    },
+    {
+      "question": "Which treaty ended the First Carnatic War?",
+      "options": ["Treaty of Paris", "Treaty of Pondicherry", "Treaty of Aix-la-Chapelle", "Treaty of Allahabad"],
+      "answer": 2,
+      "explanation": "The Treaty of Aix-la-Chapelle (1748) ended the War of the Austrian Succession and with it the First Carnatic War. Pondicherry ended the Second and Paris the Third. Allahabad (1765) came after Buxar."
+    },
+    {
+      "question": "Who commanded the English forces at the Battle of Wandiwash?",
+      "options": ["Robert Clive", "Eyre Coote", "Hector Munro", "Warren Hastings"],
+      "answer": 1,
+      "explanation": "Sir Eyre Coote led the English at Wandiwash. Clive is linked with Arcot and Plassey, and Hector Munro with Buxar."
+    },
+    {
+      "question": "Which treaty ended the Third Carnatic War?",
+      "options": ["Treaty of Aix-la-Chapelle", "Treaty of Salbai", "Treaty of Pondicherry", "Treaty of Paris"],
+      "answer": 3,
+      "explanation": "The Treaty of Paris (1763) ended the Seven Years' War and the Third Carnatic War. Salbai (1782) ended the First Anglo-Maratha War."
+    },
+    {
+      "question": "Who was the French commander defeated at the Battle of Wandiwash?",
+      "options": ["Count de Lally", "Dupleix", "La Bourdonnais", "Paradis"],
+      "answer": 0,
+      "explanation": "Count de Lally led the French at Wandiwash. Dupleix had been recalled in 1754, and La Bourdonnais and Paradis belong to the First Carnatic War."
+    },
+    {
+      "question": "Which French Governor was called back to France in 1754?",
+      "options": ["Count de Lally", "Bussy", "La Bourdonnais", "Dupleix"],
+      "answer": 3,
+      "explanation": "Dupleix was recalled in 1754 because his wars were costly for the French Company. Godeheu replaced him."
+    },
+    {
+      "question": "What was the main cause of the Second Carnatic War?",
+      "options": ["A war in Europe between England and France", "Succession disputes in Hyderabad and the Carnatic", "A Maratha invasion of Bengal", "A Portuguese attack on Pondicherry"],
+      "answer": 1,
+      "explanation": "The Second Carnatic War (1749–54) grew out of succession disputes in Hyderabad and the Carnatic. The English and French backed rival claimants even though there was no war between them in Europe."
+    }
+  ]
+}

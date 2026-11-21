@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-6",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 6)",
+  "tags": ["history", "level-6"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "hyderabad-succession", "causes-of-french-failure", "treaties"],
+  "questions": [
+    {
+      "question": "With reference to the background of Anglo-French rivalry in South India, consider the following statements:\n1. The decline of Mughal central authority after Aurangzeb allowed regional rulers to act almost independently.\n2. The Nawab of Carnatic was formally subordinate to the Nizam of Hyderabad.\n3. The main southern settlements of both companies were on the Malabar coast.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: the weak Mughal centre left room for regional powers and their succession disputes.\nStatement 2 is correct: the Carnatic was part of the Deccan subah, formally under the Nizam.\nStatement 3 is incorrect: Madras and Pondicherry were on the Coromandel (east) coast. (Trap: Malabar is the west coast.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the First Carnatic War, consider the following statements:\n1. It was the Indian extension of the War of the Austrian Succession.\n2. The French captured Madras in 1746.\n3. Under the Treaty of Aix-la-Chapelle, the French kept Madras and gave Louisbourg to the English.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: it was linked to the War of the Austrian Succession.\nStatement 2 is correct: La Bourdonnais captured Madras in 1746.\nStatement 3 is incorrect: the exchange was the other way. Madras went back to the English, and Louisbourg went back to the French. (Trap: the places are swapped.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Which of the following claimants were backed by the French during the Second Carnatic War?\n1. Muzaffar Jung\n2. Nasir Jung\n3. Chanda Sahib\n4. Muhammad Ali\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "2 and 4 only", "1 and 3 only", "3 and 4 only"],
+      "answer": 2,
+      "explanation": "Muzaffar Jung is correct: the French backed him for Hyderabad.\nNasir Jung is incorrect: he was the rival claimant, opposed by the French.\nChanda Sahib is correct: the French backed him for the Carnatic.\nMuhammad Ali is incorrect: he was the English-backed son of Anwaruddin.\nSo 1 and 3 only."
+    },
+    {
+      "question": "With reference to the Second Carnatic War, consider the following statements:\n1. Anwaruddin was killed at the Battle of Ambur in 1749.\n2. Robert Clive seized Arcot in 1751 to draw Chanda Sahib's forces away from Trichinopoly.\n3. Through Bussy, the French obtained the Northern Circars from Salabat Jung.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: Anwaruddin died at Ambur fighting Chanda Sahib, Muzaffar Jung and the French.\nStatement 2 is correct: the attack on Arcot was a diversion to relieve Muhammad Ali at Trichinopoly.\nStatement 3 is correct: Salabat Jung, placed on the throne with Bussy's help, granted the Northern Circars to the French.\nSo all three statements are correct."
+    },
+    {
+      "question": "With reference to the Third Carnatic War, consider the following statements:\n1. It broke out after the Seven Years' War had ended in Europe.\n2. Sir Eyre Coote led the English to victory at Wandiwash.\n3. Bussy was taken prisoner at Wandiwash.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: it was fought during the Seven Years' War (1756–63), not after it. (Trap: 'during' changed to 'after'.)\nStatement 2 is correct: Eyre Coote defeated Lally at Wandiwash in 1760.\nStatement 3 is correct: Bussy was captured in the battle.\nSo statements 2 and 3 are correct."
+    },
+    {
+      "question": "Consider the following pairs:\nTreaty – Outcome\n1. Treaty of Aix-la-Chapelle – Madras restored to the English\n2. Treaty of Pondicherry – Northern Circars handed over to the English\n3. Treaty of Paris (1763) – French factories restored but not to be fortified\nWhich of the pairs given above is/are correctly matched?",
+      "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Pair 1 is correctly matched: Madras went back to the English in 1748.\nPair 2 is incorrectly matched: under the Treaty of Pondicherry both companies agreed not to interfere in the quarrels of Indian rulers. The Northern Circars passed to the English later, after Forde's campaign of 1758–59. (Trap: a later event attached to the wrong treaty.)\nPair 3 is correctly matched: the French got back their factories only as unfortified trading centres.\nSo pairs 1 and 3 are correctly matched."
+    },
+    {
+      "question": "With reference to the reasons for the French defeat in the Carnatic Wars, consider the following statements:\n1. The French Company depended on the French government, which was slow to act and often uninterested.\n2. The English navy was stronger and could keep English forces in India supplied.\n3. Unlike the English, the French had a secure base in Bengal throughout the Third War, as Chandernagore stayed in French hands.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the French Company was state-controlled and lacked the freedom and money of the English Company.\nStatement 2 is correct: English naval superiority was decisive in cutting off French supplies.\nStatement 3 is incorrect: Clive captured Chandernagore in 1757, and it was the English who drew on Bengal's resources after Plassey. (Trap: the advantage is given to the wrong side.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Which one of the following best explains why the French Company recalled Dupleix in 1754?",
+      "options": ["He had lost the Battle of Wandiwash", "He had quarrelled with La Bourdonnais over Madras", "His costly wars had caused heavy financial losses and the Company's directors wanted peace", "He had been captured by Clive at Arcot"],
+      "answer": 2,
+      "explanation": "The directors in France were unhappy with the cost of Dupleix's wars and the losses to trade, so they recalled him and sent Godeheu to make peace.\nWandiwash was in 1760, after his recall.\nThe quarrel with La Bourdonnais took place in 1746 and did not cause his recall.\nDupleix was never captured at Arcot."
+    },
+    {
+      "question": "With reference to Dupleix, consider the following statements:\n1. He became Governor of Pondicherry, heading French affairs in India, in 1742.\n2. He supported Chanda Sahib's claim to the throne of the Carnatic.\n3. He personally led the French army at the Battle of Wandiwash.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Dupleix became Governor at Pondicherry in 1742.\nStatement 2 is correct: backing Chanda Sahib and Muzaffar Jung was the centre of his policy.\nStatement 3 is incorrect: Dupleix left India in 1754. Count de Lally led the French at Wandiwash in 1760. (Trap: the best-known French name is attached to a later battle.)\nSo statements 1 and 2 are correct."
+    },
+    {
+      "question": "Consider the following statements about the period after the Carnatic Wars:\n1. After the Treaty of Paris (1763), the French in India were reduced to trading settlements such as Pondicherry, Mahe and Chandernagore.\n2. After Wandiwash, the French lost every one of their settlements in India for good.\n3. Count de Lally was later executed in France.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 3 only", "1 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the French kept their trading settlements, unfortified.\nStatement 2 is incorrect: Pondicherry and other settlements were returned in 1763, and they stayed French until after Indian independence. (Trap: 'every one' and 'for good'.)\nStatement 3 is correct: Lally was blamed for the defeat and executed in France in 1766.\nSo statements 1 and 3 are correct."
+    }
+  ]
+}

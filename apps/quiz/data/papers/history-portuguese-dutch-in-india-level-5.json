@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-5",
+  "name": "History – Portuguese & Dutch in India (Level 5)",
+  "tags": ["history", "level-5"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "dutch-settlements", "portuguese-governors"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Francisco de Almeida was the first Portuguese viceroy in India.\n2. In the Battle of Diu (1509), Almeida defeated a combined fleet of Gujarat, Egypt and the Zamorin.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Almeida arrived in 1505 as the first viceroy.\nStatement 2 is correct: at Diu in 1509 he defeated the joint fleet of the Sultan of Gujarat, the Mamluk Sultan of Egypt and the Zamorin of Calicut.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. Nino da Cunha shifted the Portuguese headquarters from Cochin to Goa in 1530.\n2. Bahadur Shah of Gujarat permitted the Portuguese to build a fort at Daman in 1535.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Nino da Cunha made Goa the capital in 1530.\nStatement 2 is incorrect: in 1535 Bahadur Shah allowed the Portuguese to build a fort at Diu, not Daman (Daman was acquired later, in 1559).\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Portuguese settlement at Hooghly was established with the permission of Jahangir.\n2. Shah Jahan's forces expelled the Portuguese from Hooghly in 1632.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Portuguese settled at Hooghly with Akbar's permission, not Jahangir's.\nStatement 2 is correct: Shah Jahan captured Hooghly in 1632.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Which one of the following was NOT introduced into India by the Portuguese?",
+      "options": ["Tobacco", "Cashew", "Chillies", "Black pepper"],
+      "answer": 3,
+      "explanation": "Black pepper is native to the Malabar coast; it was the very spice that drew the Portuguese to India.\nTobacco, cashew and chillies came from the Americas and were brought to India by the Portuguese."
+    },
+    {
+      "question": "Consider the following statements:\n1. The first printing press in India was set up by the Portuguese at Goa in 1556.\n2. The Goa Inquisition was started by Albuquerque in 1510.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the first printing press was set up at Goa in 1556.\nStatement 2 is incorrect: the Goa Inquisition began in 1560, long after Albuquerque's death in 1515; 1510 is the year Goa was captured.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The first Dutch factory in India was established at Masulipatnam in 1605.\n2. The Dutch fort at Pulicat was named Fort Geldria.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Masulipatnam (1605) was the first Dutch factory.\nStatement 2 is correct: Fort Geldria was the Dutch fort at Pulicat.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Dutch shifted their headquarters on the Coromandel coast from Pulicat to Masulipatnam.\n2. The Dutch fort at Chinsurah was called Fort Geldria.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the headquarters moved from Pulicat to Nagapatnam, not Masulipatnam.\nStatement 2 is incorrect: the fort at Chinsurah was Fort Gustavus; Fort Geldria was at Pulicat.\nSo neither statement is correct."
+    },
+    {
+      "question": "Which one of the following pairs of Dutch settlement and present-day state is correctly matched?",
+      "options": ["Bimlipatam – Tamil Nadu", "Chinsurah – West Bengal", "Masulipatnam – Odisha", "Balasore – Andhra Pradesh"],
+      "answer": 1,
+      "explanation": "Chinsurah lies on the Hooghly river in West Bengal, so this pair is correct.\nBimlipatam and Masulipatnam are in Andhra Pradesh, and Balasore is in Odisha."
+    },
+    {
+      "question": "Consider the following statements:\n1. In the Battle of Colachel (1741), Marthanda Varma of Travancore defeated the Dutch.\n2. In the Battle of Bedara (1759), the English defeated the Dutch.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Colachel ended Dutch power on the Malabar coast.\nStatement 2 is correct: Bedara in Bengal ended Dutch ambitions there.\nSo both statements are correct."
+    },
+    {
+      "question": "Under the Anglo-Dutch Treaty of 1824, the Dutch:",
+      "options": ["Withdrew from India, handing over their settlements to the British", "Acquired Cochin from the British", "Received the English factories in Bengal", "Were allowed to keep Chinsurah as their main base in India"],
+      "answer": 0,
+      "explanation": "By the Anglo-Dutch Treaty of 1824 the Dutch handed over their Indian settlements, including Chinsurah, to the British and withdrew from India, concentrating on the Indonesian islands.\nThe other options reverse what happened: the Dutch gained nothing in India and kept no base there."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-4",
+  "name": "History – Portuguese & Dutch in India (Level 4)",
+  "tags": ["history", "level-4"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch", "portuguese-governors"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Vasco da Gama's voyage to India was sponsored by the King of Spain.\n2. Vasco da Gama first landed in India at Goa.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the voyage was sponsored by King Manuel I of Portugal, not Spain.\nStatement 2 is incorrect: he landed at Calicut in 1498; Goa was captured only in 1510.\nSo neither statement is correct."
+    },
+    {
+      "question": "Who is regarded as the real founder of Portuguese power in India?",
+      "options": ["Francisco de Almeida", "Afonso de Albuquerque", "Nino da Cunha", "Vasco da Gama"],
+      "answer": 1,
+      "explanation": "Afonso de Albuquerque laid the base of Portuguese power by capturing Goa (1510) and strategic points such as Malacca and Hormuz.\nAlmeida focused only on naval power, Nino da Cunha came later, and Vasco da Gama only found the sea route."
+    },
+    {
+      "question": "Consider the following statements:\n1. Albuquerque captured Goa from the Sultan of Bijapur in 1510.\n2. Albuquerque abolished the practice of sati in the territory under his control.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Goa was taken from the Adil Shahi Sultan of Bijapur in 1510.\nStatement 2 is correct: Albuquerque prohibited sati in Goa.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Dutch East India Company was formed in 1602.\n2. The first Dutch factory in India was set up at Surat.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Dutch East India Company (VOC) was formed in 1602.\nStatement 2 is incorrect: the first Dutch factory was at Masulipatnam (1605); Surat came later.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "In 1534, the Portuguese acquired Bassein from:",
+      "options": ["The Zamorin of Calicut", "The Sultan of Bijapur", "Bahadur Shah of Gujarat", "The Mughal emperor Humayun"],
+      "answer": 2,
+      "explanation": "Bahadur Shah of Gujarat ceded Bassein to the Portuguese in 1534 during Nino da Cunha's governorship.\nThe Zamorin ruled Calicut in Kerala, Bijapur had lost Goa, and Humayun was in fact the Mughal ruler Bahadur Shah feared."
+    },
+    {
+      "question": "Consider the following statements:\n1. Almeida's Blue Water Policy aimed at building large land forts across India.\n2. Almeida was defeated in the Battle of Diu in 1509.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: the Blue Water Policy aimed at control of the sea, not conquest of land.\nStatement 2 is incorrect: Almeida won the Battle of Diu in 1509, defeating the fleet of Gujarat, Egypt and the Zamorin.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The cartaz introduced by the Portuguese was a land revenue system.\n2. Bombay was given to Charles II of England as dowry in 1661.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the cartaz was a sea pass that Asian ships had to buy from the Portuguese.\nStatement 2 is correct: Bombay was part of the dowry of Catherine of Braganza on her marriage to Charles II in 1661.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Fort Geldria at Pulicat belonged to which European power?",
+      "options": ["The Dutch", "The Portuguese", "The English", "The French"],
+      "answer": 0,
+      "explanation": "Fort Geldria at Pulicat was built by the Dutch, and Pulicat was their main centre on the Coromandel coast.\nThe Portuguese centre was Goa, the English had Fort St. George at Madras, and the French had Pondicherry."
+    },
+    {
+      "question": "The Marathas captured Bassein from the Portuguese in 1739 under the leadership of:",
+      "options": ["Shivaji", "Balaji Vishwanath", "Madhav Rao", "Chimaji Appa"],
+      "answer": 3,
+      "explanation": "Chimaji Appa, brother of Peshwa Baji Rao I, captured Bassein in 1739.\nShivaji died in 1680, Balaji Vishwanath died in 1720, and Madhav Rao became Peshwa only in 1761."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Battle of Colachel (1741) was fought between the Dutch and the English.\n2. The Dutch exported Indian textiles, indigo and saltpetre.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: at Colachel the Dutch were defeated by Marthanda Varma of Travancore, not the English.\nStatement 2 is correct: textiles, indigo and saltpetre were major Dutch exports from India.\nSo only statement 2 is correct."
+    }
+  ]
+}

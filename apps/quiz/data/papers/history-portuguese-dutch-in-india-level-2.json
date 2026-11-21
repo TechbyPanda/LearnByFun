@@ -1,0 +1,68 @@
+{
+  "id": "history-portuguese-dutch-in-india-level-2",
+  "name": "History – Portuguese & Dutch in India (Level 2)",
+  "tags": ["history", "level-2"],
+  "subtags": ["advent-of-europeans", "portuguese", "dutch"],
+  "questions": [
+    {
+      "question": "In which year did Vasco da Gama reach Calicut?",
+      "options": ["1492", "1498", "1510", "1600"],
+      "answer": 1,
+      "explanation": "Vasco da Gama reached Calicut in 1498.\n1492 is when Columbus reached America, 1510 is when the Portuguese captured Goa, and 1600 is when the English East India Company was formed."
+    },
+    {
+      "question": "Who was the first Portuguese viceroy in India?",
+      "options": ["Vasco da Gama", "Afonso de Albuquerque", "Nino da Cunha", "Francisco de Almeida"],
+      "answer": 3,
+      "explanation": "Francisco de Almeida came to India in 1505 as the first Portuguese viceroy.\nVasco da Gama was the explorer who found the sea route, Albuquerque came after Almeida, and Nino da Cunha moved the capital to Goa in 1530."
+    },
+    {
+      "question": "Who captured Goa for the Portuguese in 1510?",
+      "options": ["Afonso de Albuquerque", "Francisco de Almeida", "Vasco da Gama", "Pedro Alvares Cabral"],
+      "answer": 0,
+      "explanation": "Afonso de Albuquerque captured Goa in 1510.\nAlmeida was the earlier viceroy who focused on the navy, Vasco da Gama found the sea route in 1498, and Cabral led the second Portuguese voyage in 1500."
+    },
+    {
+      "question": "From which kingdom did the Portuguese capture Goa in 1510?",
+      "options": ["Vijayanagara", "Golconda", "Bijapur", "Ahmednagar"],
+      "answer": 2,
+      "explanation": "Goa was taken from the Sultan of Bijapur (Adil Shahi dynasty).\nVijayanagara was a friendly Hindu kingdom further inland, while Golconda and Ahmednagar were other Deccan sultanates that did not hold Goa."
+    },
+    {
+      "question": "In which year was the Dutch East India Company formed?",
+      "options": ["1498", "1757", "1602", "1857"],
+      "answer": 2,
+      "explanation": "The Dutch East India Company (VOC) was formed in 1602.\n1498 is Vasco da Gama's arrival, 1757 is the Battle of Plassey, and 1857 is the year of the Revolt."
+    },
+    {
+      "question": "What was the pass that the Portuguese forced Indian and Asian ships to buy for sailing in the Arabian Sea called?",
+      "options": ["Cartaz", "Dastak", "Firman", "Jagir"],
+      "answer": 0,
+      "explanation": "The cartaz was a Portuguese sea pass; ships sailing without it could be seized.\nDastak was a trade permit later misused by the English in Bengal, a firman is a royal order of a Mughal emperor, and a jagir is a land revenue assignment."
+    },
+    {
+      "question": "Bombay passed to the English Crown through the marriage of King Charles II with which Portuguese princess?",
+      "options": ["Mary", "Victoria", "Elizabeth", "Catherine of Braganza"],
+      "answer": 3,
+      "explanation": "Catherine of Braganza married Charles II in 1661, and Bombay was part of her dowry.\nMary, Victoria and Elizabeth are names of English queens, not this Portuguese princess."
+    },
+    {
+      "question": "Which European power was the first to come to India and the last to leave?",
+      "options": ["English", "Portuguese", "Dutch", "French"],
+      "answer": 1,
+      "explanation": "The Portuguese came in 1498 and left only in 1961, when Goa, Daman and Diu were freed.\nThe English left in 1947, the Dutch left in the nineteenth century, and the French handed over Pondicherry in 1954."
+    },
+    {
+      "question": "Where was the first headquarters of the Dutch on the Coromandel coast?",
+      "options": ["Surat", "Calcutta", "Bombay", "Pulicat"],
+      "answer": 3,
+      "explanation": "Pulicat, north of present-day Chennai, was the main Dutch centre on the Coromandel coast, with Fort Geldria.\nSurat is on the west coast, while Calcutta and Bombay were English centres."
+    },
+    {
+      "question": "Which ruler of Travancore defeated the Dutch in the Battle of Colachel in 1741?",
+      "options": ["Marthanda Varma", "Tipu Sultan", "Shivaji", "Hyder Ali"],
+      "answer": 0,
+      "explanation": "Marthanda Varma of Travancore defeated the Dutch at Colachel in 1741.\nShivaji was the Maratha founder (died 1680), and Hyder Ali and Tipu Sultan were rulers of Mysore."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-5",
+  "name": "History – English, French & Danish Companies (Level 5)",
+  "tags": ["history", "level-5"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company"],
+  "questions": [
+    {
+      "question": "Consider the following statements:\n1. Captain Thomas Best defeated a Portuguese fleet at Swally near Surat in 1612.\n2. After this, the English obtained permission to set up a permanent factory at Surat in 1613.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: the Battle of Swally (1612) was won by Thomas Best against the Portuguese.\nStatement 2 is correct: Jahangir then allowed a permanent English factory at Surat (1613).\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. William Hawkins reached the court of Shah Jahan in 1609.\n2. Sir Thomas Roe was sent to the Mughal court by Queen Elizabeth I.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 3,
+      "explanation": "Statement 1 is incorrect: in 1609 the emperor was Jahangir; Shah Jahan ruled from 1628.\nStatement 2 is incorrect: Roe (1615) was sent by James I; Elizabeth I had died in 1603.\nSo neither statement is correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. The 'Golden Farman' of 1632 was issued by the Mughal emperor.\n2. It allowed the English to trade freely in the ports of the Golconda kingdom.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Golden Farman was issued by the Sultan of Golconda, not the Mughal emperor.\nStatement 2 is correct: it covered trade in the ports of Golconda.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Armagaon, where the English set up a factory in 1626, lies near:",
+      "options": ["Pulicat", "Surat", "Balasore", "Hooghly"],
+      "answer": 0,
+      "explanation": "Armagaon was on the Coromandel coast near Pulicat, north of present-day Chennai.\nSurat is in Gujarat, Balasore in Odisha and Hooghly in Bengal, all with English factories of their own."
+    },
+    {
+      "question": "Consider the following statements:\n1. In 1651 Shah Shuja, subahdar of Bengal, allowed the English to trade in Bengal for Rs 3,000 a year.\n2. The English set up a factory at Hooghly in 1651.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Shah Shuja's grant fixed a yearly payment of Rs 3,000 for trade in Bengal.\nStatement 2 is correct: the Hooghly factory was set up in 1651.\nSo both statements are correct."
+    },
+    {
+      "question": "Consider the following statements:\n1. In 1687 the English shifted their western headquarters from Bombay to Surat.\n2. Charles II gave Bombay to the Company at an annual rent of £10.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the shift in 1687 was the other way, from Surat to Bombay.\nStatement 2 is correct: Bombay was leased to the Company in 1668 for £10 a year.\nSo only statement 2 is correct."
+    },
+    {
+      "question": "Which one of the following pairs is correctly matched?",
+      "options": ["Fort St George – Calcutta", "Fort William – Madras", "Fort Dansborg – Serampore", "Fort St David – Cuddalore"],
+      "answer": 3,
+      "explanation": "Fort St David – Cuddalore is correct (an English fort).\nFort St George is at Madras, Fort William at Calcutta, and Fort Dansborg at Tranquebar, not Serampore."
+    },
+    {
+      "question": "Consider the following statements:\n1. The Child's War (1686-1690) was fought between the English East India Company and the Mughals under Aurangzeb.\n2. It ended with an English victory and duty-free trade for the English throughout the Mughal Empire.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Child's War was the English company's armed clash with Aurangzeb.\nStatement 2 is incorrect: the English lost, had to seek pardon and pay a fine of Rs 1.5 lakh.\nSo only statement 1 is correct."
+    },
+    {
+      "question": "The French settlement at Chandernagore was set up with the permission of which Mughal subahdar of Bengal?",
+      "options": ["Shah Shuja", "Murshid Quli Khan", "Azim-us-Shan", "Shaista Khan"],
+      "answer": 3,
+      "explanation": "Shaista Khan, the subahdar of Bengal, allowed the French to settle at Chandernagore (1690-92).\nShah Shuja gave the English their 1651 grant, Azim-us-Shan was subahdar when the English got the three villages (1698), and Murshid Quli Khan came later."
+    },
+    {
+      "question": "Consider the following statements:\n1. Francois Martin set up the first French factory in India at Surat in 1668.\n2. Pondicherry was founded in 1674 on land obtained from Sher Khan Lodi.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the Surat factory (1668) was set up by Francois Caron. Francois Martin founded Pondicherry.\nStatement 2 is correct: Sher Khan Lodi, the Bijapur governor, granted the site of Pondicherry.\nSo only statement 2 is correct."
+    }
+  ]
+}

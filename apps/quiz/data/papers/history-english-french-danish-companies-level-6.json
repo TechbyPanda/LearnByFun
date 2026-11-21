@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-6",
+  "name": "History – English, French & Danish Companies (Level 6)",
+  "tags": ["history", "level-6"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company", "colonial-trade"],
+  "questions": [
+    {
+      "question": "With reference to the charter of the English East India Company (1600), consider the following statements:\n1. It was granted by Queen Elizabeth I.\n2. It gave the Company a monopoly of trade with the East for 15 years.\n3. The Company was a royal enterprise funded by the English Crown.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Elizabeth I granted the charter on 31 December 1600.\nStatement 2 is correct: the monopoly was granted for 15 years.\nStatement 3 is incorrect: it was a company of London merchants raising their own capital; the Crown only granted the charter. (Trap: the state-funded company was the French one.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the Danes in India, consider the following statements:\n1. The Danes obtained Tranquebar from the Nayak of Thanjavur.\n2. The Lutheran missionary Bartholomaeus Ziegenbalg worked at Tranquebar.\n3. The Danes sold their Indian settlements to the French in 1845.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Tranquebar (1620) was granted by the Nayak ruler of Thanjavur.\nStatement 2 is correct: Ziegenbalg arrived at Tranquebar in 1706 and translated the New Testament into Tamil.\nStatement 3 is incorrect: Tranquebar and Serampore were sold to the British in 1845. (Trap: right year, wrong buyer.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the French in India, consider the following statements:\n1. The French East India Company was formed under Colbert during the reign of Louis XIV.\n2. The Dutch captured Pondicherry in 1693.\n3. Pondicherry was restored to the French by the Treaty of Ryswick in 1697.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 3,
+      "explanation": "Statement 1 is correct: the company was formed in 1664 under Colbert, minister of Louis XIV.\nStatement 2 is correct: the Dutch, not the English, took Pondicherry in 1693.\nStatement 3 is correct: the Treaty of Ryswick (1697) returned it to the French.\nSo all three statements are correct."
+    },
+    {
+      "question": "Which of the following were French settlements in India?\n1. Mahe\n2. Karaikal\n3. Tranquebar\n4. Yanam\nSelect the correct answer using the code given below.",
+      "options": ["1 and 2 only", "1, 2, 3 and 4", "1, 2 and 4 only", "2, 3 and 4 only"],
+      "answer": 2,
+      "explanation": "Mahe is correct: French settlement on the Malabar coast (1725).\nKaraikal is correct: French settlement on the Coromandel coast (1739).\nTranquebar is incorrect: it was Danish. (Trap: it lies close to French Karaikal.)\nYanam is correct: French settlement in the Godavari delta.\nSo the answer is 1, 2 and 4 only."
+    },
+    {
+      "question": "With reference to Bombay, consider the following statements:\n1. The Portuguese ceded Bombay to Charles II as part of the dowry of Catherine of Braganza.\n2. Charles II transferred Bombay to the East India Company in 1668.\n3. The Company moved its western headquarters to Bombay only after the Child's War had ended.\nWhich of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: Bombay came to Charles II in 1661 as dowry.\nStatement 2 is correct: the Company received it in 1668 at £10 a year.\nStatement 3 is incorrect: the headquarters moved from Surat to Bombay in 1687, while the Child's War (1686-1690) was still going on. (Trap: a sequence mix-up.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the English in eastern India, consider the following statements:\n1. The English set up factories at Hariharpur and Balasore in Odisha in 1633.\n2. Job Charnock set up a factory at Sutanuti in 1690.\n3. Fort William at Calcutta was named after King James I.\nWhich of the statements given above is/are correct?",
+      "options": ["2 only", "1 and 3 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": 2,
+      "explanation": "Statement 1 is correct: Hariharpur and Balasore (1633) were the first English factories in the east beyond the Coromandel coast.\nStatement 2 is correct: Charnock's factory at Sutanuti (1690) grew into Calcutta.\nStatement 3 is incorrect: Fort William was named after William III. (Trap: James I is the king who sent Thomas Roe.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "Which of the following pairs is/are correctly matched?\n1. Francis Day – Madras\n2. Francois Caron – Surat\n3. Sher Khan Lodi – Chandernagore\nSelect the correct answer using the code given below.",
+      "options": ["1 only", "2 and 3 only", "1 and 3 only", "1 and 2 only"],
+      "answer": 3,
+      "explanation": "Pair 1 is correctly matched: Francis Day obtained Madras in 1639.\nPair 2 is correctly matched: Francois Caron set up the first French factory at Surat in 1668.\nPair 3 is incorrectly matched: Sher Khan Lodi granted the site of Pondicherry; Chandernagore was allowed by Shaista Khan. (Trap: both were French settlements.)\nSo 1 and 2 only."
+    },
+    {
+      "question": "With reference to the goods traded by European companies in India, consider the following statements:\n1. Saltpetre, used to make gunpowder, came mainly from Bihar.\n2. Indigo was bought for use as a blue dye.\n3. The English obtained raw silk chiefly from the Malabar coast.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": 1,
+      "explanation": "Statement 1 is correct: Bihar was the main source of saltpetre.\nStatement 2 is correct: indigo was a major dye export.\nStatement 3 is incorrect: raw silk came chiefly from Bengal; the Malabar coast was known for pepper and spices. (Trap: right product, wrong region.)\nSo only 1 and 2 are correct."
+    },
+    {
+      "question": "With reference to the farman issued by Farrukhsiyar in 1717, consider the following statements:\n1. It was obtained by an English mission led by John Surman.\n2. It allowed the English to trade in Bengal without paying customs duties, in return for Rs 3,000 a year.\n3. It allowed coins minted by the Company at Bombay to circulate throughout the Mughal Empire.\nWhich of the statements given above is/are correct?",
+      "options": ["1, 2 and 3", "1 and 2 only", "2 and 3 only", "1 only"],
+      "answer": 0,
+      "explanation": "Statement 1 is correct: the Surman embassy obtained the farman.\nStatement 2 is correct: duty-free trade in Bengal continued for a yearly Rs 3,000.\nStatement 3 is correct: coins of the Bombay mint were made valid across the Mughal Empire.\nSo all three statements are correct."
+    },
+    {
+      "question": "Which one of the following European trading companies was the last to be formed?",
+      "options": ["English East India Company", "Dutch East India Company", "Danish East India Company", "French East India Company"],
+      "answer": 3,
+      "explanation": "French East India Company is correct: formed in 1664.\nEnglish East India Company: 1600.\nDutch East India Company: 1602.\nDanish East India Company: 1616.\n(Trap: the French came last even though they later became the main rivals of the English.)"
+    }
+  ]
+}

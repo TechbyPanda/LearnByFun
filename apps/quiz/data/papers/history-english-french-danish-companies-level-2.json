@@ -1,0 +1,68 @@
+{
+  "id": "history-english-french-danish-companies-level-2",
+  "name": "History – English, French & Danish Companies (Level 2)",
+  "tags": ["history", "level-2"],
+  "subtags": ["advent-of-europeans", "english-east-india-company", "french-east-india-company", "danish-east-india-company", "colonial-trade"],
+  "questions": [
+    {
+      "question": "Which English captain reached the court of Jahangir in 1609 seeking trading rights?",
+      "options": ["Sir Thomas Roe", "William Hawkins", "Job Charnock", "Francis Day"],
+      "answer": 1,
+      "explanation": "William Hawkins reached Jahangir's court in 1609.\nSir Thomas Roe came later (1615), Job Charnock is linked with Calcutta (1690) and Francis Day with Madras (1639)."
+    },
+    {
+      "question": "Which Englishman is traditionally linked with the founding of Calcutta?",
+      "options": ["William Hawkins", "Thomas Best", "Francis Day", "Job Charnock"],
+      "answer": 3,
+      "explanation": "Job Charnock set up the English factory at Sutanuti in 1690, from which Calcutta grew.\nHawkins went to Jahangir's court, Thomas Best won the Battle of Swally, and Francis Day founded Madras."
+    },
+    {
+      "question": "The French East India Company was formed in 1664 under the guidance of which French minister?",
+      "options": ["Colbert", "Richelieu", "Mazarin", "Napoleon"],
+      "answer": 0,
+      "explanation": "Jean-Baptiste Colbert, minister of Louis XIV, set up the French East India Company in 1664.\nRichelieu and Mazarin were earlier ministers, and Napoleon came more than a century later."
+    },
+    {
+      "question": "Fort William was built by the English at:",
+      "options": ["Madras", "Bombay", "Calcutta", "Surat"],
+      "answer": 2,
+      "explanation": "Fort William was built at Calcutta and named after King William III.\nMadras had Fort St George; Bombay and Surat were English centres on the west coast."
+    },
+    {
+      "question": "Saltpetre, which the English bought in large amounts in India, was used in Europe mainly to make:",
+      "options": ["Textile dye", "Perfume", "Gunpowder", "Paper"],
+      "answer": 2,
+      "explanation": "Saltpetre (potassium nitrate) was the key ingredient of gunpowder, so European powers at war needed it.\nIndigo, not saltpetre, was the dye."
+    },
+    {
+      "question": "Who obtained the site of Madras for the English from the Raja of Chandragiri in 1639?",
+      "options": ["Francis Day", "Thomas Roe", "Job Charnock", "Francois Martin"],
+      "answer": 0,
+      "explanation": "Francis Day obtained Madras in 1639, where Fort St George was built.\nThomas Roe was an ambassador to Jahangir, Job Charnock went to Bengal, and Francois Martin was French (Pondicherry)."
+    },
+    {
+      "question": "Serampore in Bengal was a settlement of:",
+      "options": ["The French", "The Dutch", "The Portuguese", "The Danes"],
+      "answer": 3,
+      "explanation": "Serampore was a Danish settlement (1755).\nThe French in Bengal were at Chandernagore, the Dutch at Chinsura and the Portuguese at Hooghly."
+    },
+    {
+      "question": "Who founded the French settlement of Pondicherry?",
+      "options": ["Dupleix", "Francois Martin", "Francois Caron", "Colbert"],
+      "answer": 1,
+      "explanation": "Francois Martin founded Pondicherry in 1674.\nFrancois Caron set up the first French factory at Surat (1668), Colbert was the minister in France, and Dupleix became governor much later."
+    },
+    {
+      "question": "Which European trading company was formed in 1616?",
+      "options": ["Danish East India Company", "French East India Company", "English East India Company", "Dutch East India Company"],
+      "answer": 0,
+      "explanation": "The Danish East India Company was formed in 1616.\nThe English company was formed in 1600, the Dutch in 1602 and the French in 1664."
+    },
+    {
+      "question": "Which fine cotton cloth of Bengal, especially from Dhaka, was in great demand among European traders?",
+      "options": ["Pashmina", "Jute", "Khadi", "Muslin"],
+      "answer": 3,
+      "explanation": "Muslin was a very fine cotton cloth, and Dhaka muslin was famous.\nPashmina is wool, jute is a coarse fibre, and khadi is hand-spun cloth linked with the national movement."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "history-anglo-french-rivalry-carnatic-wars-level-3",
+  "name": "History – Anglo-French Rivalry & Carnatic Wars (Level 3)",
+  "tags": ["history", "level-3"],
+  "subtags": ["carnatic-wars", "anglo-french-rivalry", "hyderabad-succession", "treaties"],
+  "questions": [
+    {
+      "question": "The Battle of St Thome (1746), in which a small French force defeated the army of the Nawab of Carnatic, was fought on the banks of which river?",
+      "options": ["Kaveri", "Palar", "Ponnaiyar", "Adyar"],
+      "answer": 3,
+      "explanation": "The Battle of St Thome was fought on the Adyar river near Madras. The other rivers also flow through the Carnatic region, but the battle was not fought on them."
+    },
+    {
+      "question": "Which one of the following pairs (Event – Year) is correctly matched?",
+      "options": ["Capture of Madras by the French – 1751", "Battle of Ambur – 1749", "Battle of Wandiwash – 1758", "Fall of Pondicherry – 1763"],
+      "answer": 1,
+      "explanation": "The Battle of Ambur was fought in 1749. Madras was captured in 1746, Wandiwash was fought in 1760, and Pondicherry fell to the English in 1761. 1763 is the Treaty of Paris."
+    },
+    {
+      "question": "Which Nawab of Carnatic was killed at the Battle of Ambur in 1749?",
+      "options": ["Dost Ali", "Chanda Sahib", "Anwaruddin", "Muhammad Ali"],
+      "answer": 2,
+      "explanation": "Anwaruddin was killed at Ambur by the forces of Chanda Sahib, Muzaffar Jung and the French. His son Muhammad Ali escaped to Trichinopoly. Dost Ali was an earlier Nawab, and Chanda Sahib was his son-in-law."
+    },
+    {
+      "question": "At the beginning of the Second Carnatic War, the French supported which claimant to the throne of Hyderabad?",
+      "options": ["Muzaffar Jung", "Nasir Jung", "Salabat Jung", "Nizam Ali"],
+      "answer": 0,
+      "explanation": "The French backed Muzaffar Jung, a grandson of Nizam-ul-Mulk, against Nasir Jung, a son of Nizam-ul-Mulk. Salabat Jung was placed on the throne later, in 1751, with Bussy's help."
+    },
+    {
+      "question": "The death of which ruler in 1748 led to the succession dispute in Hyderabad that fed the Second Carnatic War?",
+      "options": ["Nizam-ul-Mulk Asaf Jah", "Aurangzeb", "Murshid Quli Khan", "Saadat Khan"],
+      "answer": 0,
+      "explanation": "Nizam-ul-Mulk, founder of the Hyderabad state, died in 1748, and his son Nasir Jung and grandson Muzaffar Jung fought over the throne. Aurangzeb died in 1707, Murshid Quli Khan founded Bengal's autonomy and Saadat Khan founded Awadh."
+    },
+    {
+      "question": "Which one of the following pairs (Person – Role) is correctly matched?",
+      "options": ["Bussy – French Governor recalled in 1754", "Godeheu – English commander at Arcot", "Eyre Coote – French general at Wandiwash", "Paradis – French officer who defeated the Nawab's army at St Thome"],
+      "answer": 3,
+      "explanation": "Captain Paradis led the small French force that won at St Thome in 1746. Dupleix, not Bussy, was recalled in 1754. Godeheu was the French official who replaced Dupleix, and Eyre Coote was the English commander at Wandiwash."
+    },
+    {
+      "question": "Under the Treaty of Aix-la-Chapelle (1748), Madras was returned to the English. What did the French get back in North America under the same peace?",
+      "options": ["Quebec", "New Orleans", "Louisbourg", "Montreal"],
+      "answer": 2,
+      "explanation": "The French regained Louisbourg in North America, and in return Madras went back to the English."
+    },
+    {
+      "question": "Who replaced Dupleix as the head of French affairs in India in 1754?",
+      "options": ["Count de Lally", "Godeheu", "La Bourdonnais", "Bussy"],
+      "answer": 1,
+      "explanation": "Godeheu replaced Dupleix and made peace with the English (Treaty of Pondicherry). Lally came in 1758, La Bourdonnais belongs to the First War, and Bussy served at Hyderabad."
+    },
+    {
+      "question": "Through Bussy's influence at the court of Salabat Jung, the French obtained which territory?",
+      "options": ["Coorg", "Malabar coast", "Northern Circars", "Tanjore"],
+      "answer": 2,
+      "explanation": "Salabat Jung granted the Northern Circars on the east coast to the French. The English later took this area, after Forde captured Masulipatnam in 1759."
+    },
+    {
+      "question": "While Madras was in French hands after 1746, which English fort served as the main English base on the Coromandel coast?",
+      "options": ["Fort St David (Cuddalore)", "Fort William (Calcutta)", "Masulipatnam", "Surat"],
+      "answer": 0,
+      "explanation": "Fort St David near Cuddalore remained in English hands and served as their main southern base. Fort William is in Bengal, and Surat is on the west coast."
+    }
+  ]
+}
