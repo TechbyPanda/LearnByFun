@@ -70,3 +70,63 @@
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* List page */
+.mains-intro .hero-note {
+  margin: 12px 0 0;
+}
+
+.mains-steps {
+  margin: 24px 0 0;
+}
+
+.mains-section-title {
+  margin: 32px 0 14px;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+}
+
+/* Writer: the workspace starts right under the progress bar */
+.mains-card {
+  margin-top: 0;
+}
+
+.mains-words {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.mains-word-track {
+  flex: 0 1 160px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.mains-word-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.mains-words.over .mains-word-track span {
+  background: var(--wrong);
+}
+
+/* Review: question text with its own copy button */
+.mains-review-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mains-review-heading .review-copy {
+  flex: 0 0 auto;
+}

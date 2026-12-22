@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { MainsQuestion } from "../../../data/mains";
+import SettingsButton from "../../SettingsButton";
+import XpBadge from "../../XpBadge";
 import { Brand } from "../../brand";
 
 /** Answers are kept in the browser per paper, so a refresh doesn't lose a long answer. */
@@ -116,12 +118,52 @@ export default function Writer({
         aria-label="Progress"
         aria-valuemin={0}
         aria-valuemax={questions.length}
-        aria-valuenow={index + 1}
+        aria-valuenow={writtenCount}
       >
-        <span style={{ width: `${((index + 1) / questions.length) * 100}%` }} />
+        <span style={{ width: `${(writtenCount / questions.length) * 100}%` }} />
       </div>
 
-      <section className="question-card mains-card" aria-label={`Question ${index + 1}`}>
+      <div className="quiz-workspace">
+        <aside className="question-navigation" aria-label="Question navigation">
+          <div className="navigator-heading">
+            <div>
+              <p className="eyebrow">PAPER OVERVIEW</p>
+              <h2>Questions</h2>
+            </div>
+            <span className="navigator-count">{writtenCount}/{questions.length}</span>
+          </div>
+          <div className="navigator-legend">
+            <span><i className="legend-dot attempted" /> Written</span>
+            <span><i className="legend-dot" /> Not written</span>
+          </div>
+          <nav className="question-number-grid" aria-label="Jump to question">
+            {questions.map((_, i) => {
+              const isWritten = Boolean(answers[i]?.trim());
+              const isCurrent = i === index;
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  className={["question-number-button", isWritten ? "attempted" : "", isCurrent ? "current" : ""]
+                    .filter(Boolean)
+                    .join(" ")}
+                  aria-label={`Question ${i + 1}, ${isWritten ? "written" : "not written"}${isCurrent ? ", current question" : ""}`}
+                  aria-current={isCurrent ? "step" : undefined}
+                  onClick={() => setIndex(i)}
+                >
+                  {i + 1}
+                </button>
+              );
+            })}
+          </nav>
+          <p className="navigator-hint">Drafts save automatically in this browser.</p>
+          <button className="button navigator-finish" onClick={() => setSubmitted(true)}>
+            Submit all <span aria-hidden="true">→</span>
+          </button>
+        </aside>
+
+      <section className="question-panel" aria-label={`Question ${index + 1}`}>
+      <div className="question-card mains-card">
         <div className="question-card-heading">
           <span className="question-number">QUESTION {String(index + 1).padStart(2, "0")}</span>
           {meta && <span className="question-status">{meta}</span>}
@@ -141,9 +183,17 @@ export default function Writer({
             }}
           />
         </label>
-        <p className={q.words && words > q.words ? "mains-words over" : "mains-words"}>
-          {words} {words === 1 ? "word" : "words"}{q.words ? ` / ${q.words}` : ""}
-        </p>
+        <div className={q.words && words > q.words ? "mains-words over" : "mains-words"}>
+          {q.words ? (
+            <span className="mains-word-track" aria-hidden="true">
+              <span style={{ width: `${Math.min(100, (words / q.words) * 100)}%` }} />
+            </span>
+          ) : null}
+          <span>
+            {words} {words === 1 ? "word" : "words"}{q.words ? ` / ${q.words}` : ""}
+            {q.words && words > q.words ? " · over the limit" : ""}
+          </span>
+        </div>
 
         <div className="question-actions">
           {index > 0 ? (
@@ -163,7 +213,9 @@ export default function Writer({
             </button>
           )}
         </div>
+      </div>
       </section>
+      </div>
     </div>
   );
 }
@@ -171,13 +223,15 @@ export default function Writer({
 function MainsHeader({ title }: { title: string }) {
   return (
     <header className="quiz-header">
-      <Brand label="Back to home" />
+      <Brand label="Back to all papers" />
       <div className="quiz-title">
         <span className="eyebrow">MAINS ANSWER WRITING</span>
         <h1>{title}</h1>
       </div>
       <div className="header-actions">
         <Link href="/mains" className="header-link">All Mains papers</Link>
+        <XpBadge />
+        <SettingsButton />
       </div>
     </header>
   );
@@ -195,19 +249,22 @@ function MainsReview({
   onEdit: () => void;
   onStartAgain: () => void;
 }) {
-  const [copied, setCopied] = useState(false);
+  // Which copy button was used last: "all", or a question index.
+  const [copied, setCopied] = useState<"all" | number | null>(null);
 
-  function copyAll() {
-    const text = questions
-      .map((q, i) => {
-        const meta = questionMeta(q);
-        const answer = answers[i]?.trim();
-        return `Q${i + 1}. ${q.question}${meta ? ` (${meta})` : ""}\n\nAnswer:\n${answer || "Not answered"}`;
-      })
-      .join("\n\n---\n\n");
+  function entryText(i: number) {
+    const q = questions[i]!;
+    const meta = questionMeta(q);
+    const answer = answers[i]?.trim();
+    return `Q${i + 1}. ${q.question}${meta ? ` (${meta})` : ""}\n\nAnswer:\n${answer || "Not answered"}`;
+  }
+
+  function copy(which: "all" | number) {
+    const text =
+      which === "all" ? questions.map((_, i) => entryText(i)).join("\n\n---\n\n") : entryText(which);
     navigator.clipboard.writeText(text).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      setCopied(which);
+      setTimeout(() => setCopied((current) => (current === which ? null : current)), 2000);
     });
   }
 
@@ -221,7 +278,7 @@ function MainsReview({
         You wrote <strong>{written} of {questions.length}</strong> answers. Copy them to check against a model answer.
       </p>
       <div className="row completion-actions">
-        <button className="button" onClick={copyAll}>{copied ? "Copied!" : "Copy all"}</button>
+        <button className="button" onClick={() => copy("all")}>{copied === "all" ? "Copied!" : "Copy all"}</button>
         <button className="button secondary" onClick={onEdit}>Edit answers</button>
         <button className="button secondary" onClick={onStartAgain}>Start again</button>
         <Link href="/mains" className="button secondary">All Mains papers</Link>
@@ -233,16 +290,23 @@ function MainsReview({
           const meta = questionMeta(q);
           return (
             <li key={i}>
-              <p className="review-question">
-                <strong>Q{i + 1}.</strong> {q.question}
-                {meta && <span className="muted"> ({meta})</span>}
-              </p>
+              <div className="mains-review-heading">
+                <p className="review-question">
+                  <strong>Q{i + 1}.</strong> {q.question}
+                  {meta && <span className="muted"> ({meta})</span>}
+                </p>
+                <button className="button secondary review-copy" onClick={() => copy(i)}>
+                  {copied === i ? "Copied!" : "Copy"}
+                </button>
+              </div>
               {answer ? (
                 <p className="mains-review-answer">{answer}</p>
               ) : (
                 <p className="mains-review-answer muted">Not answered</p>
               )}
-              <p className="mains-words">{countWords(answer ?? "")} words</p>
+              <p className="mains-words">
+                {countWords(answer ?? "")} words{q.words ? ` / ${q.words}` : ""}
+              </p>
             </li>
           );
         })}

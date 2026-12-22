@@ -1393,8 +1393,15 @@ html {
   text-decoration: none;
 }
 
-.header-actions .header-link:hover {
+.header-actions .header-link:hover,
+.header-actions .header-link.active {
   color: var(--accent-strong);
+}
+
+.header-actions .header-link.active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 /* ---------- Siren loader ---------- */

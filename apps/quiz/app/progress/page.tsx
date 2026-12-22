@@ -1,8 +1,5 @@
-import Link from "next/link";
 import { getPaperSummaries } from "../../data/papers";
-import SettingsButton from "../SettingsButton";
-import XpBadge from "../XpBadge";
-import { Brand } from "../brand";
+import SiteHeader from "../SiteHeader";
 import Analytics from "./Analytics";
 
 // Re-read data/papers on every visit so new papers show up without a rebuild.
@@ -13,14 +10,7 @@ export const metadata = { title: "Your progress" };
 export default function ProgressPage() {
   return (
     <div className="dashboard">
-      <header className="site-header">
-        <Brand />
-        <div className="header-actions">
-          <Link href="/#papers" className="header-link">Papers</Link>
-          <XpBadge />
-          <SettingsButton />
-        </div>
-      </header>
+      <SiteHeader current="progress" />
 
       <section className="progress-intro">
         <p className="eyebrow">YOUR PROGRESS</p>

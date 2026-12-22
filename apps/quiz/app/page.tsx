@@ -1,10 +1,8 @@
-import Link from "next/link";
 import { getPaperSummaries } from "../data/papers";
 import PaperGrid from "./PaperGrid";
 import PlayerCard from "./PlayerCard";
-import SettingsButton from "./SettingsButton";
-import XpBadge from "./XpBadge";
-import { Brand, SITE_NAME } from "./brand";
+import SiteHeader from "./SiteHeader";
+import { SITE_NAME } from "./brand";
 
 // Re-read data/papers on every visit so new papers show up without a rebuild.
 export const dynamic = "force-dynamic";
@@ -34,16 +32,7 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard">
-      <header className="site-header">
-        <Brand />
-        <div className="header-actions">
-          <a href="#papers" className="header-link">Papers</a>
-          <Link href="/progress" className="header-link">Progress</Link>
-          <Link href="/mains" className="header-link">Mains</Link>
-          <XpBadge />
-          <SettingsButton />
-        </div>
-      </header>
+      <SiteHeader current="papers" />
 
       <section className="dashboard-hero">
         <div className="hero-siren" aria-hidden="true" />
