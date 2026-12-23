@@ -1,0 +1,607 @@
+{
+  "subject": "economy",
+  "topic": "economy-basics-revision",
+  "title": "Economy Basics: Prelims Revision",
+  "questions": [
+    {
+      "id": "economy-basics-revision-001",
+      "type": "direct",
+      "concept": "final-and-intermediate-goods",
+      "source": "ai",
+      "question": "Consider the following items connected with a restaurant:\n1. Flour bought to make rotis for sale\n2. A refrigerator bought for its kitchen\n3. Cooking gas used in its kitchen\n4. A meal eaten by a customer\nHow many of the above are final goods?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "B",
+      "explanation": "The meal is a final consumer good and the refrigerator is a final capital good. Flour and cooking gas are used up in making the meals, so they are intermediate."
+    },
+    {
+      "id": "economy-basics-revision-002",
+      "type": "direct",
+      "concept": "market-structures",
+      "source": "ai",
+      "question": "Consider the following pairs:\n1. The only sugar mill to which an area's cane growers can sell : Monopsony\n2. Two firms making all the large aircraft sold in a market : Duopoly\n3. A few large retail chains buying from thousands of farmers : Oligopoly\n4. A single miners' union facing the only mine owner in the area : Bilateral monopoly\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "Pair 3 is an oligopsony, because it has few buyers. Hook: -poly = sellers, -psony = buyers. In pair 4, one seller of labour faces one buyer, which is a bilateral monopoly."
+    },
+    {
+      "id": "economy-basics-revision-003",
+      "type": "direct",
+      "concept": "substitutes-and-complements",
+      "source": "ai",
+      "question": "When the price of good X rises, other things being equal, the demand for good Y rises and the demand for good Z falls. Which one of the following is correct?",
+      "options": [
+        "Y is a complement of X, and Z is a substitute for X",
+        "Y is a Giffen good, and Z is a normal good",
+        "Y is a substitute for X, and Z is a complement of X",
+        "Y is an inferior good, and Z is a Veblen good"
+      ],
+      "answer": "C",
+      "explanation": "Buyers leaving dearer X move to its substitute Y, and they buy less of Z because it is used together with X. Giffen, Veblen, normal and inferior need information on own price or income, which is not given."
+    },
+    {
+      "id": "economy-basics-revision-004",
+      "type": "direct",
+      "concept": "sectors-of-the-economy",
+      "source": "ai",
+      "question": "Consider the following statements:\n1. Mining is a primary activity because it extracts natural resources.\n2. Construction is a tertiary activity because it provides a service.\n3. An informal worker can be employed in a formal enterprise.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Construction creates physical structures, so it is secondary. A contract worker without social security in a registered company is an informal worker inside a formal enterprise."
+    },
+    {
+      "id": "economy-basics-revision-005",
+      "type": "direct",
+      "concept": "oligopoly",
+      "source": "ai",
+      "question": "Consider the following statements about an oligopoly:\n1. The market is dominated by a few large sellers.\n2. Each firm sets its price without regard to its rivals.\n3. Barriers to entry are usually significant.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Statement 2 is wrong because interdependence is the key feature of an oligopoly: one firm's price change affects the others and invites a reaction. High entry barriers help keep the number of firms small."
+    },
+    {
+      "id": "economy-basics-revision-006",
+      "type": "direct",
+      "concept": "gdp-deflator",
+      "source": "ai",
+      "question": "Compared with the base year, a country's nominal GDP is 10% higher and its GDP deflator is still 100. Which one of the following is correct?",
+      "options": [
+        "Prices rose by 10% and output did not change",
+        "Output rose by 10% and prices did not change",
+        "Both output and prices rose by 5%",
+        "Output doubled and prices did not change"
+      ],
+      "answer": "B",
+      "explanation": "A deflator of 100 means the price level is the same as in the base year, so inflation is zero. The whole 10% rise in nominal GDP is therefore a rise in real output."
+    },
+    {
+      "id": "economy-basics-revision-007",
+      "type": "direct",
+      "concept": "substitutes-and-complements",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: A sharp rise in petrol prices shifts the demand curve for petrol cars to the left.\nStatement-II: Petrol and petrol cars are complementary goods.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "The two are used together, so dearer petrol raises the cost of using a car and fewer cars are demanded at every price. Being complements is the reason for the shift."
+    },
+    {
+      "id": "economy-basics-revision-008",
+      "type": "direct",
+      "concept": "non-market-items-in-gdp",
+      "source": "ai",
+      "question": "Other things being equal, consider the following changes:\n1. A family dismisses its paid cook and starts cooking for itself.\n2. A landlord moves into his own flat, which he earlier rented out at the market rent.\n3. A farmer keeps for his family some wheat that he had planned to sell.\nWhich of the above would reduce GDP as it is measured?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Unpaid cooking at home is not counted, so GDP falls when the cook's wage disappears. An owner-occupied flat is given an imputed (estimated) rent, and wheat grown for self-use is still counted, so those two leave GDP roughly unchanged."
+    },
+    {
+      "id": "economy-basics-revision-009",
+      "type": "direct",
+      "concept": "leakages-and-injections",
+      "source": "ai",
+      "question": "In an economy, savings are 40, taxes 30, imports 20, investment 35, government spending 40 and exports 25 (all in ₹ thousand crore). National income will tend to:",
+      "options": [
+        "Fall, because leakages exceed injections by 10",
+        "Stay the same, because leakages equal injections",
+        "Rise, because injections exceed leakages by 10",
+        "Rise, because leakages exceed injections by 10"
+      ],
+      "answer": "C",
+      "explanation": "Leakages S + T + M = 90 and injections I + G + X = 100. More is entering the loop than leaving it, so income tends to rise."
+    },
+    {
+      "id": "economy-basics-revision-010",
+      "type": "direct",
+      "concept": "what-counts-in-gdp",
+      "source": "ai",
+      "question": "In a year, a person sells a five-year-old car for ₹3,00,000 through a dealer, who earns a commission of ₹15,000, and also receives a government old-age pension of ₹12,000. How much do these transactions add to that year's GDP?",
+      "options": [
+        "₹3,27,000",
+        "₹3,15,000",
+        "₹27,000",
+        "₹15,000"
+      ],
+      "answer": "D",
+      "explanation": "Only the dealer's commission pays for a service produced this year. The car was counted when it was new, and the pension is a transfer payment with no production in return."
+    },
+    {
+      "id": "economy-basics-revision-011",
+      "type": "direct",
+      "concept": "opportunity-cost",
+      "source": "ai",
+      "question": "A public plot can be used for a hospital, a school or a park, with net benefits valued at ₹90 crore, ₹75 crore and ₹40 crore respectively. A fourth use valued at ₹100 crore is not legally permitted. If the hospital is built, the opportunity cost is:",
+      "options": [
+        "₹100 crore",
+        "₹75 crore",
+        "₹115 crore",
+        "₹90 crore"
+      ],
+      "answer": "B",
+      "explanation": "Opportunity cost is the value of the next best option that was actually available, which is the school at ₹75 crore. The banned use was never a real choice, and the options are never added (75 + 40 = 115)."
+    },
+    {
+      "id": "economy-basics-revision-012",
+      "type": "direct",
+      "concept": "final-and-intermediate-goods",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: A tractor bought by a farmer for use on the farm is an intermediate good.\nStatement-II: A tractor is used to produce other goods.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "D",
+      "explanation": "Being used in production does not make something intermediate. An intermediate good is used up in the process, while a tractor lasts for years and depreciates, so it is a final (capital) good."
+    },
+    {
+      "id": "economy-basics-revision-013",
+      "type": "direct",
+      "concept": "merit-and-demerit-goods",
+      "source": "ai",
+      "question": "Consider the following statements about merit goods:\n1. Left to the market, they tend to be under-consumed.\n2. Governments may subsidise them or make their use compulsory.\n3. A merit good is necessarily a public good.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "Education and vaccination are merit goods, yet a school or clinic can turn people away, so they are not necessarily public goods. A public good must be non-rival and non-excludable."
+    },
+    {
+      "id": "economy-basics-revision-014",
+      "type": "direct",
+      "concept": "movement-vs-shift",
+      "source": "ai",
+      "question": "Consider the following events in the market for electric scooters, a normal good:\n1. The price of petrol scooters rises sharply\n2. A fall in production cost lowers the price of electric scooters\n3. Consumers' incomes rise\nHow many of the above cause an 'increase in demand' for electric scooters, as distinct from an 'expansion of demand'?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "Events 1 and 3 shift the demand curve right, which is an increase. Event 2 works through the good's own price, so buyers move along the same curve: an expansion."
+    },
+    {
+      "id": "economy-basics-revision-015",
+      "type": "direct",
+      "concept": "sectors-of-the-economy",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: In India, output per worker in agriculture is below the average for the whole economy.\nStatement-II: In India, agriculture's share in employment is much larger than its share in output.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "If a sector uses a large share of workers to produce a small share of output, each worker produces less than average. Your notes give about 43% of workers for under a fifth of output."
+    },
+    {
+      "id": "economy-basics-revision-016",
+      "type": "direct",
+      "concept": "ped-and-total-expenditure",
+      "source": "ai",
+      "question": "A bus operator raises fares by 10% and finds that total fare revenue falls, with nothing else changing. Over this range, the demand for its service is:",
+      "options": [
+        "Perfectly inelastic",
+        "Inelastic but not perfectly so",
+        "Unitary elastic",
+        "Price elastic"
+      ],
+      "answer": "D",
+      "explanation": "Revenue falls after a fare rise only if passengers drop by more than 10%, which means demand is elastic. With unitary elasticity, revenue would stay about the same."
+    },
+    {
+      "id": "economy-basics-revision-017",
+      "type": "direct",
+      "concept": "giffen-vs-veblen",
+      "source": "ai",
+      "question": "For a good to behave as a Giffen good, consider the following conditions:\n1. It must be an inferior good.\n2. It must take up a large part of the buyer's budget.\n3. It must have many close substitutes.\nWhich of the above conditions are required?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "A Giffen good needs a strong income effect, so it must be inferior and a big part of the budget. It should lack close substitutes, because otherwise buyers would simply switch when its price rises."
+    },
+    {
+      "id": "economy-basics-revision-018",
+      "type": "direct",
+      "concept": "factor-and-product-markets",
+      "source": "ai",
+      "question": "A landowner receives rent from a factory, and a family pays a shop for a phone. In the circular flow of income, these payments take place in the:",
+      "options": [
+        "Product market and factor market respectively",
+        "Factor market in both cases",
+        "Product market in both cases",
+        "Factor market and product market respectively"
+      ],
+      "answer": "D",
+      "explanation": "Rent is the payment for land, a factor of production, so it belongs to the factor market. Buying a phone is spending on a finished good, so it belongs to the product market and becomes the seller's revenue."
+    },
+    {
+      "id": "economy-basics-revision-019",
+      "type": "direct",
+      "concept": "value-added",
+      "source": "ai",
+      "question": "A dairy farmer sells milk for ₹60 to a paneer maker, who sells the paneer for ₹110 to a restaurant, which sells the dish to a customer for ₹200. With no other inputs, the restaurant's value added and the total addition to GDP are respectively:",
+      "options": [
+        "₹200 and ₹370",
+        "₹90 and ₹370",
+        "₹90 and ₹200",
+        "₹110 and ₹200"
+      ],
+      "answer": "C",
+      "explanation": "The restaurant adds 200 − 110 = ₹90. Total value added is 60 + 50 + 90 = ₹200, equal to the price of the final dish. Adding 60 + 110 + 200 = 370 counts the milk and paneer more than once."
+    },
+    {
+      "id": "economy-basics-revision-020",
+      "type": "direct",
+      "concept": "market-structures",
+      "source": "ai",
+      "question": "Which of the following features are common to both perfect competition and monopolistic competition?\n1. A large number of sellers\n2. Free entry and exit of firms\n3. Identical products\nSelect the correct answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Products are identical only under perfect competition. Under monopolistic competition they are differentiated, for example by brand, taste or design, which gives each firm some control over price."
+    },
+    {
+      "id": "economy-basics-revision-021",
+      "type": "direct",
+      "concept": "factor-incomes",
+      "source": "ai",
+      "question": "Meera runs a bakery in a rented shop, with a bank loan and two hired helpers. Consider the following pairs:\n1. Payment to the shop's owner : Rent\n2. Payment to the bank for the loan : Interest\n3. Payment to the helpers : Wages\n4. What is left for Meera for organising the business and bearing its risk : Transfer payment\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "Pair 4 is wrong: the reward for entrepreneurship is profit, a factor income. A transfer payment is received without giving any productive service in return."
+    },
+    {
+      "id": "economy-basics-revision-022",
+      "type": "direct",
+      "concept": "human-capital",
+      "source": "ai",
+      "question": "A software company trains its employees and also buys laptops that it will use for four years. Consider the following statements:\n1. The training adds to human capital.\n2. If a trained employee leaves, the company keeps that employee's human capital.\n3. The laptops are part of the company's working capital.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Skills leave with the person, so statement 2 is wrong. Laptops are used over several years, so they are fixed capital, not working capital."
+    },
+    {
+      "id": "economy-basics-revision-023",
+      "type": "direct",
+      "concept": "ped-and-total-expenditure",
+      "source": "ai",
+      "question": "The price of a good falls from ₹50 to ₹40 and the quantity demanded rises from 200 to 230 units. Using percentage changes on the original values, consider the following statements:\n1. Demand is price inelastic.\n2. Total expenditure on the good rises.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Quantity rises 15% and price falls 20%, so elasticity is 0.75, which is inelastic. Expenditure falls from ₹10,000 to ₹9,200. With inelastic demand, a price cut reduces total spending."
+    },
+    {
+      "id": "economy-basics-revision-024",
+      "type": "direct",
+      "concept": "income-and-substitution-effects",
+      "source": "ai",
+      "question": "The price of an inferior good that is not a Giffen good falls. Consider the following statements:\n1. The substitution effect tends to raise the quantity demanded.\n2. The income effect tends to lower the quantity demanded.\n3. On balance, the quantity demanded falls.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The two effects pull in opposite directions for an inferior good. Unless it is a Giffen good, the substitution effect is stronger, so the quantity demanded rises and the law of demand holds."
+    },
+    {
+      "id": "economy-basics-revision-025",
+      "type": "direct",
+      "concept": "leakages-and-injections",
+      "source": "ai",
+      "question": "In an open economy, exports fall and imports rise, with everything else unchanged. In the circular flow of income:",
+      "options": [
+        "Injections fall and leakages rise, so national income tends to fall",
+        "Injections rise and leakages fall, so national income tends to rise",
+        "Both injections and leakages fall, so national income is unchanged",
+        "Both injections and leakages rise, so national income is unchanged"
+      ],
+      "answer": "A",
+      "explanation": "Exports are an injection and imports are a leakage. Less money enters the loop and more leaves it, so income falls. Always finish with the direction: leakages above injections means income falls."
+    },
+    {
+      "id": "economy-basics-revision-026",
+      "type": "direct",
+      "concept": "movement-vs-shift",
+      "source": "ai",
+      "question": "Consider the following statements about the supply of a good:\n1. A fall in input costs increases supply at every price.\n2. A rise in the good's own price causes an expansion of supply.\n3. An improvement in technology causes an expansion of supply.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "Technology is not the good's own price, so it shifts the whole curve: an increase in supply, not an expansion. Rule: own price = expansion or contraction; anything else = increase or decrease."
+    },
+    {
+      "id": "economy-basics-revision-027",
+      "type": "direct",
+      "concept": "market-equilibrium",
+      "source": "ai",
+      "question": "Consumers' incomes fall. For an inferior good with an upward-sloping supply curve, what happens at the new equilibrium, other things being equal?",
+      "options": [
+        "Price falls and quantity falls",
+        "Price falls and quantity rises",
+        "Price rises and quantity rises",
+        "Price rises and quantity falls"
+      ],
+      "answer": "C",
+      "explanation": "Demand for an inferior good rises when income falls, so its demand curve shifts right. Along an upward-sloping supply curve, both price and quantity rise. The trap is assuming that lower income cuts demand for every good."
+    },
+    {
+      "id": "economy-basics-revision-028",
+      "type": "direct",
+      "concept": "determinants-of-ped",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: The demand for one particular brand of toothpaste is usually more price elastic than the demand for toothpaste as a whole.\nStatement-II: The demand for a good becomes less price elastic as the number of its close substitutes increases.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Statement-II is reversed: more close substitutes make demand more elastic, because buyers can switch. That is exactly why a single brand has more elastic demand than the whole category."
+    },
+    {
+      "id": "economy-basics-revision-029",
+      "type": "direct",
+      "concept": "giffen-vs-veblen",
+      "source": "ai",
+      "question": "Consider the following situations:\n1. A luxury handbag becomes more sought after when its price is raised.\n2. A poor household buys more coarse grain when its price rises, because it can no longer afford vegetables.\n3. A family buys more apples after its income rises, with the price of apples unchanged.\nHow many of the above are exceptions to the law of demand?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "Situation 1 is a Veblen good (vanity) and situation 2 is a Giffen good (grain of the poor). Situation 3 is a normal shift in demand due to income, so the law of demand is not broken."
+    },
+    {
+      "id": "economy-basics-revision-030",
+      "type": "direct",
+      "concept": "gdp-deflator",
+      "source": "ai",
+      "question": "In a certain year, a country's nominal GDP is ₹330 lakh crore and its real GDP is ₹300 lakh crore. Consider the following statements:\n1. The GDP deflator is 110.\n2. The general price level is 10% higher than in the base year.\n3. Output is 10% higher than in the base year.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Deflator = nominal ÷ real × 100 = 330 ÷ 300 × 100 = 110, so prices are 10% above the base year. It tells us only about prices. To judge output growth, you must compare real GDP with the base year's GDP."
+    },
+    {
+      "id": "economy-basics-revision-031",
+      "type": "direct",
+      "concept": "real-and-money-flows",
+      "source": "ai",
+      "question": "Consider the following in the circular flow of income:\n1. Wages paid by a factory to its workers\n2. Labour supplied by workers to the factory\n3. Payment made by a family for a bag of rice\nHow many of the above are money flows?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "Wages and the payment for rice are money flows. The labour itself is a real flow, moving in the opposite direction to the wages paid for it."
+    },
+    {
+      "id": "economy-basics-revision-032",
+      "type": "direct",
+      "concept": "factor-cost-and-market-price",
+      "source": "ai",
+      "question": "The factor cost of a good is ₹500. The indirect tax on it is ₹60 and the subsidy is ₹20. Its market price is:",
+      "options": [
+        "₹420",
+        "₹460",
+        "₹580",
+        "₹540"
+      ],
+      "answer": "D",
+      "explanation": "Market price = factor cost + indirect taxes − subsidies = 500 + 60 − 20 = ₹540. A tax raises the price paid by the buyer, while a subsidy lowers it."
+    },
+    {
+      "id": "economy-basics-revision-033",
+      "type": "direct",
+      "concept": "india-mixed-economy",
+      "source": "ai",
+      "question": "Consider the following statements about India's economic system:\n1. The Industrial Policy Resolution of 1956 gave the public sector a leading role while leaving room for private enterprise.\n2. The word 'Socialist' was added to the Preamble by the 42nd Amendment.\n3. The 1991 reforms ended state ownership of industry.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "After 1991 the state's role was reduced, but public sector enterprises still exist, so India is still a mixed economy. The word 'Socialist' was added in 1976 and was not in the original Preamble."
+    },
+    {
+      "id": "economy-basics-revision-034",
+      "type": "direct",
+      "concept": "monopsony",
+      "source": "ai",
+      "question": "Compared with a competitive market, a monopsonist buying from many small sellers is most likely to:",
+      "options": [
+        "Pay a lower price and buy a smaller quantity",
+        "Pay a higher price and buy a larger quantity",
+        "Pay a higher price and buy a smaller quantity",
+        "Charge its suppliers a monopoly price"
+      ],
+      "answer": "A",
+      "explanation": "A single buyer has buying power, so it can hold down the price by restricting how much it buys. Do not confuse this with a monopolist, which uses selling power to raise the price."
+    },
+    {
+      "id": "economy-basics-revision-035",
+      "type": "direct",
+      "concept": "degrees-of-ped",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: If total expenditure on a good stays the same when its price changes, the demand for it is unitary elastic.\nStatement-II: When demand is unitary elastic, the percentage change in quantity demanded equals the percentage change in price, in the opposite direction.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Equal and opposite percentage changes cancel out, so price × quantity stays the same (for small changes). Statement-II is therefore the reason for Statement-I."
+    },
+    {
+      "id": "economy-basics-revision-036",
+      "type": "direct",
+      "concept": "human-capital",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: Human capital cannot be sold separately from the person who has it.\nStatement-II: Human capital can be increased by spending on education and health.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "B",
+      "explanation": "Both are correct, but the second does not explain the first. It cannot be sold separately because skills are embodied in the person, not because it can be increased."
+    },
+    {
+      "id": "economy-basics-revision-037",
+      "type": "direct",
+      "concept": "india-mixed-economy",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: India was a mixed economy even before the 1991 reforms.\nStatement-II: Before 1991, private firms were not allowed to operate in Indian industry.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Private firms operated before 1991, though under licensing and other controls. The presence of both public and private sectors is what made the economy mixed well before the reforms."
+    },
+    {
+      "id": "economy-basics-revision-038",
+      "type": "direct",
+      "concept": "giffen-vs-veblen",
+      "source": "ai",
+      "question": "Consider the following statements:\n1. All Giffen goods are inferior goods.\n2. All inferior goods are Giffen goods.\n3. Veblen goods are a type of inferior good.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Giffen goods are a small group within inferior goods, so statement 2 reverses the relation. Veblen goods are status luxuries, not inferior goods."
+    },
+    {
+      "id": "economy-basics-revision-039",
+      "type": "direct",
+      "concept": "production-possibility-frontier",
+      "source": "ai",
+      "question": "Consider the following statements about the production possibility frontier (PPF):\n1. A point outside the PPF cannot be reached with present resources and technology.\n2. A fall in unemployment shifts the PPF outward.\n3. An improvement in technology can shift the PPF outward.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "When idle workers get jobs, the economy moves from inside the curve towards it, but the curve itself does not move. Only more or better resources, or better technology, shift it outward."
+    },
+    {
+      "id": "economy-basics-revision-040",
+      "type": "direct",
+      "concept": "market-equilibrium",
+      "source": "ai",
+      "question": "Demand for a vegetable increases during a festival, while a transport strike reduces its supply at the same time. Which one of the following can be concluded with certainty?",
+      "options": [
+        "The equilibrium quantity will fall",
+        "The equilibrium price will rise",
+        "The equilibrium quantity will rise",
+        "Both equilibrium price and quantity will rise"
+      ],
+      "answer": "B",
+      "explanation": "Higher demand and lower supply both push the price up, so that is certain. They pull quantity in opposite directions, so quantity depends on which shift is larger."
+    }
+  ]
+}
