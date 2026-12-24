@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "western-roots-of-psychology",
+  "title": "Philosophical Roots: Western Thought",
+  "questions": [
+    {
+      "id": "western-roots-of-psychology-001",
+      "type": "direct",
+      "concept": "long-past-short-history",
+      "source": "ai",
+      "question": "'Psychology has a long past but only a short history' was said by:",
+      "options": [
+        "William James",
+        "Hermann Ebbinghaus",
+        "John Locke",
+        "Wilhelm Wundt"
+      ],
+      "answer": "B",
+      "explanation": "Long past = centuries of philosophy; short history = science only since Wundt's lab, 1879."
+    },
+    {
+      "id": "western-roots-of-psychology-002",
+      "type": "direct",
+      "concept": "short-history-start",
+      "source": "ai",
+      "question": "The 'short history' of psychology as a science began in:",
+      "options": [
+        "1879, with Wundt's laboratory at Leipzig",
+        "1913, with Watson",
+        "1859, with Darwin",
+        "1690, with Locke's Essay"
+      ],
+      "answer": "A",
+      "explanation": "Hook: 18 + 79 → 1879, late 19th century."
+    },
+    {
+      "id": "western-roots-of-psychology-003",
+      "type": "direct",
+      "concept": "tabula-rasa",
+      "source": "ai",
+      "question": "The idea that the mind at birth is a 'tabula rasa' (blank slate) belongs to:",
+      "options": [
+        "John Locke",
+        "Plato",
+        "Descartes",
+        "Kant"
+      ],
+      "answer": "A",
+      "explanation": "Locke = empiricism: all knowledge from experience. Plato and Descartes = innate ideas."
+    },
+    {
+      "id": "western-roots-of-psychology-004",
+      "type": "direct",
+      "concept": "plato",
+      "source": "ai",
+      "question": "Plato's view of a newborn's mind is best called:",
+      "options": [
+        "Empiricism – the mind is a blank slate",
+        "Monism",
+        "Nativism – knowledge is innate; learning is remembering",
+        "Behaviourism"
+      ],
+      "answer": "C",
+      "explanation": "Hook: Plato = Pre-loaded, Locke = Learns."
+    },
+    {
+      "id": "western-roots-of-psychology-005",
+      "type": "direct",
+      "concept": "de-anima",
+      "source": "ai",
+      "question": "De Anima ('On the Soul'), often called the first book on psychology, was written by:",
+      "options": [
+        "Plato",
+        "Descartes",
+        "Aristotle",
+        "Galen"
+      ],
+      "answer": "C",
+      "explanation": "Aristotle also gave the laws of association: similarity, contrast, contiguity."
+    },
+    {
+      "id": "western-roots-of-psychology-006",
+      "type": "direct",
+      "concept": "descartes",
+      "source": "ai",
+      "question": "Interactive dualism – mind and body are separate but interact at the pineal gland – was proposed by:",
+      "options": [
+        "Thomas Hobbes",
+        "John Locke",
+        "Immanuel Kant",
+        "René Descartes"
+      ],
+      "answer": "D",
+      "explanation": "Descartes was a dualist, not a monist. He also gave the idea of the reflex."
+    },
+    {
+      "id": "western-roots-of-psychology-007",
+      "type": "direct",
+      "concept": "monism",
+      "source": "ai",
+      "question": "Which thinker held a materialist monist view (only matter exists; thought is motion in the brain)?",
+      "options": [
+        "René Descartes",
+        "Thomas Hobbes",
+        "Plato",
+        "Immanuel Kant"
+      ],
+      "answer": "B",
+      "explanation": "Monism: Hobbes (materialist), Spinoza (dual-aspect). Dualism: Descartes."
+    },
+    {
+      "id": "western-roots-of-psychology-008",
+      "type": "direct",
+      "concept": "humours",
+      "source": "ai",
+      "question": "The four temperaments – sanguine, choleric, melancholic, phlegmatic – come from:",
+      "options": [
+        "Hippocrates and Galen (theory of humours)",
+        "Plato",
+        "Freud",
+        "Darwin"
+      ],
+      "answer": "A",
+      "explanation": "Wrong biology, but the first type theory of personality."
+    },
+    {
+      "id": "western-roots-of-psychology-009",
+      "type": "direct",
+      "concept": "kant",
+      "source": "ai",
+      "question": "Which philosopher claimed psychology could never be an experimental science?",
+      "options": [
+        "John Locke",
+        "Immanuel Kant",
+        "Charles Darwin",
+        "Aristotle"
+      ],
+      "answer": "B",
+      "explanation": "Weber, Fechner and Wundt proved him wrong by measuring the mind."
+    },
+    {
+      "id": "western-roots-of-psychology-010",
+      "type": "direct",
+      "concept": "darwin",
+      "source": "ai",
+      "question": "Darwin's contribution to psychology includes the idea that:",
+      "options": [
+        "Knowledge is innate",
+        "The mind is a blank slate",
+        "Mind and body interact at the pineal gland",
+        "Humans are continuous with animals and mental abilities exist because they aid survival"
+      ],
+      "answer": "D",
+      "explanation": "This led to comparative psychology, functionalism and Galton's interest in individual differences."
+    }
+  ]
+}

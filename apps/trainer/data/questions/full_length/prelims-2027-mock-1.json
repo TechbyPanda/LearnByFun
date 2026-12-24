@@ -1,0 +1,1507 @@
+{
+  "subject": "general-studies",
+  "topic": "prelims-2027-mock-1",
+  "title": "UPSC Prelims 2027 Mock 1 (GS Paper I)",
+  "questions": [
+    {
+      "id": "prelims-2027-mock-1-001",
+      "type": "direct",
+      "concept": "history-harappan-trade",
+      "source": "ai",
+      "question": "Consider the following statements:\nI. Harappan seals have been found at Mesopotamian sites such as Ur.\nII. Mesopotamian texts mention contact with a region called Meluhha, which many scholars identify with the Harappan region.\nIII. A large brick-lined basin has been excavated at Lothal in Gujarat.\nWhich of the following inferences can be drawn from the above statements?\n1. Statements I and II together point to contact between the Harappans and Mesopotamia.\n2. Statement II shows that the Harappan script has been deciphered with the help of Mesopotamian texts.\n3. Statement III by itself proves that Harappan cities were ruled from Mesopotamia.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Seals at Ur and the Meluhha references together support long-distance contact. The Harappan script is still undeciphered. A basin at Lothal (often read as a dockyard, though this is debated) says nothing about political rule."
+    },
+    {
+      "id": "prelims-2027-mock-1-002",
+      "type": "direct",
+      "concept": "history-ashokan-edicts",
+      "source": "ai",
+      "question": "Consider the following pairs:\nAshokan record : Content\n1. Major Rock Edict XIII : Remorse over the Kalinga war\n2. Major Rock Edict I : Appointment of Dhamma Mahamattas\n3. Rummindei Pillar Inscription : Tax concession to the village of Lumbini\n4. Maski Minor Rock Edict : Mention of the personal name Ashoka\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "Dhamma Mahamattas are announced in Major Rock Edict V. Major Rock Edict I restricts animal slaughter. The other three pairs are correct."
+    },
+    {
+      "id": "prelims-2027-mock-1-003",
+      "type": "direct",
+      "concept": "history-gana-sanghas",
+      "source": "ai",
+      "question": "With reference to the gana-sanghas of the sixth century BCE, consider the following statements:\n1. Both Mahavira and the Buddha belonged to gana-sanghas.\n2. In some of them, resources such as land were probably controlled collectively by the rajas.\n3. All of them disappeared with the expansion of Magadha under Ajatashatru.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Mahavira came from the Vajji confederacy and the Buddha from the Sakyas. In the Vajji sangha the rajas probably controlled land collectively. Ajatashatru defeated the Vajjis, but several gana-sanghas survived for centuries, some until the Gupta period. \"All\" is the trap."
+    },
+    {
+      "id": "prelims-2027-mock-1-004",
+      "type": "direct",
+      "concept": "history-early-medieval-terms",
+      "source": "ai",
+      "question": "Consider the following pairs of terms used in early Indian land and revenue records:\n1. Vishti : Forced labour\n2. Hiranya : Tax taken in cash or gold\n3. Agrahara : Land granted only to Buddhist monasteries\nWhich of the pairs given above is/are correctly matched?",
+      "options": [
+        "1 only",
+        "3 only",
+        "2 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "An agrahara was land granted to Brahmanas, usually with tax exemptions. Vishti (forced labour) and hiranya (payment in cash or gold) are correctly matched."
+    },
+    {
+      "id": "prelims-2027-mock-1-005",
+      "type": "direct",
+      "concept": "history-faxian",
+      "source": "ai",
+      "question": "With reference to the Chinese pilgrim Faxian (Fa-Hien), consider the following statements:\n1. He attended the religious assembly held by Harsha at Kannauj.\n2. His main purpose in visiting India was to collect Buddhist texts.\n3. His visit fell within the reign of Chandragupta II.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "The assembly at Kannauj was attended by Xuanzang in the seventh century. Faxian travelled in the early fifth century, in the time of Chandragupta II, looking mainly for texts on monastic discipline (Vinaya)."
+    },
+    {
+      "id": "prelims-2027-mock-1-006",
+      "type": "direct",
+      "concept": "history-iqta-system",
+      "source": "ai",
+      "question": "With reference to the iqta system under the Delhi Sultanate, consider the following statements:\n1. From its introduction by Iltutmish, an iqta was the hereditary private property of its holder.\n2. The iqta holder was expected to send surplus revenue (fawazil) to the Sultan's treasury.\n3. Under Firuz Shah Tughlaq, iqtas tended to become hereditary.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "An iqta was a transferable revenue assignment, not private property. Balban and Alauddin Khalji tightened checks on fawazil. Firuz Shah allowed positions and iqtas to pass to sons, which weakened central control."
+    },
+    {
+      "id": "prelims-2027-mock-1-007",
+      "type": "direct",
+      "concept": "history-amara-nayakas",
+      "source": "ai",
+      "question": "With reference to the amara-nayaka system of the Vijayanagara Empire, consider the following statements:\n1. The amara-nayakas were military commanders who were given territories to govern by the rayas.\n2. They kept part of the revenue to maintain a stipulated contingent of horses and elephants.\n3. The rayas occasionally asserted control over them by transferring them from one place to another.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "All three describe the system. The nayakas also sent annual tribute and appeared in person at the royal court with gifts. In the seventeenth century many of them set up independent kingdoms."
+    },
+    {
+      "id": "prelims-2027-mock-1-008",
+      "type": "direct",
+      "concept": "history-bhakti-sufi",
+      "source": "ai",
+      "question": "Consider the following pairs:\n1. Shankaradeva : Ekasarana Dharma in Assam\n2. Narsinh Mehta : Vaishnava Jana To\n3. Nizamuddin Auliya : Suhrawardi silsila\n4. Lal Ded : Vakhs in Kashmiri\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "Only pair 3 is wrong. Nizamuddin Auliya belonged to the Chishti silsila. The Suhrawardi silsila in India is linked with Bahauddin Zakariya of Multan."
+    },
+    {
+      "id": "prelims-2027-mock-1-009",
+      "type": "direct",
+      "concept": "culture-sarnath-world-heritage",
+      "source": "ai",
+      "question": "With reference to the \"Ancient Buddhist Site of Sarnath\", inscribed on the UNESCO World Heritage List in 2026, consider the following statements:\n1. It is traditionally regarded as the place where the Buddha attained enlightenment.\n2. The Chaukhandi Stupa and the Dhamek Stupa are both part of the inscribed property.\n3. It is listed as a cultural site and not as a mixed site.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 and 3 only",
+        "1 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Enlightenment took place at Bodh Gaya. Sarnath is the place of the first sermon (Dharmachakrapravartana). The property has two components, the Chaukhandi Stupa and the archaeological remains, which include the Dhamek Stupa. It is a cultural site and India's 45th World Heritage Site."
+    },
+    {
+      "id": "prelims-2027-mock-1-010",
+      "type": "direct",
+      "concept": "culture-odissi",
+      "source": "ai",
+      "question": "\"Tribhanga\" and \"Chowk\" are the two basic postures most closely associated with which one of the following dance forms?",
+      "options": [
+        "Odissi",
+        "Mohiniyattam",
+        "Kuchipudi",
+        "Sattriya"
+      ],
+      "answer": "A",
+      "explanation": "Tribhanga (three bends of the body) and Chowk (a square stance linked with Lord Jagannath) are the basic postures of Odissi."
+    },
+    {
+      "id": "prelims-2027-mock-1-011",
+      "type": "direct",
+      "concept": "culture-pahari-painting",
+      "source": "ai",
+      "question": "The use of beetle-wing cases to imitate the shine of emeralds in jewellery is a distinctive feature of paintings of which one of the following schools?",
+      "options": [
+        "Kishangarh",
+        "Bundi",
+        "Deccani",
+        "Basohli"
+      ],
+      "answer": "D",
+      "explanation": "Basohli, an early Pahari school, is known for bold flat colours, large eyes and beetle-wing cases used for emeralds. Its illustrated Rasamanjari series is well known. Kishangarh is known for Bani Thani."
+    },
+    {
+      "id": "prelims-2027-mock-1-012",
+      "type": "direct",
+      "concept": "culture-dhrupad",
+      "source": "ai",
+      "question": "With reference to Dhrupad, consider the following statements:\n1. It is traditionally accompanied by the tabla rather than the pakhawaj.\n2. A full composition has four parts: sthayi, antara, sanchari and abhog.\n3. The Dagar family is associated with this tradition.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "The pakhawaj is the traditional drum for Dhrupad. The tabla is linked with Khayal and lighter forms. Statements 2 and 3 are correct."
+    },
+    {
+      "id": "prelims-2027-mock-1-013",
+      "type": "direct",
+      "concept": "culture-sanskrit-literature",
+      "source": "ai",
+      "question": "Which one of the following pairs of literary works and authors is not correctly matched?",
+      "options": [
+        "Mudrarakshasa : Vishakhadatta",
+        "Dashakumaracharita : Banabhatta",
+        "Mrichchhakatika : Shudraka",
+        "Kiratarjuniya : Bharavi"
+      ],
+      "answer": "B",
+      "explanation": "Dashakumaracharita was written by Dandin. Banabhatta wrote Harshacharita and Kadambari."
+    },
+    {
+      "id": "prelims-2027-mock-1-014",
+      "type": "direct",
+      "concept": "modern-history-charter-act-1813",
+      "source": "ai",
+      "question": "Which of the following was/were provided for by the Charter Act of 1813?\n1. An annual provision of one lakh rupees for education in India\n2. Creation of the office of Governor-General of India\n3. Ending of the East India Company's monopoly over trade with China\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The 1813 Act ended the Company's monopoly of trade with India but left it the tea trade and trade with China. Both the China monopoly and the change to \"Governor-General of India\" came under the Charter Act of 1833."
+    },
+    {
+      "id": "prelims-2027-mock-1-015",
+      "type": "direct",
+      "concept": "modern-history-santhal-munda",
+      "source": "ai",
+      "question": "Which one of the following statements about the Santhal Hul and the Munda Ulgulan is correct?",
+      "options": [
+        "The Santhal Hul was led by Birsa Munda, while the Munda Ulgulan was led by Sidhu and Kanhu.",
+        "Both movements took place after the Revolt of 1857 and were directed mainly against indigo planters.",
+        "The Santhal Hul was followed by the creation of the Santhal Parganas, while the Munda Ulgulan was followed by the Chotanagpur Tenancy Act.",
+        "The Santhal Hul took place in the Chotanagpur plateau in 1899-1900, while the Munda Ulgulan took place in the Rajmahal Hills in 1855-56."
+      ],
+      "answer": "C",
+      "explanation": "The Hul (1855-56, Sidhu and Kanhu) led to the Santhal Parganas. The Ulgulan (1899-1900, Birsa Munda) was followed by the Chotanagpur Tenancy Act, 1908, which restricted the transfer of tribal land. Options A and D swap the two movements."
+    },
+    {
+      "id": "prelims-2027-mock-1-016",
+      "type": "direct",
+      "concept": "modern-history-economic-critique",
+      "source": "ai",
+      "question": "Consider the following assertion:\nThe most lasting contribution of the early nationalists was their economic critique of colonial rule.\nWhich of the following supports/support the above assertion?\n1. Dadabhai Naoroji's work on the drain of wealth from India\n2. R.C. Dutt's writings on land revenue and the decline of Indian industry\n3. The adoption of Purna Swaraj as the goal of the Congress\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Naoroji and Dutt built the economic case against colonial rule. Purna Swaraj was adopted at Lahore in 1929. It was a political goal and belongs to a much later phase."
+    },
+    {
+      "id": "prelims-2027-mock-1-017",
+      "type": "direct",
+      "concept": "modern-history-poona-pact",
+      "source": "ai",
+      "question": "With reference to the Poona Pact of 1932, consider the following statements:\n1. It was signed by Mahatma Gandhi on behalf of the caste Hindus.\n2. It replaced separate electorates for the Depressed Classes with reserved seats in joint electorates.\n3. It gave the Depressed Classes more seats in the provincial legislatures than the Communal Award had.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Gandhi was on fast in Yerwada jail and was not a signatory. Madan Mohan Malaviya signed for the caste Hindus and B.R. Ambedkar for the Depressed Classes. Reserved seats in the provinces rose from 71 under the Award to about 148."
+    },
+    {
+      "id": "prelims-2027-mock-1-018",
+      "type": "direct",
+      "concept": "modern-history-1940s-chronology",
+      "source": "ai",
+      "question": "Consider the following events:\n1. C. Rajagopalachari Formula\n2. August Offer\n3. Wavell Plan\n4. Cripps Mission\nWhich one of the following is the correct chronological order of the above events, starting from the earliest?",
+      "options": [
+        "2 – 4 – 1 – 3",
+        "4 – 2 – 1 – 3",
+        "2 – 4 – 3 – 1",
+        "4 – 2 – 3 – 1"
+      ],
+      "answer": "A",
+      "explanation": "August Offer (1940), Cripps Mission (March 1942), C.R. Formula (1944), Wavell Plan (June 1945)."
+    },
+    {
+      "id": "prelims-2027-mock-1-019",
+      "type": "direct",
+      "concept": "modern-history-nationalist-press",
+      "source": "ai",
+      "question": "With reference to newspapers and journals of the nineteenth and early twentieth centuries, consider the following details:\nPublication | Associated with | Language\n1. Mirat-ul-Akhbar | Raja Rammohan Roy | Persian\n2. Kesari | Bal Gangadhar Tilak | Marathi\n3. Rast Goftar | Dadabhai Naoroji | Marathi\n4. Al-Hilal | Maulana Abul Kalam Azad | Urdu\nIn which of the above rows are all the details correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 4 only",
+        "3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "B",
+      "explanation": "Rast Goftar was a Gujarati paper started by Dadabhai Naoroji. The person is right but the language is wrong, so the row fails."
+    },
+    {
+      "id": "prelims-2027-mock-1-020",
+      "type": "direct",
+      "concept": "geography-maritime-chokepoints",
+      "source": "ai",
+      "question": "A cargo ship sails from Odesa in Ukraine to Mumbai by the shortest sea route through the Suez Canal. Through which of the following would it pass?\n1. Bosporus\n2. Dardanelles\n3. Strait of Hormuz\n4. Bab-el-Mandeb\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2, 3 and 4",
+        "1, 2 and 4 only"
+      ],
+      "answer": "D",
+      "explanation": "The route is Black Sea, Bosporus, Sea of Marmara, Dardanelles, Mediterranean, Suez Canal, Red Sea, Bab-el-Mandeb, Arabian Sea. Hormuz connects the Persian Gulf with the Gulf of Oman and is not on this route."
+    },
+    {
+      "id": "prelims-2027-mock-1-021",
+      "type": "direct",
+      "concept": "geography-lebanon-mapping",
+      "source": "ai",
+      "question": "With reference to Lebanon, consider the following statements:\n1. It shares a land boundary with Jordan.\n2. The Litani River flows entirely within the country.\n3. The \"Blue Line\" in its south is a line of withdrawal identified by the United Nations and not a formally agreed international boundary.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Lebanon borders only Syria and Israel. The Litani rises in the Bekaa Valley and meets the Mediterranean within Lebanon. The Blue Line was drawn by the UN in 2000 to confirm Israeli withdrawal."
+    },
+    {
+      "id": "prelims-2027-mock-1-022",
+      "type": "direct",
+      "concept": "geography-chenab",
+      "source": "ai",
+      "question": "Identify the river on the basis of the following information:\n1. It is formed by the joining of two streams in the Lahaul region of Himachal Pradesh.\n2. It is one of the \"western rivers\" under the Indus Waters Treaty, 1960.\n3. The Salal and Baglihar hydroelectric projects are located on it.\nSelect the answer from the following:",
+      "options": [
+        "Jhelum",
+        "Chenab",
+        "Ravi",
+        "Beas"
+      ],
+      "answer": "B",
+      "explanation": "The Chandra and the Bhaga meet at Tandi to form the Chenab. The western rivers are the Indus, Jhelum and Chenab. Ravi, Beas and Sutlej are the eastern rivers."
+    },
+    {
+      "id": "prelims-2027-mock-1-023",
+      "type": "direct",
+      "concept": "geography-el-nino",
+      "source": "ai",
+      "question": "With reference to El Niño, consider the following statements:\n1. It involves unusual warming of surface waters in the central and eastern equatorial Pacific.\n2. It is usually accompanied by a weakening of the trade winds.\n3. A positive Indian Ocean Dipole always cancels its effect on the Indian monsoon.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "A positive Indian Ocean Dipole can offset the effect of El Niño, as in 1997, but it does not always do so. \"Always\" makes statement 3 wrong."
+    },
+    {
+      "id": "prelims-2027-mock-1-024",
+      "type": "direct",
+      "concept": "geography-laterite-soil",
+      "source": "ai",
+      "question": "With reference to laterite soils in India, consider the following statements:\n1. They develop in areas of high temperature and heavy rainfall with alternate wet and dry periods.\n2. They are naturally rich in nitrogen and organic matter.\n3. Red laterite soils in parts of Tamil Nadu, Andhra Pradesh and Kerala are suitable for cashew nut.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Heavy rain washes away lime and silica (leaching), and bacteria quickly break down humus in high temperatures. The soil is left rich in iron oxide and poor in nitrogen and organic matter. With manure, it supports crops such as cashew."
+    },
+    {
+      "id": "prelims-2027-mock-1-025",
+      "type": "direct",
+      "concept": "geography-himalayan-passes",
+      "source": "ai",
+      "question": "Consider the following pairs:\nPass : State / UT with which it is associated\n1. Shipki La : Himachal Pradesh\n2. Nathu La : Arunachal Pradesh\n3. Lipulekh : Uttarakhand\n4. Zoji La : Himachal Pradesh\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "All four"
+      ],
+      "answer": "B",
+      "explanation": "Nathu La is in Sikkim. Zoji La links the Kashmir Valley with Drass in Ladakh. Shipki La (Himachal Pradesh) and Lipulekh (Uttarakhand) are correct."
+    },
+    {
+      "id": "prelims-2027-mock-1-026",
+      "type": "direct",
+      "concept": "geography-cold-currents",
+      "source": "ai",
+      "question": "Which of the following are cold ocean currents?\n1. Humboldt Current\n2. Agulhas Current\n3. Benguela Current\n4. Oyashio Current\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "1, 3 and 4 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "B",
+      "explanation": "The Agulhas is a warm current along the south-east coast of Africa. Humboldt (Peru), Benguela (Namibia) and Oyashio (off north-east Asia) are cold."
+    },
+    {
+      "id": "prelims-2027-mock-1-027",
+      "type": "direct",
+      "concept": "geography-tropic-ist",
+      "source": "ai",
+      "question": "The Tropic of Cancer and the longitude used for Indian Standard Time cross each other in which one of the following States?",
+      "options": [
+        "Madhya Pradesh",
+        "Jharkhand",
+        "Uttar Pradesh",
+        "Chhattisgarh"
+      ],
+      "answer": "D",
+      "explanation": "The 82°30′ E meridian passes through Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh. It meets the Tropic of Cancer in northern Chhattisgarh. Mirzapur in Uttar Pradesh is on the meridian but north of the Tropic."
+    },
+    {
+      "id": "prelims-2027-mock-1-028",
+      "type": "direct",
+      "concept": "geography-census-2027",
+      "source": "ai",
+      "question": "With reference to the Census of India 2027, consider the following statements:\n1. It is India's first census to be conducted digitally.\n2. Caste is recorded in the houselisting phase and not in the population enumeration phase.\n3. For most of the country, the reference date is 00:00 hours of 1 March 2027.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Caste enumeration is part of the second phase, population enumeration. For Ladakh and the snow-bound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand, the reference date is 1 October 2026."
+    },
+    {
+      "id": "prelims-2027-mock-1-029",
+      "type": "direct",
+      "concept": "geography-aravallis",
+      "source": "ai",
+      "question": "Consider the following assertion:\nThe Aravalli Range is ecologically important for north-west India.\nWhich of the following supports/support the above assertion?\n1. It acts as a barrier that slows the eastward spread of desert conditions.\n2. It aids groundwater recharge in the semi-arid areas around it.\n3. It lies across the path of the Arabian Sea branch of the monsoon and brings heavy rainfall to western Rajasthan.\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The Aravallis run south-west to north-east, almost parallel to the Arabian Sea branch, so the winds pass without much rain. This is one reason why western Rajasthan is dry. Statements 1 and 2 are accepted reasons for protecting the range."
+    },
+    {
+      "id": "prelims-2027-mock-1-030",
+      "type": "direct",
+      "concept": "environment-ramsar-2026",
+      "source": "ai",
+      "question": "Consider the following pairs of wetlands designated as Ramsar Sites in 2026:\n1. Glaw Lake : Arunachal Pradesh\n2. Shekha Jheel : Uttar Pradesh\n3. Chhari-Dhand : Rajasthan\n4. Sukhna Wetland : Chandigarh\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "Chhari-Dhand is in Kutch, Gujarat. Glaw Lake and Sukhna are the first Ramsar Sites of Arunachal Pradesh and Chandigarh. India had 103 sites as of October 2026."
+    },
+    {
+      "id": "prelims-2027-mock-1-031",
+      "type": "direct",
+      "concept": "environment-great-indian-bustard",
+      "source": "ai",
+      "question": "With reference to the Great Indian Bustard, consider the following statements:\n1. It is listed as Critically Endangered on the IUCN Red List.\n2. It is protected under Schedule I of the Wildlife (Protection) Act, 1972.\n3. In 2026, birds bred in captivity were released into the wild for the first time in Velavadar National Park.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "The first release of captive-bred birds was in Desert National Park, Rajasthan, in October 2026. Velavadar in Gujarat is known for blackbuck."
+    },
+    {
+      "id": "prelims-2027-mock-1-032",
+      "type": "direct",
+      "concept": "environment-bbnj-agreement",
+      "source": "ai",
+      "question": "With reference to the BBNJ Agreement (High Seas Treaty), consider the following statements:\n1. It is an implementing agreement under the United Nations Convention on the Law of the Sea.\n2. It mainly regulates fishing within the Exclusive Economic Zones of coastal States.\n3. It covers the sharing of benefits from marine genetic resources.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "BBNJ stands for Biodiversity Beyond National Jurisdiction, so it applies to areas outside the EEZ. It entered into force on 17 January 2026. The Union Cabinet approved India's ratification in December 2026, with the Ministry of Earth Sciences coordinating."
+    },
+    {
+      "id": "prelims-2027-mock-1-033",
+      "type": "direct",
+      "concept": "environment-cop31",
+      "source": "ai",
+      "question": "With reference to the 31st Conference of the Parties (COP31) to the UNFCCC, which of the following statements is/are not correct?\n1. It was held at Antalya in Türkiye.\n2. It ended with all the Parties adopting the \"Antalya Pact\" by consensus.\n3. Ethiopia was chosen to host COP32.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answer": "B",
+      "explanation": "The Presidency-led decision, called the Antalya Pact, was not agreed. Note the word \"not\" in the question. Australia led the negotiations while Türkiye held the Presidency."
+    },
+    {
+      "id": "prelims-2027-mock-1-034",
+      "type": "direct",
+      "concept": "environment-india-ndc-2035",
+      "source": "ai",
+      "question": "Consider the following statements:\nI. India's climate target for 2035 is to reduce the emissions intensity of its GDP by 47 per cent from the 2005 level.\nII. India's total greenhouse gas emissions may continue to rise for some years.\nIII. India aims to have 60 per cent of its installed electric power capacity from non-fossil sources by 2035.\nWhich of the following relationships among the above statements is/are correct?\n1. Statement II contradicts Statement I.\n2. Progress on Statement III would help in achieving Statement I.\n3. Statement III means that 60 per cent of the electricity generated in 2035 would be from non-fossil sources.\nSelect the answer using the code given below:",
+      "options": [
+        "2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Emissions intensity is emissions per unit of GDP. If GDP grows faster than emissions, intensity falls while total emissions rise, so I and II can both hold. Installed capacity is not generation: solar and wind plants run for fewer hours, so their share of generation is lower."
+    },
+    {
+      "id": "prelims-2027-mock-1-035",
+      "type": "direct",
+      "concept": "environment-ecological-pyramids",
+      "source": "ai",
+      "question": "Which of the following ecological pyramids can be inverted in nature?\n1. Pyramid of numbers\n2. Pyramid of biomass\n3. Pyramid of energy\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "One tree can feed many insects (numbers), and a small stock of fast-growing phytoplankton can support a larger biomass of zooplankton and fish (biomass). Energy is always lost as heat at each level, so the pyramid of energy is always upright."
+    },
+    {
+      "id": "prelims-2027-mock-1-036",
+      "type": "direct",
+      "concept": "environment-gharial",
+      "source": "ai",
+      "question": "With reference to the gharial, consider the following statements:\n1. Its long, narrow snout is adapted to catching fish.\n2. It is listed as Critically Endangered on the IUCN Red List.\n3. The National Chambal Sanctuary, spread over Madhya Pradesh, Rajasthan and Uttar Pradesh, is a major habitat.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "All three statements are correct. The name comes from the pot-like growth (ghara) on the snout of adult males."
+    },
+    {
+      "id": "prelims-2027-mock-1-037",
+      "type": "direct",
+      "concept": "environment-bodies",
+      "source": "ai",
+      "question": "With reference to environmental bodies in India, consider the following details:\nBody | Law under which it was set up\n1. National Tiger Conservation Authority | Wildlife (Protection) Act, 1972\n2. Central Pollution Control Board | Water (Prevention and Control of Pollution) Act, 1974\n3. National Biodiversity Authority | Environment (Protection) Act, 1986\n4. Commission for Air Quality Management in NCR and Adjoining Areas | A separate Act of Parliament passed in 2021\nIn how many of the above rows are the details correctly matched?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "The National Biodiversity Authority was set up under the Biological Diversity Act, 2002. The other three rows are correct. The tiger authority was added to the 1972 Act by an amendment in 2006."
+    },
+    {
+      "id": "prelims-2027-mock-1-038",
+      "type": "direct",
+      "concept": "environment-phosphorus-cycle",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: The natural phosphorus cycle is much slower than the carbon and nitrogen cycles.\nStatement-II: Phosphorus has no significant gaseous phase and is released mainly by the weathering of rocks.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Carbon and nitrogen move quickly through the atmosphere. Phosphorus has to wait for rock weathering and is lost to sediments, which is why its cycle is slow."
+    },
+    {
+      "id": "prelims-2027-mock-1-039",
+      "type": "direct",
+      "concept": "environment-gm-crops",
+      "source": "ai",
+      "question": "With reference to genetically modified (GM) and genome-edited crops in India, consider the following statements:\n1. Bt cotton is the only GM crop approved for commercial cultivation.\n2. The Genetic Engineering Appraisal Committee works under the Ministry of Agriculture and Farmers Welfare.\n3. Certain genome-edited plants that contain no foreign DNA have been exempted from the GEAC approval process.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The GEAC works under the Ministry of Environment, Forest and Climate Change. In 2022, SDN-1 and SDN-2 genome-edited plants without external DNA were exempted from certain provisions of the 1989 Rules."
+    },
+    {
+      "id": "prelims-2027-mock-1-040",
+      "type": "direct",
+      "concept": "environment-msp-cacp",
+      "source": "ai",
+      "question": "Consider the following statements:\n1. The Commission for Agricultural Costs and Prices (CACP) is a statutory body.\n2. The CACP recommends Minimum Support Prices, while the final decision is taken by the Union Government.\n3. The Fair and Remunerative Price of sugarcane has legal backing under the Sugarcane (Control) Order, 1966.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "The CACP is an attached office of the Ministry of Agriculture and is not statutory. Most Minimum Support Prices have no legal guarantee. Sugarcane is the exception because mills must pay at least the FRP."
+    },
+    {
+      "id": "prelims-2027-mock-1-041",
+      "type": "direct",
+      "concept": "environment-international-years",
+      "source": "ai",
+      "question": "The United Nations General Assembly declared 2026 as the International Year of which of the following?\n1. Rangelands and Pastoralists\n2. The Woman Farmer\n3. Millets\n4. Volunteers for Sustainable Development\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "The International Year of Millets was 2023, proposed by India. The other three were all observed in 2026."
+    },
+    {
+      "id": "prelims-2027-mock-1-042",
+      "type": "direct",
+      "concept": "economy-price-elasticity",
+      "source": "ai",
+      "question": "The price of a good falls by 10 per cent and, as a result, the total amount spent by consumers on it rises. This shows that demand for the good is",
+      "options": [
+        "perfectly inelastic",
+        "unitary elastic",
+        "relatively inelastic",
+        "relatively elastic"
+      ],
+      "answer": "D",
+      "explanation": "Spending = price × quantity. If spending rises when price falls, quantity demanded has risen by a larger percentage than the fall in price, so elasticity is greater than one."
+    },
+    {
+      "id": "prelims-2027-mock-1-043",
+      "type": "direct",
+      "concept": "economy-gdp-gva",
+      "source": "ai",
+      "question": "In a given year, the subsidies on products are greater than the taxes on products. In that year, GDP at market prices will be",
+      "options": [
+        "equal to GVA at basic prices",
+        "lower than GVA at basic prices",
+        "higher than GVA at basic prices",
+        "equal to Net National Income"
+      ],
+      "answer": "B",
+      "explanation": "GDP at market prices = GVA at basic prices + product taxes – product subsidies. If subsidies are larger than taxes, the net addition is negative, so GDP is lower than GVA."
+    },
+    {
+      "id": "prelims-2027-mock-1-044",
+      "type": "direct",
+      "concept": "economy-cpi-2024-series",
+      "source": "ai",
+      "question": "With reference to the new Consumer Price Index (CPI) series released in 2026, consider the following statements:\n1. Its base year is 2024.\n2. The weight of food and beverages has been increased compared with the previous series.\n3. Its weights are based on the Household Consumption Expenditure Survey 2023-24.\n4. It is released by the Labour Bureau.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 4 only",
+        "1, 3 and 4 only"
+      ],
+      "answer": "A",
+      "explanation": "The weight of food and beverages fell from about 46 to about 37 per cent. The National Statistics Office releases this index. The Labour Bureau releases the CPI for Industrial Workers."
+    },
+    {
+      "id": "prelims-2027-mock-1-045",
+      "type": "direct",
+      "concept": "economy-core-industries-index",
+      "source": "ai",
+      "question": "With reference to the revised Index of Core Industries (base year 2022-23), consider the following statements:\n1. Refinery products have the highest weight among all the industries covered.\n2. Iron ore has been added, taking the number of industries to nine.\n3. It is compiled by the National Statistics Office.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "B",
+      "explanation": "Electricity (about 31) now has the highest weight, followed by refinery products (about 23). The index is compiled by the Office of the Economic Adviser, DPIIT, in the Ministry of Commerce and Industry. This is a body-swap trap."
+    },
+    {
+      "id": "prelims-2027-mock-1-046",
+      "type": "direct",
+      "concept": "economy-rbi-corridor",
+      "source": "ai",
+      "question": "With reference to the Liquidity Adjustment Facility corridor of the Reserve Bank of India (RBI), consider the following statements:\n1. The Standing Deposit Facility rate forms the floor of the corridor.\n2. Under the Standing Deposit Facility, the RBI must give government securities as collateral to banks.\n3. Under the Marginal Standing Facility, banks can borrow overnight by dipping into their SLR holdings up to a limit.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The Standing Deposit Facility lets the RBI absorb liquidity without collateral, which is its main difference from the reverse repo. The Marginal Standing Facility rate is the ceiling. Its \"penal\" rate means a higher price for borrowing, not a fine for breaking a rule."
+    },
+    {
+      "id": "prelims-2027-mock-1-047",
+      "type": "direct",
+      "concept": "economy-open-market-operations",
+      "source": "ai",
+      "question": "The RBI buys government securities in the open market. Other things remaining the same, which of the following are likely to result?\n1. Reserves of commercial banks with the RBI rise.\n2. Prices of government securities tend to rise and their yields tend to fall.\n3. The Cash Reserve Ratio rises automatically.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Buying securities puts money into the banking system and pushes bond prices up, so yields fall. The Cash Reserve Ratio is a policy ratio fixed by the RBI and does not change automatically."
+    },
+    {
+      "id": "prelims-2027-mock-1-048",
+      "type": "direct",
+      "concept": "economy-sixteenth-finance-commission",
+      "source": "ai",
+      "question": "With reference to the recommendations of the Sixteenth Finance Commission, which of the following statements is/are not correct?\n1. It kept the share of States in the divisible pool at 41 per cent.\n2. It added contribution to GDP as a new criterion for sharing among States.\n3. It continued post-devolution revenue deficit grants to States.\nSelect the answer using the code given below:",
+      "options": [
+        "3 only",
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": "A",
+      "explanation": "The Commission (chaired by Arvind Panagariya, for 2026-31) discontinued revenue deficit, sector-specific and State-specific grants. Contribution to GDP was given a weight of 10 per cent, while the tax and fiscal effort criterion was dropped."
+    },
+    {
+      "id": "prelims-2027-mock-1-049",
+      "type": "direct",
+      "concept": "economy-primary-deficit",
+      "source": "ai",
+      "question": "If the primary deficit of the Government is zero in a year, it means that",
+      "options": [
+        "the revenue deficit of the Government is also zero",
+        "the Government has not borrowed at all in that year",
+        "the fiscal deficit is equal to the interest payments on past borrowings",
+        "capital expenditure is equal to capital receipts"
+      ],
+      "answer": "C",
+      "explanation": "Primary deficit = fiscal deficit – interest payments. When it is zero, the Government is borrowing only as much as it needs to pay interest on earlier loans."
+    },
+    {
+      "id": "prelims-2027-mock-1-050",
+      "type": "direct",
+      "concept": "economy-current-account",
+      "source": "ai",
+      "question": "Which of the following are recorded in the current account of India's balance of payments?\n1. Remittances from Indians working abroad\n2. Foreign direct investment in an Indian company\n3. Export of software services\n4. Interest paid on external commercial borrowings\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2, 3 and 4",
+        "1, 3 and 4 only"
+      ],
+      "answer": "D",
+      "explanation": "The current account covers goods, services, primary income (interest, dividends) and secondary income (remittances). Foreign direct investment is in the financial account. The loan itself is in the financial account, but the interest on it is in the current account."
+    },
+    {
+      "id": "prelims-2027-mock-1-051",
+      "type": "direct",
+      "concept": "economy-reer-neer",
+      "source": "ai",
+      "question": "Consider the following statements:\n1. A rise in the Real Effective Exchange Rate (REER) of the rupee suggests that Indian exports are becoming less competitive.\n2. The Nominal Effective Exchange Rate (NEER) is adjusted for inflation differences between India and its trading partners.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Both rates are weighted averages against a basket of currencies. Only the REER is adjusted for relative inflation. When it rises, Indian goods become costlier for foreigners in real terms."
+    },
+    {
+      "id": "prelims-2027-mock-1-052",
+      "type": "direct",
+      "concept": "economy-labour-codes",
+      "source": "ai",
+      "question": "With reference to the four Labour Codes that came into effect in November 2025, consider the following statements:\n1. Fixed-term employees become eligible for gratuity after one year of service.\n2. The Code on Wages provides for a floor wage to be fixed by the Union Government.\n3. Gig and platform workers are covered for the purpose of social security.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "All three are correct. Gig and platform workers are defined in the Code on Social Security, 2020, and aggregators have to contribute 1 to 2 per cent of their turnover."
+    },
+    {
+      "id": "prelims-2027-mock-1-053",
+      "type": "direct",
+      "concept": "economy-vb-g-ram-g",
+      "source": "ai",
+      "question": "With reference to the Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, consider the following statements:\n1. The entire cost of the programme is borne by the Union Government in all States.\n2. It guarantees 125 days of employment in a financial year to a rural household whose adult members volunteer for unskilled manual work.\n3. It provides for an unemployment allowance if work is not given within the stipulated time.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Costs are shared 60:40 between the Centre and most States, and 90:10 for the North-Eastern and Himalayan States. The Act came into force on 1 July 2026 and raised the guarantee from 100 to 125 days."
+    },
+    {
+      "id": "prelims-2027-mock-1-054",
+      "type": "direct",
+      "concept": "economy-ibc",
+      "source": "ai",
+      "question": "With reference to the Insolvency and Bankruptcy Code, 2016, consider the following statements:\n1. The National Company Law Tribunal is the adjudicating authority for insolvency of companies.\n2. The Insolvency and Bankruptcy Board of India works under the administrative control of the Reserve Bank of India.\n3. A resolution plan needs approval by at least 66 per cent of the voting share of the Committee of Creditors.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The Board is a statutory regulator under the Ministry of Corporate Affairs. Do not assume that every money-related body is under the RBI. For individuals and partnership firms, the adjudicating authority is the Debt Recovery Tribunal."
+    },
+    {
+      "id": "prelims-2027-mock-1-055",
+      "type": "direct",
+      "concept": "economy-india-eu-fta",
+      "source": "ai",
+      "question": "With reference to the India-European Union Free Trade Agreement signed in December 2026, consider the following statements:\n1. It exempts Indian steel from the European Union's Carbon Border Adjustment Mechanism.\n2. It does not contain a bilateral investment treaty.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "B",
+      "explanation": "The Carbon Border Adjustment Mechanism was kept outside the deal and still applies to Indian steel and aluminium. Investment protection is not part of the trade agreement. The agreement has been signed but still has to be ratified before it takes effect."
+    },
+    {
+      "id": "prelims-2027-mock-1-056",
+      "type": "direct",
+      "concept": "economy-financial-regulators",
+      "source": "ai",
+      "question": "Consider the following details:\nEntity | Regulator\n1. Housing Finance Companies | Reserve Bank of India\n2. Mutual Funds | Securities and Exchange Board of India\n3. National Pension System | Securities and Exchange Board of India\n4. Nidhi Companies | Insurance Regulatory and Development Authority of India\nIn how many of the above rows are the details correctly matched?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "All four"
+      ],
+      "answer": "B",
+      "explanation": "Housing Finance Companies moved from the National Housing Bank to RBI regulation in 2019 (the National Housing Bank still supervises them). The National Pension System is regulated by PFRDA and Nidhi companies by the Ministry of Corporate Affairs."
+    },
+    {
+      "id": "prelims-2027-mock-1-057",
+      "type": "direct",
+      "concept": "economy-masala-bonds",
+      "source": "ai",
+      "question": "An Indian company issues \"Masala Bonds\" in London. If the rupee depreciates before the bonds mature, the exchange rate loss is borne by",
+      "options": [
+        "the Indian company that issued the bonds",
+        "the Reserve Bank of India",
+        "the overseas investor who holds the bonds",
+        "the stock exchange on which the bonds are listed"
+      ],
+      "answer": "C",
+      "explanation": "Masala Bonds are issued abroad but denominated in rupees. The company repays a fixed amount in rupees, so the investor gets less in foreign currency if the rupee falls. With dollar bonds, the company would bear this risk."
+    },
+    {
+      "id": "prelims-2027-mock-1-058",
+      "type": "direct",
+      "concept": "science-tech-optogenetics",
+      "source": "ai",
+      "question": "The 2026 Nobel Prize in Physiology or Medicine was awarded for \"optogenetics\". Which one of the following best describes this technique?",
+      "options": [
+        "Using light to control the activity of cells that have been given genes for light-sensitive proteins",
+        "Using lasers to cut and replace faulty genes in an embryo",
+        "Using optical fibres to read the entire DNA sequence of an organism",
+        "Using X-rays to find the three-dimensional shape of proteins"
+      ],
+      "answer": "A",
+      "explanation": "Genes for light-sensitive proteins (such as channelrhodopsin, first found in algae) are put into chosen cells, usually nerve cells. Light can then switch those cells on or off. The winners were Karl Deisseroth, Peter Hegemann and Georg Nagel."
+    },
+    {
+      "id": "prelims-2027-mock-1-059",
+      "type": "direct",
+      "concept": "science-tech-neutrinos",
+      "source": "ai",
+      "question": "Consider the following statements:\nStatement-I: Neutrinos from distant cosmic sources reach the Earth without being deflected by magnetic fields.\nStatement-II: Neutrinos are positively charged particles that interact strongly with matter.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Neutrinos have no charge, so magnetic fields do not bend them, and they interact very weakly with matter. That is why the IceCube observatory uses a cubic kilometre of Antarctic ice to detect them. Its founder, Francis Halzen, won the 2026 Nobel Prize in Physics."
+    },
+    {
+      "id": "prelims-2027-mock-1-060",
+      "type": "direct",
+      "concept": "science-tech-pfbr",
+      "source": "ai",
+      "question": "With reference to the Prototype Fast Breeder Reactor at Kalpakkam, which attained criticality in 2026, consider the following statements:\n1. It uses heavy water as a moderator.\n2. It uses a mixed oxide of uranium and plutonium as fuel.\n3. It uses liquid sodium as coolant.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "A fast reactor depends on fast neutrons, so it has no moderator. Heavy water is used in the Pressurised Heavy Water Reactors of the first stage. This reactor, built by BHAVINI, belongs to the second stage of the nuclear programme."
+    },
+    {
+      "id": "prelims-2027-mock-1-061",
+      "type": "direct",
+      "concept": "science-tech-shanti-act",
+      "source": "ai",
+      "question": "With reference to the SHANTI Act, 2025, consider the following statements:\n1. It gives statutory recognition to the Atomic Energy Regulatory Board.\n2. It allows private companies to reprocess spent nuclear fuel.\n3. It replaces the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Private companies can take part in areas such as plant operation and power generation. Spent fuel reprocessing, heavy water production and most enrichment are reserved for the Union Government or its wholly owned institutions."
+    },
+    {
+      "id": "prelims-2027-mock-1-062",
+      "type": "direct",
+      "concept": "science-tech-vikram-1",
+      "source": "ai",
+      "question": "With reference to Vikram-1, launched in July 2026, consider the following statements:\n1. It is the first privately developed Indian rocket to place a payload in orbit.\n2. It was developed by Agnikul Cosmos.\n3. Its first stage uses a cryogenic engine.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Vikram-1 was developed by Skyroot Aerospace of Hyderabad and its first stage is a solid rocket motor. Agnikul Cosmos is known for the Agnibaan rocket and its 3D-printed engine."
+    },
+    {
+      "id": "prelims-2027-mock-1-063",
+      "type": "direct",
+      "concept": "science-tech-lagrange-point-l2",
+      "source": "ai",
+      "question": "The Nancy Grace Roman Space Telescope, launched in 2026, operates near the Sun-Earth Lagrange point L2. Which of the following explains/explain why L2 is suitable for such telescopes?\n1. The Sun, the Earth and the Moon lie in broadly the same direction, so one shield can block their light and heat.\n2. The gravitational pull of the Sun and the Earth is zero at this point.\n3. A spacecraft placed there never needs fuel for corrections to its orbit.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "At L2 the pull of the Sun and the Earth is not zero. Together they supply the force needed to go around the Sun in step with the Earth. L2 is unstable, so small corrections are needed from time to time."
+    },
+    {
+      "id": "prelims-2027-mock-1-064",
+      "type": "direct",
+      "concept": "science-tech-crispr",
+      "source": "ai",
+      "question": "With reference to gene editing, consider the following statements:\n1. In CRISPR-Cas9, a guide RNA directs the Cas9 protein to the target DNA.\n2. Base editing can change a single DNA letter without cutting both strands of DNA.\n3. Gene editing always involves adding DNA from another species.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Gene editing can simply switch off or correct an existing gene. This is the main difference from transgenic (GM) organisms, which carry a foreign gene."
+    },
+    {
+      "id": "prelims-2027-mock-1-065",
+      "type": "direct",
+      "concept": "science-tech-post-quantum-cryptography",
+      "source": "ai",
+      "question": "With reference to post-quantum cryptography, consider the following statements:\n1. It can run only on quantum computers.\n2. It is meant to protect data against attacks by future quantum computers.\n3. It is the same as Quantum Key Distribution.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Post-quantum cryptography uses new mathematical problems and runs on ordinary computers. Quantum Key Distribution uses the physics of quantum particles and needs special hardware. The threat comes from quantum algorithms that could break present systems such as RSA."
+    },
+    {
+      "id": "prelims-2027-mock-1-066",
+      "type": "direct",
+      "concept": "science-tech-sodium-ion-battery",
+      "source": "ai",
+      "question": "With reference to sodium-ion batteries, consider the following statements:\n1. Sodium is more abundant and more widely available than lithium.\n2. They generally store more energy per kilogram than lithium-ion batteries.\n3. They can use aluminium instead of copper as the current collector on the anode side.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Sodium ions are heavier and larger, so energy density is generally lower. Lower cost and easier raw material supply make these batteries suitable for grid storage and short-range vehicles."
+    },
+    {
+      "id": "prelims-2027-mock-1-067",
+      "type": "direct",
+      "concept": "science-tech-navic",
+      "source": "ai",
+      "question": "With reference to NavIC, consider the following statements:\n1. It is a regional navigation satellite system covering India and an area around it.\n2. All its satellites are placed in geostationary orbit.\n3. The NVS series of satellites adds the L1 frequency band for wider civilian use.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "NavIC uses both geostationary and inclined geosynchronous orbits. Every geostationary orbit is geosynchronous, but not the other way round. NVS-03 was launched in October 2026."
+    },
+    {
+      "id": "prelims-2027-mock-1-068",
+      "type": "direct",
+      "concept": "science-tech-retrieval-augmented-generation",
+      "source": "ai",
+      "question": "In the context of Artificial Intelligence, \"Retrieval-Augmented Generation\" refers to",
+      "options": [
+        "training a model again from the beginning whenever new data becomes available",
+        "creating copies of training images to increase the size of a dataset",
+        "linking a language model to outside sources so that it looks up relevant information before answering",
+        "making a large model smaller so that it can run on a mobile phone"
+      ],
+      "answer": "C",
+      "explanation": "The system first retrieves relevant documents and then gives them to the model along with the question. This reduces made-up answers and allows newer information without retraining. Option D describes model compression."
+    },
+    {
+      "id": "prelims-2027-mock-1-069",
+      "type": "direct",
+      "concept": "science-tech-vector-borne-diseases",
+      "source": "ai",
+      "question": "Consider the following pairs:\nDisease : Vector\n1. Kala-azar : Sandfly\n2. Japanese Encephalitis : Aedes mosquito\n3. Scrub Typhus : Mite\n4. Kyasanur Forest Disease : Tick\nWhich of the pairs given above is/are not correctly matched?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 4 only",
+        "3 and 4 only"
+      ],
+      "answer": "A",
+      "explanation": "Japanese Encephalitis is spread mainly by Culex mosquitoes. Aedes spreads dengue, chikungunya and Zika."
+    },
+    {
+      "id": "prelims-2027-mock-1-070",
+      "type": "direct",
+      "concept": "polity-107th-amendment",
+      "source": "ai",
+      "question": "Consider the following statements about the Constitution (One Hundred and Seventh Amendment) Act, 2026:\n1. It raised the maximum strength of the Lok Sabha to 850.\n2. It provides that seats in the Lok Sabha will be shared among States on the basis of the 2011 Census.\n3. It required ratification by the legislatures of at least half of the States.\nWhich one of the following conclusions, based on the above statements, is correct?",
+      "options": [
+        "All three statements are correct.",
+        "There are two correct statements, and these include statement 2.",
+        "There are two correct statements, and these do not include statement 2.",
+        "There is only one correct statement."
+      ],
+      "answer": "C",
+      "explanation": "The share of seats among States stays tied to the 1971 Census until 2051. The 2011 Census is used only to redraw constituencies within a State. Ratification was needed because the amendment affects the representation of States in Parliament (Article 368(2))."
+    },
+    {
+      "id": "prelims-2027-mock-1-071",
+      "type": "direct",
+      "concept": "polity-womens-reservation",
+      "source": "ai",
+      "question": "With reference to the reservation of seats for women under the Constitution (One Hundred and Sixth Amendment) Act, 2023, consider the following statements:\n1. It applies to the Lok Sabha and the State Legislative Assemblies but not to the Rajya Sabha.\n2. It includes seats reserved for the Scheduled Castes and the Scheduled Tribes.\n3. It gives a separate sub-quota to women from Other Backward Classes.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "One-third of the seats reserved for the Scheduled Castes and Scheduled Tribes are set aside for women of those groups. There is no sub-quota for Other Backward Classes. The reservation takes effect only after delimitation."
+    },
+    {
+      "id": "prelims-2027-mock-1-072",
+      "type": "direct",
+      "concept": "polity-money-bill",
+      "source": "ai",
+      "question": "With reference to Money Bills, consider the following statements:\n1. The Rajya Sabha must return a Money Bill within 14 days.\n2. A joint sitting can be called if the two Houses disagree on a Money Bill.\n3. The President cannot return a Money Bill for reconsideration.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The Lok Sabha may accept or reject the recommendations of the Rajya Sabha, so there can be no deadlock and no joint sitting. Articles 108, 109, 110 and 111 cover these points."
+    },
+    {
+      "id": "prelims-2027-mock-1-073",
+      "type": "direct",
+      "concept": "polity-basic-structure",
+      "source": "ai",
+      "question": "In a class discussion on Article 368 of the Constitution of India, three students gave the following views:\nX said that Parliament can amend the Fundamental Rights.\nY said that a constitutional amendment can be struck down if it damages the basic structure of the Constitution.\nZ said that the features forming the basic structure are listed in Article 368 itself.\nWhich one of the following conclusions is correct?",
+      "options": [
+        "Only X is correct.",
+        "Only Y and Z are correct.",
+        "X, Y and Z are all correct.",
+        "Only X and Y are correct."
+      ],
+      "answer": "D",
+      "explanation": "Kesavananda Bharati (1973) held that Parliament can amend any part, including Fundamental Rights, but cannot damage the basic structure. The Constitution does not list these features. Courts have identified them case by case."
+    },
+    {
+      "id": "prelims-2027-mock-1-074",
+      "type": "direct",
+      "concept": "polity-governor-assent",
+      "source": "ai",
+      "question": "With reference to the powers of a Governor over Bills passed by the State Legislature, consider the following statements:\n1. The Governor may reserve a Bill for the consideration of the President.\n2. If a Bill is returned and the Legislature passes it again, the Constitution says that the Governor shall not withhold assent from it.\n3. The Governor must reserve a Bill that would endanger the constitutional position of the High Court.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "All three come from Article 200. In the first proviso the Governor \"shall not withhold assent\" after the Bill is passed again. The second proviso makes reservation compulsory for Bills that reduce the powers of the High Court. A Money Bill cannot be returned."
+    },
+    {
+      "id": "prelims-2027-mock-1-075",
+      "type": "direct",
+      "concept": "polity-anti-defection",
+      "source": "ai",
+      "question": "With reference to the Tenth Schedule of the Constitution of India, consider the following statements:\n1. A nominated member who joins a political party after six months of taking his or her seat is disqualified.\n2. A split supported by one-third of the members of a legislature party is protected from disqualification.\n3. The decision of the Speaker on disqualification is open to judicial review.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The one-third split exception was removed by the 91st Amendment, 2003. A merger now needs two-thirds. Kihoto Hollohan (1992) allowed judicial review of the Speaker's decision."
+    },
+    {
+      "id": "prelims-2027-mock-1-076",
+      "type": "direct",
+      "concept": "polity-budget-articles",
+      "source": "ai",
+      "question": "Match List I with List II and select the answer using the code given below the Lists:\nList I – Subject\nA. Annual Financial Statement\nB. Appropriation Bills\nC. Supplementary grants\nD. Votes on account\nList II – Article of the Constitution\n1. Article 116\n2. Article 112\n3. Article 115\n4. Article 114",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-2, C-3, D-1",
+        "A-2, B-4, C-3, D-1",
+        "A-2, B-3, C-4, D-1"
+      ],
+      "answer": "C",
+      "explanation": "Article 112 covers the Annual Financial Statement (Budget), 114 Appropriation Bills, 115 supplementary, additional or excess grants, and 116 votes on account, votes of credit and exceptional grants."
+    },
+    {
+      "id": "prelims-2027-mock-1-077",
+      "type": "direct",
+      "concept": "polity-constitutional-bodies",
+      "source": "ai",
+      "question": "Consider the following:\n1. National Commission for Backward Classes\n2. National Human Rights Commission\n3. Goods and Services Tax Council\n4. Lokpal\nHow many of the above are constitutional bodies?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "All four"
+      ],
+      "answer": "B",
+      "explanation": "The National Commission for Backward Classes (Article 338B, added in 2018) and the GST Council (Article 279A) are constitutional. The National Human Rights Commission (1993 Act) and the Lokpal (2013 Act) are statutory."
+    },
+    {
+      "id": "prelims-2027-mock-1-078",
+      "type": "direct",
+      "concept": "polity-rights-of-foreigners",
+      "source": "ai",
+      "question": "Which of the following Fundamental Rights are available to foreigners in India?\n1. Equality before law under Article 14\n2. Freedom of speech and expression under Article 19\n3. Protection of life and personal liberty under Article 21\n4. Equality of opportunity in public employment under Article 16\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "3 and 4 only",
+        "1, 3 and 4 only"
+      ],
+      "answer": "B",
+      "explanation": "Articles 15, 16, 19, 29 and 30 are only for citizens. Articles 14 and 21 protect \"any person\". This came up in the debate on the 2026 order restricting protests by foreigners."
+    },
+    {
+      "id": "prelims-2027-mock-1-079",
+      "type": "direct",
+      "concept": "polity-pesa",
+      "source": "ai",
+      "question": "With reference to the Panchayats (Extension to the Scheduled Areas) Act, 1996 (PESA), consider the following statements:\n1. It extends Part IX of the Constitution to the Fifth Schedule areas with certain modifications.\n2. It applies to the tribal areas of Meghalaya and Mizoram.\n3. Prior recommendation of the Gram Sabha or the Panchayats at the appropriate level is needed for granting a mining lease for minor minerals.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "The tribal areas of Meghalaya and Mizoram are under the Sixth Schedule and have Autonomous District Councils. PESA does not apply there."
+    },
+    {
+      "id": "prelims-2027-mock-1-080",
+      "type": "direct",
+      "concept": "polity-new-criminal-laws",
+      "source": "ai",
+      "question": "With reference to the criminal laws that came into force on 1 July 2024, consider the following statements:\n1. The Bharatiya Nyaya Sanhita provides for community service as a form of punishment for some offences.\n2. The Bharatiya Nagarik Suraksha Sanhita replaced the Indian Evidence Act, 1872.\n3. A visit by forensic experts to the scene of crime is provided for in offences punishable with imprisonment of seven years or more.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "The Bharatiya Nagarik Suraksha Sanhita replaced the Code of Criminal Procedure. The Indian Evidence Act was replaced by the Bharatiya Sakshya Adhiniyam. Learn the three pairs together because they are easy to swap."
+    },
+    {
+      "id": "prelims-2027-mock-1-081",
+      "type": "direct",
+      "concept": "polity-sports-governance-act",
+      "source": "ai",
+      "question": "With reference to the National Sports Governance Act, 2025, consider the following statements:\n1. It provides for a National Sports Board to grant recognition to national sports bodies.\n2. It sets up a National Sports Tribunal to decide sports-related disputes.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "Both are main features of the Act, which was brought into force in stages during 2026. The aim is to move sports disputes out of ordinary courts and to set common standards for sports federations."
+    },
+    {
+      "id": "prelims-2027-mock-1-082",
+      "type": "direct",
+      "concept": "polity-pm-rahat",
+      "source": "ai",
+      "question": "With reference to the PM-RAHAT scheme, consider the following statements:\n1. It provides cashless treatment of up to 1.5 lakh rupees to a victim of a road accident.\n2. Only victims from families below the poverty line are eligible.\n3. It is linked to a provision of the Motor Vehicles Act, 1988.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "There is no income limit. Treatment is covered for up to seven days from the accident, and the scheme is framed under Section 162 of the Motor Vehicles Act, 1988."
+    },
+    {
+      "id": "prelims-2027-mock-1-083",
+      "type": "direct",
+      "concept": "polity-conflict-of-interest",
+      "source": "ai",
+      "question": "Ms. X heads a committee that will select a firm to supply medical equipment to district hospitals. While opening the bids, she finds that one of the bidders is a company owned by her brother-in-law. The company meets all the technical conditions and has quoted the lowest price. A colleague tells her that nothing needs to be reported, because the lowest eligible bidder will be selected in any case.\nWhich one of the following is the most appropriate course of action for Ms. X?",
+      "options": [
+        "Reject the bid of the company to avoid any criticism",
+        "Continue as head of the committee and select the company, as it is the lowest bidder",
+        "Disclose the relationship in writing to the competent authority and step aside from the selection process",
+        "Ask her brother-in-law to withdraw the bid quietly"
+      ],
+      "answer": "C",
+      "explanation": "This is a conflict of interest. Even a fair decision loses public trust if the link is hidden. Disclosure and stepping aside protect the process. Rejecting an eligible bid or asking for a quiet withdrawal is unfair and not transparent."
+    },
+    {
+      "id": "prelims-2027-mock-1-084",
+      "type": "direct",
+      "concept": "polity-relief-inclusion",
+      "source": "ai",
+      "question": "After a flood, a district administration starts sending relief money directly to bank accounts. Many elderly persons and migrant workers are left out because their documents were lost or their names do not match in different records. Local groups allege favouritism in the list of beneficiaries.\nConsider the following steps:\n1. Setting up help desks in the affected villages for people who cannot use the online system\n2. Stopping all payments until every record in the district has been matched\n3. Reading out the list of beneficiaries in the Gram Sabha and receiving objections there\n4. Giving provisional relief on local verification, with document checks to follow\nWhich of the above steps would help to make the relief both fair and timely?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2, 3 and 4",
+        "1, 3 and 4 only"
+      ],
+      "answer": "D",
+      "explanation": "Steps 1 and 4 bring in those who were left out without delay, and step 3 deals with the charge of favouritism through openness. Step 2 punishes everyone for errors in records and defeats the purpose of relief."
+    },
+    {
+      "id": "prelims-2027-mock-1-085",
+      "type": "direct",
+      "concept": "ir-brics-2026",
+      "source": "ai",
+      "question": "With reference to the 18th BRICS Summit held in 2026, which of the following statements is/are not correct?\n1. It was hosted by India in New Delhi.\n2. Indonesia took part as a full member of BRICS.\n3. It launched a common BRICS currency to replace the US dollar in trade.\nSelect the answer using the code given below:",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": "B",
+      "explanation": "The New Delhi Declaration spoke of trade settlement in local currencies and further work on cross-border payments, not of a common currency. Indonesia became a full member in January 2025."
+    },
+    {
+      "id": "prelims-2027-mock-1-086",
+      "type": "direct",
+      "concept": "ir-g20",
+      "source": "ai",
+      "question": "With reference to the G20, consider the following statements:\n1. The African Union became a permanent member during India's Presidency in 2023.\n2. It has a permanent secretariat in Paris.\n3. The United Kingdom holds its Presidency for 2027.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The G20 has no permanent secretariat. The Presidency rotates and is supported by the previous and next Presidencies (the troika). The OECD is the body based in Paris. The 2026 summit was held at Doral in the United States."
+    },
+    {
+      "id": "prelims-2027-mock-1-087",
+      "type": "direct",
+      "concept": "ir-un-missions",
+      "source": "ai",
+      "question": "Match List I with List II and select the answer using the code given below the Lists:\nList I – UN Mission\nA. UNIFIL\nB. MONUSCO\nC. MINURSO\nD. UNDOF\nList II – Area of operation\n1. Western Sahara\n2. Golan Heights\n3. Lebanon\n4. Democratic Republic of the Congo",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "answer": "A",
+      "explanation": "UNIFIL: Lebanon. MONUSCO: Democratic Republic of the Congo. MINURSO: Western Sahara. UNDOF: Golan Heights, between Israel and Syria. UNIFIL and UNDOF are the pair most often confused."
+    },
+    {
+      "id": "prelims-2027-mock-1-088",
+      "type": "direct",
+      "concept": "ir-icj-icc",
+      "source": "ai",
+      "question": "With reference to international courts, consider the following statements:\n1. The International Criminal Court is one of the principal organs of the United Nations.\n2. The International Court of Justice decides cases between States and does not try individuals.\n3. India is a party to the Rome Statute.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "B",
+      "explanation": "The International Court of Justice is a principal organ of the UN. The International Criminal Court is a separate treaty body set up by the Rome Statute to try individuals, and India has not joined it. Both are in The Hague."
+    },
+    {
+      "id": "prelims-2027-mock-1-089",
+      "type": "direct",
+      "concept": "ir-ganga-water-treaty",
+      "source": "ai",
+      "question": "With reference to the Ganga Water Treaty of 1996 between India and Bangladesh, consider the following statements:\n1. It dealt with sharing the flow at Farakka during the dry season.\n2. It was signed for a period of 30 years.\n3. It was brokered and guaranteed by the World Bank.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The treaty covered the lean period from 1 January to 31 May each year. Its 30-year term ended on 12 December 2026 without renewal. The World Bank had a role in the Indus Waters Treaty with Pakistan, not in this one."
+    },
+    {
+      "id": "prelims-2027-mock-1-090",
+      "type": "direct",
+      "concept": "ir-sco-members",
+      "source": "ai",
+      "question": "Which of the following countries are members of the Shanghai Cooperation Organisation?\n1. Iran\n2. Belarus\n3. Turkmenistan\n4. Uzbekistan\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "Iran joined in 2023 and Belarus in 2024. Turkmenistan follows a policy of permanent neutrality and is the only Central Asian republic that is not a member."
+    },
+    {
+      "id": "prelims-2027-mock-1-091",
+      "type": "direct",
+      "concept": "ir-uzbekistan-mapping",
+      "source": "ai",
+      "question": "With reference to Uzbekistan, consider the following statements:\n1. It has a coastline on the Caspian Sea.\n2. It is a doubly landlocked country.\n3. It shares a land boundary with each of the other four Central Asian republics.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Every neighbour of Uzbekistan is itself landlocked, which makes it doubly landlocked. Liechtenstein is the only other such country. It borders Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan, as well as Afghanistan."
+    },
+    {
+      "id": "prelims-2027-mock-1-092",
+      "type": "direct",
+      "concept": "ir-treaties-india",
+      "source": "ai",
+      "question": "To which of the following is India not a party?\n1. Convention Relating to the Status of Refugees, 1951\n2. United Nations Convention on the Law of the Sea\n3. Treaty on the Non-Proliferation of Nuclear Weapons\n4. Comprehensive Nuclear-Test-Ban Treaty\nSelect the answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "India ratified the Convention on the Law of the Sea in 1995. It has not joined the Refugee Convention or its 1967 Protocol, and it regards the Non-Proliferation Treaty as discriminatory."
+    },
+    {
+      "id": "prelims-2027-mock-1-093",
+      "type": "direct",
+      "concept": "ir-headquarters",
+      "source": "ai",
+      "question": "Which one of the following pairs of organisations and the location of their headquarters or secretariat is not correctly matched?",
+      "options": [
+        "BIMSTEC : Dhaka",
+        "SAARC : Kathmandu",
+        "Indian Ocean Rim Association : Mauritius",
+        "International Solar Alliance : Paris"
+      ],
+      "answer": "D",
+      "explanation": "The International Solar Alliance was launched at the Paris climate conference in 2015, but its headquarters is at Gurugram in Haryana."
+    },
+    {
+      "id": "prelims-2027-mock-1-094",
+      "type": "direct",
+      "concept": "security-military-exercises",
+      "source": "ai",
+      "question": "Match List I with List II and select the answer using the code given below the Lists:\nList I – Exercise\nA. Dustlik\nB. Nomadic Elephant\nC. Khanjar\nD. Cyclone\nList II – Partner country\n1. Egypt\n2. Kyrgyzstan\n3. Uzbekistan\n4. Mongolia",
+      "options": [
+        "A-2, B-4, C-3, D-1",
+        "A-3, B-4, C-2, D-1",
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-1, C-3, D-4"
+      ],
+      "answer": "B",
+      "explanation": "Dustlik: Uzbekistan. Nomadic Elephant: Mongolia. Khanjar: Kyrgyzstan (special forces). Cyclone: Egypt (special forces). All four were held in 2026."
+    },
+    {
+      "id": "prelims-2027-mock-1-095",
+      "type": "direct",
+      "concept": "security-central-agencies",
+      "source": "ai",
+      "question": "With reference to agencies of the Government of India, consider the following details:\nAgency | Controlling Ministry\n1. National Investigation Agency | Ministry of Home Affairs\n2. Narcotics Control Bureau | Ministry of Finance\n3. Directorate of Revenue Intelligence | Ministry of Finance\n4. Serious Fraud Investigation Office | Ministry of Corporate Affairs\nIn which of the above rows are the details correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2, 3 and 4",
+        "1, 3 and 4 only"
+      ],
+      "answer": "D",
+      "explanation": "The Narcotics Control Bureau is under the Ministry of Home Affairs. The Serious Fraud Investigation Office was also asked about in the 2026 paper, where it was wrongly shown under the Ministry of Finance."
+    },
+    {
+      "id": "prelims-2027-mock-1-096",
+      "type": "direct",
+      "concept": "security-missiles",
+      "source": "ai",
+      "question": "Consider the following pairs:\nMissile system : Type\n1. Astra : Air-to-air missile\n2. Rudram : Anti-radiation missile\n3. Nag : Surface-to-air missile\n4. VSHORADS : Very short range air defence system\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "C",
+      "explanation": "Nag is an anti-tank guided missile. Rudram is fired from aircraft to destroy enemy radars, which is what \"anti-radiation\" means here. It has nothing to do with nuclear radiation."
+    },
+    {
+      "id": "prelims-2027-mock-1-097",
+      "type": "direct",
+      "concept": "misc-nobel-peace-2026",
+      "source": "ai",
+      "question": "'X' was born in Durban, South Africa, in a family of Indian Tamil origin. 'X' was a judge of the International Criminal Tribunal for Rwanda and later served as the United Nations High Commissioner for Human Rights. 'X' was awarded the Nobel Peace Prize in 2026. Identify 'X':",
+      "options": [
+        "Fatou Bensouda",
+        "Michelle Bachelet",
+        "Navi Pillay",
+        "Mary Robinson"
+      ],
+      "answer": "C",
+      "explanation": "Navanethem \"Navi\" Pillay was the High Commissioner from 2008 to 2014. Bachelet and Robinson also held that office, but they are from Chile and Ireland. Bensouda, from The Gambia, was Prosecutor of the International Criminal Court."
+    },
+    {
+      "id": "prelims-2027-mock-1-098",
+      "type": "direct",
+      "concept": "misc-awards-2026",
+      "source": "ai",
+      "question": "Consider the following pairs of awards and winners for 2026:\n1. Abel Prize : Gerd Faltings\n2. International Booker Prize : Yáng Shuāng-zǐ\n3. Pritzker Architecture Prize : Smiljan Radić Clarke\n4. Nobel Prize in Physics : Kenso Soai\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1, 2 and 3 only",
+        "1 and 2 only",
+        "3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "A",
+      "explanation": "Francis Halzen won the 2026 Nobel Prize in Physics. Kenso Soai shared the Chemistry prize with Henri Kagan. Yáng Shuāng-zǐ won for Taiwan Travelogue."
+    },
+    {
+      "id": "prelims-2027-mock-1-099",
+      "type": "direct",
+      "concept": "misc-fifa-world-cup-2026",
+      "source": "ai",
+      "question": "With reference to the FIFA World Cup 2026 (men), consider the following statements:\n1. It was the first edition with 48 teams.\n2. It was hosted jointly by three countries.\n3. It was won by Argentina.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Spain beat Argentina 1-0 in the final. The hosts were the United States, Canada and Mexico."
+    },
+    {
+      "id": "prelims-2027-mock-1-100",
+      "type": "direct",
+      "concept": "misc-commonwealth-games",
+      "source": "ai",
+      "question": "With reference to the Commonwealth Games, consider the following statements:\n1. The 2026 edition was held in Glasgow.\n2. Ahmedabad has been chosen to host the 2030 edition.\n3. The 2030 edition will mark 100 years since the first edition was held.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "All three are correct. The first edition was held at Hamilton, Canada, in 1930. India last hosted the Games in Delhi in 2010."
+    }
+  ]
+}

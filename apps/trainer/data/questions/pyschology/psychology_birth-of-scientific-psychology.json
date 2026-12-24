@@ -1,0 +1,187 @@
+{
+  "subject": "psychology",
+  "topic": "birth-of-scientific-psychology",
+  "title": "Birth of Scientific Psychology",
+  "questions": [
+    {
+      "id": "birth-of-scientific-psychology-001",
+      "type": "direct",
+      "concept": "wundt-lab",
+      "source": "ai",
+      "question": "The first formal laboratory of experimental psychology was founded by:",
+      "options": [
+        "G. Stanley Hall at Johns Hopkins in 1883",
+        "William James at Harvard in 1875",
+        "Titchener at Cornell in 1892",
+        "Wilhelm Wundt at Leipzig in 1879"
+      ],
+      "answer": "D",
+      "explanation": "James's 1875 Harvard lab was only a demonstration lab."
+    },
+    {
+      "id": "birth-of-scientific-psychology-002",
+      "type": "direct",
+      "concept": "weber-law",
+      "source": "ai",
+      "question": "A ₹10 rise is noticed on a ₹100 item but not on a ₹10,000 item. This illustrates:",
+      "options": [
+        "Fechner's log law",
+        "The phi phenomenon",
+        "The forgetting curve",
+        "Weber's law – the JND is a constant proportion of the original stimulus"
+      ],
+      "answer": "D",
+      "explanation": "What matters is how big the change is compared to the base: 10% vs 0.1%."
+    },
+    {
+      "id": "birth-of-scientific-psychology-003",
+      "type": "direct",
+      "concept": "stimulus",
+      "source": "ai",
+      "question": "In psychophysics, a 'stimulus' is best defined as:",
+      "options": [
+        "Anything outside that acts on a sense organ, like a light, sound or weight",
+        "A thought inside the mind",
+        "A response the person gives",
+        "A feeling such as fear or anger"
+      ],
+      "answer": "A",
+      "explanation": "Stimulus = the outside thing (bell, price tag, demo). Feelings are inside the 'black box'."
+    },
+    {
+      "id": "birth-of-scientific-psychology-004",
+      "type": "direct",
+      "concept": "fechner",
+      "source": "ai",
+      "question": "Fechner's law (Elements of Psychophysics, 1860) states that:",
+      "options": [
+        "Sensation grows with the logarithm of stimulus intensity",
+        "Sensation follows a power law",
+        "Nerve impulses are instantaneous",
+        "The JND is a constant proportion"
+      ],
+      "answer": "A",
+      "explanation": "S = k log I. Doubling a light does not double how bright it feels."
+    },
+    {
+      "id": "birth-of-scientific-psychology-005",
+      "type": "direct",
+      "concept": "stevens",
+      "source": "ai",
+      "question": "Fechner's log law was later challenged by:",
+      "options": [
+        "Ebbinghaus's curve",
+        "S.S. Stevens' power law (1957)",
+        "Donders' subtractive method",
+        "Weber's law (1834)"
+      ],
+      "answer": "B",
+      "explanation": "Stevens used magnitude estimation and found S = k Iⁿ, with exponents differing by sense."
+    },
+    {
+      "id": "birth-of-scientific-psychology-006",
+      "type": "direct",
+      "concept": "psychophysics-vs-introspection",
+      "source": "ai",
+      "question": "Why did Weber's method succeed where introspection failed?",
+      "options": [
+        "Observers only said 'noticed / not noticed' – objective data anyone could check",
+        "Weber did not use experiments",
+        "Weber used trained introspection",
+        "Weber studied only animals"
+      ],
+      "answer": "A",
+      "explanation": "Psychophysics = objective; introspection = subjective descriptions that couldn't be verified."
+    },
+    {
+      "id": "birth-of-scientific-psychology-007",
+      "type": "direct",
+      "concept": "titchener",
+      "source": "ai",
+      "question": "Who named and developed structuralism?",
+      "options": [
+        "Edward Titchener",
+        "Wilhelm Wundt",
+        "William James",
+        "Max Wertheimer"
+      ],
+      "answer": "A",
+      "explanation": "Wundt's own system was voluntarism. Titchener took a narrower version to Cornell."
+    },
+    {
+      "id": "birth-of-scientific-psychology-008",
+      "type": "direct",
+      "concept": "structural-elements",
+      "source": "ai",
+      "question": "According to structuralism, the three elements of consciousness are:",
+      "options": [
+        "Id, ego and superego",
+        "Sattva, rajas and tamas",
+        "Stimulus, response and reinforcement",
+        "Sensations, images and affections"
+      ],
+      "answer": "D",
+      "explanation": "Each element had attributes: quality, intensity, duration, clearness."
+    },
+    {
+      "id": "birth-of-scientific-psychology-009",
+      "type": "direct",
+      "concept": "stimulus-error",
+      "source": "ai",
+      "question": "In structuralism, the 'stimulus error' means:",
+      "options": [
+        "Using the wrong stimulus in an experiment",
+        "Responding too slowly",
+        "Misperceiving a stimulus",
+        "Describing the object ('an apple') instead of the raw experience ('red, round')"
+      ],
+      "answer": "D",
+      "explanation": "Observers had to report raw sensations, not names of objects."
+    },
+    {
+      "id": "birth-of-scientific-psychology-010",
+      "type": "direct",
+      "concept": "structuralism-faded",
+      "source": "ai",
+      "question": "The main reason structuralism faded was that:",
+      "options": [
+        "It studied only the unconscious",
+        "Introspection was unreliable – disputes like the imageless thought controversy could not be settled",
+        "It was too practical",
+        "It had no laboratory"
+      ],
+      "answer": "B",
+      "explanation": "Its contribution: it made psychology an independent lab science and every later school rebelled against it."
+    },
+    {
+      "id": "birth-of-scientific-psychology-011",
+      "type": "direct",
+      "concept": "helmholtz",
+      "source": "ai",
+      "question": "Helmholtz's 1850 measurement of nerve-impulse speed showed that:",
+      "options": [
+        "Nerve impulses are instantaneous",
+        "The mind cannot be measured",
+        "Each nerve gives many sensations",
+        "Nerve impulses are slow, so mental processes take measurable time"
+      ],
+      "answer": "D",
+      "explanation": "This opened the way to reaction-time studies."
+    },
+    {
+      "id": "birth-of-scientific-psychology-012",
+      "type": "direct",
+      "concept": "broca",
+      "source": "ai",
+      "question": "Broca (1861) provided early evidence for:",
+      "options": [
+        "Introspection",
+        "Weber's law",
+        "Localisation of function – a specific brain area for speech",
+        "The forgetting curve"
+      ],
+      "answer": "C",
+      "explanation": "Broca's area, in the left frontal lobe."
+    }
+  ]
+}

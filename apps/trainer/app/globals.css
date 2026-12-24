@@ -34,25 +34,21 @@ main { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
 .top { margin-bottom: 28px; }
 .top h1 { font-size: 2.2rem; line-height: 1.15; }
 .top p { margin-top: 6px; color: var(--soft); }
-.notice { margin-bottom: 20px; padding: 12px 16px; border-radius: 8px; background: var(--print-soft); overflow-wrap: anywhere; }
+
+.search { display: block; width: 100%; margin-bottom: 24px; padding: 11px 18px; border: 1.5px solid var(--line); border-radius: 99px; background: var(--sheet); }
+.search::placeholder { color: var(--soft); opacity: 1; }
+.no-results { padding: 12px 0; color: var(--soft); }
 
 .map { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; align-items: start; }
 
 .subjects { position: sticky; top: 24px; }
-.subjects h2, .missing h3, .sheet h3 { font-size: 1rem; font-weight: 600; }
+.subjects h2, .sheet h3 { font-size: 1rem; font-weight: 600; }
 .subject-list { display: grid; gap: 6px; margin-top: 10px; }
 .subject { display: grid; padding: 10px 14px; border: 0; border-radius: 8px; background: none; text-align: left; cursor: pointer; }
 .subject span { color: var(--soft); font-size: 0.85rem; }
 .subject:hover { background: var(--print-soft); }
 .subject[aria-pressed="true"] { background: var(--pencil); color: var(--on-pencil); }
 .subject[aria-pressed="true"] span { color: inherit; opacity: 0.8; }
-.missing { margin-top: 20px; padding: 14px; border: 1px dashed var(--soft); border-radius: 8px; }
-.missing p { margin-top: 4px; color: var(--soft); font-size: 0.9rem; }
-
-.search { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.search span { flex: none; font-weight: 600; }
-.search input { width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--sheet); }
-.empty { padding: 28px 0; color: var(--soft); }
 
 .sheet { margin-bottom: 16px; padding: 20px 24px 10px; border-top: 4px solid var(--print); border-radius: 4px 4px 10px 10px; background: var(--sheet); }
 .sheet h2 { font-size: 1.4rem; }
@@ -65,15 +61,9 @@ main { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
 
 .bubbles { display: flex; flex: none; gap: 7px; }
 .bubble { display: inline-grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--print); border-radius: 50%; color: var(--print); font-size: 0.95rem; font-style: normal; text-decoration: none; }
-.open.here { background: var(--print); color: var(--on-pencil); }
 
 .open { flex: none; padding: 5px 16px; border: 1.5px solid var(--print); border-radius: 99px; color: var(--print); font-weight: 600; text-decoration: none; }
 .open:hover { border-color: var(--pencil); background: var(--pencil); color: var(--on-pencil); }
-
-.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--soft); font-size: 0.88rem; }
-.legend li { display: flex; align-items: center; gap: 8px; }
-.swatch { width: 26px; height: 14px; border: 1.5px solid var(--print); border-radius: 99px; }
-.swatch.here { background: var(--print); }
 
 @media (max-width: 860px) {
   main { padding: 24px 16px 48px; }

@@ -1,16 +1,13 @@
 # Trainer
 
-UPSC dashboard: every subject and topic at a glance, at real Prelims standard only (level 8 in the quiz app). Topics with a file in `data/questions` are practised here. The rest are read from `../quiz/data/papers` (never changed) and open in the quiz app.
+UPSC Prelims MCQ practice, at real Prelims standard only. It shows only the topics that have a file in `data/questions`.
 
-Run both from the repo root, each in its own terminal:
-
-- `npm run dev -w trainer`: http://localhost:3006
-- `npm run dev -w quiz`: http://localhost:3005
+Run from the repo root: `npm run dev -w trainer`, then open http://localhost:3006
 
 ## Structure
 - `app/`: pages and styles. `page.tsx` is the dashboard, `practice/[subject]/[topic]` the MCQ page.
-- `components/`: interactive parts. `TopicMap.tsx` has the subject list and search. `Practice.tsx` runs the MCQs and the marking.
-- `lib/`: data access. `papers.ts` reads the quiz papers and groups them into subjects and topics. `questions.ts` reads and checks the trainer's own questions.
+- `components/`: interactive parts. `TopicMap.tsx` has the subject sidebar and its topics. `Practice.tsx` runs the MCQs and the marking.
+- `lib/`: data access. `questions.ts` reads and checks the question files.
 - `data/questions/<subject>/<topic>.json`: one file per topic.
 
 ## Paper format

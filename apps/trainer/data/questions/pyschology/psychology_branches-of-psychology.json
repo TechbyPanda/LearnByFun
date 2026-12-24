@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "branches-of-psychology",
+  "title": "Branches of Psychology",
+  "questions": [
+    {
+      "id": "branches-of-psychology-001",
+      "type": "direct",
+      "concept": "basic-vs-applied",
+      "source": "ai",
+      "question": "What is the main difference between basic and applied psychology?",
+      "options": [
+        "Basic seeks to understand; applied uses that understanding to solve practical problems",
+        "Applied is less scientific",
+        "Basic studies only animals",
+        "Basic uses experiments; applied does not"
+      ],
+      "answer": "A",
+      "explanation": "Basic = understand (≈ Paper I). Applied = solve (≈ Paper II)."
+    },
+    {
+      "id": "branches-of-psychology-002",
+      "type": "direct",
+      "concept": "emphasis-not-kind",
+      "source": "ai",
+      "question": "Why is the basic–applied distinction called one of 'emphasis, not kind'?",
+      "options": [
+        "Both use the same scientific method, and each feeds the other",
+        "Basic psychology has no practical use",
+        "Applied psychology has no theory",
+        "Their aims are identical"
+      ],
+      "answer": "A",
+      "explanation": "Same method, different aim, two-way street – like the React core team and app developers."
+    },
+    {
+      "id": "branches-of-psychology-003",
+      "type": "direct",
+      "concept": "skinner-therapy",
+      "source": "ai",
+      "question": "Skinner's laboratory work with pigeons later became behaviour therapy and token economies. This shows:",
+      "options": [
+        "Applied research becoming basic",
+        "That therapy came before theory",
+        "That animal research is useless",
+        "Basic research becoming applied"
+      ],
+      "answer": "D",
+      "explanation": "Basic → applied. The reverse: WWI army testing (applied) pushed intelligence theory (basic)."
+    },
+    {
+      "id": "branches-of-psychology-004",
+      "type": "direct",
+      "concept": "army-alpha-beta",
+      "source": "ai",
+      "question": "Mass intelligence tests developed to select soldiers in World War I were:",
+      "options": [
+        "TAT and Rorschach",
+        "Big Five Inventory",
+        "Army Alpha and Army Beta (Yerkes, 1917)",
+        "Stanford–Binet"
+      ],
+      "answer": "C",
+      "explanation": "An applied problem (selection) that produced basic theories of intelligence."
+    },
+    {
+      "id": "branches-of-psychology-005",
+      "type": "direct",
+      "concept": "psychiatrist",
+      "source": "ai",
+      "question": "Who among the following can prescribe medicines?",
+      "options": [
+        "Counsellor",
+        "Psychiatrist",
+        "Clinical psychologist",
+        "Psychiatric social worker"
+      ],
+      "answer": "B",
+      "explanation": "Psychiatrist = MBBS + MD. Psychologists treat with tests and therapy, without medicines."
+    },
+    {
+      "id": "branches-of-psychology-006",
+      "type": "direct",
+      "concept": "rci",
+      "source": "ai",
+      "question": "In India, clinical psychologists must be registered with:",
+      "options": [
+        "National Medical Commission",
+        "NCAHP only",
+        "Rehabilitation Council of India (RCI)",
+        "UGC"
+      ],
+      "answer": "C",
+      "explanation": "RCI Act, 1992. Other psychologists come under the NCAHP Act, 2021; counsellors have no statutory register."
+    },
+    {
+      "id": "branches-of-psychology-007",
+      "type": "direct",
+      "concept": "mhca-2017",
+      "source": "ai",
+      "question": "Which law recognises clinical psychologists as mental health professionals in India?",
+      "options": [
+        "Mental Health Act, 1987",
+        "NCAHP Act, 2021",
+        "RCI Act, 1992",
+        "Mental Healthcare Act, 2017"
+      ],
+      "answer": "D",
+      "explanation": "MHCA 2017, Section 2(1)(g) defines a clinical psychologist."
+    },
+    {
+      "id": "branches-of-psychology-008",
+      "type": "direct",
+      "concept": "tele-manas",
+      "source": "ai",
+      "question": "India's national tele-mental-health helpline Tele-MANAS can be reached on:",
+      "options": [
+        "112",
+        "108",
+        "14416",
+        "1098"
+      ],
+      "answer": "C",
+      "explanation": "Tele-MANAS: 14416. A good Indian example for community/clinical psychology."
+    },
+    {
+      "id": "branches-of-psychology-009",
+      "type": "direct",
+      "concept": "dipr",
+      "source": "ai",
+      "question": "The psychological tests used in SSB officer selection are designed by:",
+      "options": [
+        "UPSC",
+        "NIMHANS",
+        "Defence Institute of Psychological Research (DIPR), DRDO",
+        "RCI"
+      ],
+      "answer": "C",
+      "explanation": "An Indian example of military psychology."
+    },
+    {
+      "id": "branches-of-psychology-010",
+      "type": "direct",
+      "concept": "comparative",
+      "source": "ai",
+      "question": "Which branch studies animal behaviour to understand human behaviour?",
+      "options": [
+        "Comparative psychology",
+        "Forensic psychology",
+        "Community psychology",
+        "Ergonomics"
+      ],
+      "answer": "A",
+      "explanation": "Examples: Pavlov's dogs, Köhler's chimpanzees."
+    }
+  ]
+}

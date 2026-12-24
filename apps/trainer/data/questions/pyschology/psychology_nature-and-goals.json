@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "nature-and-goals",
+  "title": "Nature and Goals of Psychology",
+  "questions": [
+    {
+      "id": "nature-and-goals-001",
+      "type": "direct",
+      "concept": "four-goals",
+      "source": "ai",
+      "question": "What are the four goals of psychology, in order?",
+      "options": [
+        "Observe, test, verify, publish",
+        "Describe, explain, predict, verify",
+        "Explain, describe, control, predict",
+        "Describe, explain, predict, control (influence)"
+      ],
+      "answer": "D",
+      "explanation": "Doctor hook: examine (describe) → find cause (explain) → say how it will go (predict) → cure (control)."
+    },
+    {
+      "id": "nature-and-goals-002",
+      "type": "direct",
+      "concept": "control-meaning",
+      "source": "ai",
+      "question": "In modern psychology, 'control' as a goal is better described as:",
+      "options": [
+        "Controlling variables in a lab only",
+        "Verifying a finding",
+        "Manipulating people without their knowledge",
+        "Influence – bringing about a desired change, usually with the person's consent"
+      ],
+      "answer": "D",
+      "explanation": "Control = ethical, desired change (quit smoking, learn to read). That's why psychology has ethical codes."
+    },
+    {
+      "id": "nature-and-goals-003",
+      "type": "direct",
+      "concept": "goal-order",
+      "source": "ai",
+      "question": "Why must the four goals follow a fixed order?",
+      "options": [
+        "The order does not matter",
+        "Because UPSC requires it",
+        "Each step depends on the one before it",
+        "Because prediction is easier than description"
+      ],
+      "answer": "C",
+      "explanation": "A wrong description leads to a wrong explanation, a wrong prediction and a harmful intervention."
+    },
+    {
+      "id": "nature-and-goals-004",
+      "type": "direct",
+      "concept": "probabilistic",
+      "source": "ai",
+      "question": "Psychological laws are best described as:",
+      "options": [
+        "Purely philosophical",
+        "Impossible to test",
+        "Certain, like the laws of physics",
+        "Probabilistic – true most of the time, not every time"
+      ],
+      "answer": "D",
+      "explanation": "Behaviour has many causes at once, so predictions work like a weather forecast."
+    },
+    {
+      "id": "nature-and-goals-005",
+      "type": "direct",
+      "concept": "biopsychosocial",
+      "source": "ai",
+      "question": "The biopsychosocial model, which explains behaviour by biological, psychological and social causes together, was given by:",
+      "options": [
+        "George Engel (1977)",
+        "Kurt Lewin",
+        "Sigmund Freud",
+        "Wilhelm Wundt"
+      ],
+      "answer": "A",
+      "explanation": "Engel, 1977. It supports the view that psychology is both a natural and a social science."
+    },
+    {
+      "id": "nature-and-goals-006",
+      "type": "direct",
+      "concept": "lewin",
+      "source": "ai",
+      "question": "'B = f(P, E)' – behaviour is a function of the person and the environment – was given by:",
+      "options": [
+        "George Engel",
+        "Kurt Lewin",
+        "Elton Mayo",
+        "B.F. Skinner"
+      ],
+      "answer": "B",
+      "explanation": "Lewin's field theory: psychology studies the individual, but always in context."
+    },
+    {
+      "id": "nature-and-goals-007",
+      "type": "direct",
+      "concept": "hindsight-bias",
+      "source": "ai",
+      "question": "After hearing a result, people feel 'I knew it all along'. This is called:",
+      "options": [
+        "Bystander effect",
+        "Stimulus error",
+        "Hawthorne effect",
+        "Hindsight bias"
+      ],
+      "answer": "D",
+      "explanation": "Hindsight bias makes psychology look like 'just common sense' after the fact."
+    },
+    {
+      "id": "nature-and-goals-008",
+      "type": "direct",
+      "concept": "bystander-effect",
+      "source": "ai",
+      "question": "The bystander effect says that:",
+      "options": [
+        "People help more in a crowd",
+        "Strangers never help",
+        "The more people present, the less likely any one of them helps",
+        "Bystanders always call the police"
+      ],
+      "answer": "C",
+      "explanation": "Darley and Latané (1968), prompted by the Kitty Genovese case (1964) – an example of common sense being wrong."
+    },
+    {
+      "id": "nature-and-goals-009",
+      "type": "direct",
+      "concept": "hawthorne",
+      "source": "ai",
+      "question": "Workers' output rose simply because they knew they were being studied. This is known as:",
+      "options": [
+        "Weber's law",
+        "Hindsight bias",
+        "The bystander effect",
+        "The Hawthorne effect"
+      ],
+      "answer": "D",
+      "explanation": "Hawthorne studies (Elton Mayo, 1920s–30s): people change when they know they're being observed (reactivity)."
+    },
+    {
+      "id": "nature-and-goals-010",
+      "type": "direct",
+      "concept": "hub-science",
+      "source": "ai",
+      "question": "Psychology is called a 'hub science' because it:",
+      "options": [
+        "Draws on and contributes to both natural and social sciences",
+        "Was the first science ever",
+        "Studies only groups",
+        "Is a branch of medicine"
+      ],
+      "answer": "A",
+      "explanation": "It uses natural-science methods for the biological base and social-science methods for meaning and culture."
+    }
+  ]
+}

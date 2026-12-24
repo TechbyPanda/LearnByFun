@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "indian-roots-of-psychology",
+  "title": "Indian Roots of Psychology",
+  "questions": [
+    {
+      "id": "indian-roots-of-psychology-001",
+      "type": "direct",
+      "concept": "rajas",
+      "source": "ai",
+      "question": "Which guna is marked by activity, passion and restlessness?",
+      "options": [
+        "Ahamkara",
+        "Sattva",
+        "Rajas",
+        "Tamas"
+      ],
+      "answer": "C",
+      "explanation": "Hook: Sattva = Saint (calm), Rajas = Racer (restless), Tamas = Tired (dull)."
+    },
+    {
+      "id": "indian-roots-of-psychology-002",
+      "type": "direct",
+      "concept": "tamas",
+      "source": "ai",
+      "question": "A colleague who keeps postponing, feels heavy and confused shows a dominance of:",
+      "options": [
+        "Rajas",
+        "Sattva",
+        "Tamas",
+        "Buddhi"
+      ],
+      "answer": "C",
+      "explanation": "Tamas = inertia, dullness, confusion. Everyone has all three gunas; the mix can change."
+    },
+    {
+      "id": "indian-roots-of-psychology-003",
+      "type": "direct",
+      "concept": "panchakosha",
+      "source": "ai",
+      "question": "The Panchakosha (five sheaths of the person) is described in the:",
+      "options": [
+        "Yoga Sutras",
+        "Mandukya Upanishad",
+        "Bhagavad Gita",
+        "Taittiriya Upanishad"
+      ],
+      "answer": "D",
+      "explanation": "Annamaya → pranamaya → manomaya → vijnanamaya → anandamaya. Mandukya = four states of consciousness."
+    },
+    {
+      "id": "indian-roots-of-psychology-004",
+      "type": "direct",
+      "concept": "turiya",
+      "source": "ai",
+      "question": "In the Mandukya Upanishad, 'turiya' refers to:",
+      "options": [
+        "The dreaming state",
+        "Pure consciousness beyond waking, dreaming and deep sleep",
+        "The waking state",
+        "Dreamless deep sleep"
+      ],
+      "answer": "B",
+      "explanation": "Four states: jagrat (waking), svapna (dream), sushupti (deep sleep), turiya."
+    },
+    {
+      "id": "indian-roots-of-psychology-005",
+      "type": "direct",
+      "concept": "antahkarana",
+      "source": "ai",
+      "question": "In classical Samkhya, the antahkarana (inner instrument) has which parts?",
+      "options": [
+        "Manas, buddhi, ahamkara, chitta",
+        "Manas, buddhi, ahamkara",
+        "Purusha and prakriti only",
+        "Sattva, rajas, tamas"
+      ],
+      "answer": "B",
+      "explanation": "Samkhya counts THREE. Chitta is added as a fourth in Vedanta and Yoga – a common trap."
+    },
+    {
+      "id": "indian-roots-of-psychology-006",
+      "type": "direct",
+      "concept": "yoga-sutra",
+      "source": "ai",
+      "question": "'Yogas chitta vritti nirodhah' (yoga is stilling the fluctuations of the mind) comes from:",
+      "options": [
+        "The Taittiriya Upanishad",
+        "Patanjali's Yoga Sutras",
+        "Buddhist Abhidhamma",
+        "The Bhagavad Gita"
+      ],
+      "answer": "B",
+      "explanation": "Patanjali also gave the five kleshas and the eight limbs (ashtanga)."
+    },
+    {
+      "id": "indian-roots-of-psychology-007",
+      "type": "direct",
+      "concept": "anatta",
+      "source": "ai",
+      "question": "The doctrine of 'anatta' (no permanent self) belongs to:",
+      "options": [
+        "Nyaya",
+        "The Upanishads",
+        "Samkhya",
+        "Buddhism"
+      ],
+      "answer": "D",
+      "explanation": "Atman (permanent self) is Upanishadic; Buddhism denies it. The self = five changing skandhas."
+    },
+    {
+      "id": "indian-roots-of-psychology-008",
+      "type": "direct",
+      "concept": "pramanas",
+      "source": "ai",
+      "question": "Which of these is NOT one of Nyaya's pramanas (means of knowledge)?",
+      "options": [
+        "Pratyaksha (perception)",
+        "Anumana (inference)",
+        "Ahamkara",
+        "Shabda (testimony)"
+      ],
+      "answer": "C",
+      "explanation": "The four pramanas: pratyaksha, anumana, upamana, shabda. Ahamkara is the ego in Samkhya."
+    },
+    {
+      "id": "indian-roots-of-psychology-009",
+      "type": "direct",
+      "concept": "sthitaprajna",
+      "source": "ai",
+      "question": "In the Bhagavad Gita, 'sthitaprajna' describes a person who is:",
+      "options": [
+        "Following the eight limbs of yoga",
+        "Steady in wisdom, unshaken by pleasure and pain",
+        "Driven by rajas",
+        "Free of all duties"
+      ],
+      "answer": "B",
+      "explanation": "An ideal of emotional balance. Nishkama karma = duty without attachment to results."
+    },
+    {
+      "id": "indian-roots-of-psychology-010",
+      "type": "direct",
+      "concept": "west-vs-india",
+      "source": "ai",
+      "question": "The key difference in aim between Western and Indian psychology is:",
+      "options": [
+        "The West aims to transform; India aims to explain",
+        "Both aim only to describe",
+        "India rejects all study of the mind",
+        "The West aims to explain the mind; India aims to transform it"
+      ],
+      "answer": "D",
+      "explanation": "West: third-person experiment. India: first-person practice (yoga, meditation). Now converging."
+    }
+  ]
+}

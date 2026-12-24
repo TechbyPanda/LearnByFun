@@ -1,26 +1,28 @@
 import TopicMap from "../components/TopicMap";
-import { getSubjects } from "../lib/papers";
+import { getTopicFiles } from "../lib/questions";
 
-// Read the papers on every visit, so new ones show up without a restart.
+// Read the files on every visit, so new ones show up without a restart.
 export const dynamic = "force-dynamic";
 
+/** "science-tech" → "Science tech" */
+const subjectName = (id: string) => (id.charAt(0).toUpperCase() + id.slice(1)).replace(/-/g, " ");
+
 export default function Dashboard() {
-  const { subjects, broken } = getSubjects();
-  const topics = subjects.flatMap((subject) => subject.topics);
-  const ready = topics.filter((topic) => topic.href);
-  const questions = ready.reduce((sum, topic) => sum + topic.questions, 0);
+  const files = getTopicFiles().filter((file) => file.questions.length > 0);
+  const subjects = [...new Set(files.map((file) => file.subject))].sort().map((id) => ({
+    id,
+    name: subjectName(id),
+    topics: files
+      .filter((file) => file.subject === id)
+      .map(({ topic, title, questions }) => ({ id: topic, title, questions: questions.length })),
+  }));
 
   return (
     <main>
       <header className="top">
         <h1>UPSC Trainer</h1>
-        <p>
-          {questions.toLocaleString("en-IN")} UPSC-level questions in {ready.length} of {topics.length} topics. Pick a topic to start.
-        </p>
+        <p>{subjects.length ? "Pick a topic to start." : "No questions yet. Add a file in data/questions."}</p>
       </header>
-      {broken.length > 0 && (
-        <p className="notice" role="alert">These quiz papers could not be read and are left out: {broken.join(", ")}</p>
-      )}
       <TopicMap subjects={subjects} />
     </main>
   );

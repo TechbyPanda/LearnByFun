@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "ebbinghaus-and-galton",
+  "title": "Ebbinghaus and Galton",
+  "questions": [
+    {
+      "id": "ebbinghaus-and-galton-001",
+      "type": "direct",
+      "concept": "forgetting-curve-shape",
+      "source": "ai",
+      "question": "What is the shape of Ebbinghaus's forgetting curve?",
+      "options": [
+        "A steady straight-line decline",
+        "Memory rises over time",
+        "A steep drop soon after learning, then it levels off",
+        "No forgetting for a week, then a sudden drop"
+      ],
+      "answer": "C",
+      "explanation": "Hook: a playground slide – steep at the top, flat at the bottom."
+    },
+    {
+      "id": "ebbinghaus-and-galton-002",
+      "type": "direct",
+      "concept": "finding-vs-cure",
+      "source": "ai",
+      "question": "Which statement correctly separates Ebbinghaus's finding from its remedy?",
+      "options": [
+        "The forgetting curve is the finding; spaced practice is the remedy",
+        "Spaced practice is the finding; the curve is the remedy",
+        "The remedy is cramming",
+        "Both are the same thing"
+      ],
+      "answer": "A",
+      "explanation": "Common mistake: describing the revision schedule when asked for the curve."
+    },
+    {
+      "id": "ebbinghaus-and-galton-003",
+      "type": "direct",
+      "concept": "nonsense-syllables",
+      "source": "ai",
+      "question": "Ebbinghaus used nonsense syllables (ZOF, BIK) because:",
+      "options": [
+        "They improved introspection",
+        "Prior meaning would not help him remember them",
+        "Wundt required them",
+        "They were easier to pronounce"
+      ],
+      "answer": "B",
+      "explanation": "He tested himself after different delays."
+    },
+    {
+      "id": "ebbinghaus-and-galton-004",
+      "type": "direct",
+      "concept": "savings",
+      "source": "ai",
+      "question": "The 'savings method' measures memory by:",
+      "options": [
+        "Brain scans",
+        "How many items are recognised",
+        "How much faster something is relearned the second time",
+        "Introspective reports"
+      ],
+      "answer": "C",
+      "explanation": "Relearning is faster than first learning – which is why relearn cards work."
+    },
+    {
+      "id": "ebbinghaus-and-galton-005",
+      "type": "direct",
+      "concept": "differential",
+      "source": "ai",
+      "question": "Galton is regarded as the founder of:",
+      "options": [
+        "Structuralism",
+        "Behaviourism",
+        "Differential psychology – the study of individual differences",
+        "Psychoanalysis"
+      ],
+      "answer": "C",
+      "explanation": "Wundt studied the average mind; Galton studied how minds differ."
+    },
+    {
+      "id": "ebbinghaus-and-galton-006",
+      "type": "direct",
+      "concept": "correlation",
+      "source": "ai",
+      "question": "Which pairing is correct?",
+      "options": [
+        "Ebbinghaus developed correlation",
+        "Pearson developed the concept; Galton the formula",
+        "Binet developed correlation",
+        "Galton developed the concept of correlation; Pearson gave its formula (r)"
+      ],
+      "answer": "D",
+      "explanation": "Galton also gave regression to the mean."
+    },
+    {
+      "id": "ebbinghaus-and-galton-007",
+      "type": "direct",
+      "concept": "first-iq-test",
+      "source": "ai",
+      "question": "The first practical intelligence (IQ-type) test came from:",
+      "options": [
+        "Alfred Binet (1905)",
+        "James McKeen Cattell",
+        "Francis Galton",
+        "Karl Pearson"
+      ],
+      "answer": "A",
+      "explanation": "Galton's sensory tests did not predict intelligence. 'IQ' as a term came from Stern."
+    },
+    {
+      "id": "ebbinghaus-and-galton-008",
+      "type": "direct",
+      "concept": "eugenics",
+      "source": "ai",
+      "question": "Galton coined the term 'eugenics' in:",
+      "options": [
+        "1869",
+        "1883",
+        "1884",
+        "1905"
+      ],
+      "answer": "B",
+      "explanation": "1869 = Hereditary Genius; 1884 = anthropometric lab; 1905 = Binet's test."
+    },
+    {
+      "id": "ebbinghaus-and-galton-009",
+      "type": "direct",
+      "concept": "anthropometric-lab",
+      "source": "ai",
+      "question": "Galton's anthropometric laboratory in London (1884) tested thousands of people on:",
+      "options": [
+        "Introspective reports",
+        "Dream content",
+        "Nonsense syllables",
+        "Reaction time and sensory acuity"
+      ],
+      "answer": "D",
+      "explanation": "It began mental testing and inspired Cattell's 'mental tests' (1890)."
+    },
+    {
+      "id": "ebbinghaus-and-galton-010",
+      "type": "direct",
+      "concept": "twin-studies",
+      "source": "ai",
+      "question": "Galton proposed twin studies in order to:",
+      "options": [
+        "Measure reaction time",
+        "Test Weber's law",
+        "Separate the effects of heredity and environment",
+        "Study the unconscious"
+      ],
+      "answer": "C",
+      "explanation": "Identical twins raised apart share genes but not homes."
+    }
+  ]
+}

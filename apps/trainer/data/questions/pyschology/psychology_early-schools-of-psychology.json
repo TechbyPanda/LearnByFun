@@ -1,0 +1,232 @@
+{
+  "subject": "psychology",
+  "topic": "early-schools-of-psychology",
+  "title": "Early Schools of Psychology",
+  "questions": [
+    {
+      "id": "early-schools-of-psychology-001",
+      "type": "direct",
+      "concept": "functionalism",
+      "source": "ai",
+      "question": "Functionalism asked which question about the mind?",
+      "options": [
+        "What is hidden in the unconscious?",
+        "How is the whole more than its parts?",
+        "What is the mind FOR – how does it help us adapt?",
+        "What is the mind made of?"
+      ],
+      "answer": "C",
+      "explanation": "William James and John Dewey, inspired by Darwin."
+    },
+    {
+      "id": "early-schools-of-psychology-002",
+      "type": "direct",
+      "concept": "stream",
+      "source": "ai",
+      "question": "William James compared consciousness to a river. He called this the:",
+      "options": [
+        "Phi phenomenon",
+        "Stream of consciousness",
+        "Black box",
+        "Stimulus error"
+      ],
+      "answer": "B",
+      "explanation": "You can't understand a river by studying buckets of water – a dig at structuralism."
+    },
+    {
+      "id": "early-schools-of-psychology-003",
+      "type": "direct",
+      "concept": "black-box",
+      "source": "ai",
+      "question": "Behaviourists treated the mind as a 'black box' because:",
+      "options": [
+        "It is too simple to study",
+        "What happens inside cannot be observed or measured",
+        "The mind does not exist",
+        "Freud proved it"
+      ],
+      "answer": "B",
+      "explanation": "Study only what goes in (stimulus) and what comes out (response)."
+    },
+    {
+      "id": "early-schools-of-psychology-004",
+      "type": "direct",
+      "concept": "pavlov-stimulus",
+      "source": "ai",
+      "question": "In Pavlov's experiment, which is the stimulus?",
+      "options": [
+        "The dog's drooling",
+        "The dog's hunger",
+        "The dog's fear",
+        "The bell"
+      ],
+      "answer": "D",
+      "explanation": "Stimulus = the outside thing; drooling = the response. Feelings sit inside the black box."
+    },
+    {
+      "id": "early-schools-of-psychology-005",
+      "type": "direct",
+      "concept": "little-albert",
+      "source": "ai",
+      "question": "The Little Albert experiment (Watson and Rayner, 1920) showed that:",
+      "options": [
+        "Insight learning occurs in chimps",
+        "The whole is more than its parts",
+        "Memory fades in a curve",
+        "Fear can be learnt through conditioning"
+      ],
+      "answer": "D",
+      "explanation": "Also a famous ethics violation."
+    },
+    {
+      "id": "early-schools-of-psychology-006",
+      "type": "direct",
+      "concept": "why-avoid-thought",
+      "source": "ai",
+      "question": "Which was NOT a reason behaviourists avoided studying thought?",
+      "options": [
+        "Thoughts are private and cannot be verified",
+        "Introspection had already failed",
+        "To be accepted as a natural science",
+        "Thoughts could be directly observed in the lab"
+      ],
+      "answer": "D",
+      "explanation": "Also: thoughts seemed unnecessary – Skinner called mental terms 'explanatory fictions'. (UPSC 2025)"
+    },
+    {
+      "id": "early-schools-of-psychology-007",
+      "type": "direct",
+      "concept": "chomsky",
+      "source": "ai",
+      "question": "Chomsky's 1959 criticism of behaviourism was that it could not explain:",
+      "options": [
+        "How children produce new sentences they have never heard",
+        "Animal learning",
+        "Classical conditioning",
+        "Reaction time"
+      ],
+      "answer": "A",
+      "explanation": "This helped start the cognitive revolution."
+    },
+    {
+      "id": "early-schools-of-psychology-008",
+      "type": "direct",
+      "concept": "tolman",
+      "source": "ai",
+      "question": "Tolman's rats forming 'cognitive maps' of a maze without reward showed that:",
+      "options": [
+        "Rats cannot learn mazes",
+        "The black box was not empty – learning involves hidden mental representations",
+        "Introspection works on animals",
+        "Reward is always needed for learning"
+      ],
+      "answer": "B",
+      "explanation": "Evidence from inside behaviourism against pure S-R learning."
+    },
+    {
+      "id": "early-schools-of-psychology-009",
+      "type": "direct",
+      "concept": "phi",
+      "source": "ai",
+      "question": "Wertheimer's phi phenomenon (1912) showed that:",
+      "options": [
+        "Fear can be learnt",
+        "Movement can exist only in the whole pattern – the whole is more than the sum of its parts",
+        "Sensation follows a log law",
+        "Memory fades fast"
+      ],
+      "answer": "B",
+      "explanation": "Two lights flashing in turn are seen as one moving light – like a loading spinner or a film."
+    },
+    {
+      "id": "early-schools-of-psychology-010",
+      "type": "direct",
+      "concept": "gestalt-targets",
+      "source": "ai",
+      "question": "Gestalt psychology mainly attacked which two schools?",
+      "options": [
+        "Structuralism and behaviourism",
+        "Psychoanalysis and behaviourism",
+        "Functionalism and psychoanalysis",
+        "Structuralism and functionalism"
+      ],
+      "answer": "A",
+      "explanation": "Against structuralism: don't chop into elements. Against behaviourism: insight, not just S-R trial and error."
+    },
+    {
+      "id": "early-schools-of-psychology-011",
+      "type": "direct",
+      "concept": "kohler",
+      "source": "ai",
+      "question": "Köhler's chimpanzee Sultan joining two sticks to reach a banana is an example of:",
+      "options": [
+        "Insight learning",
+        "The forgetting curve",
+        "Classical conditioning",
+        "Trial-and-error learning"
+      ],
+      "answer": "A",
+      "explanation": "Learning by suddenly restructuring the whole problem."
+    },
+    {
+      "id": "early-schools-of-psychology-012",
+      "type": "direct",
+      "concept": "behaviourism-target",
+      "source": "ai",
+      "question": "Behaviourism (Watson, 1913) mainly rebelled against:",
+      "options": [
+        "Gestalt psychology",
+        "Functionalism only",
+        "Structuralism and its use of introspection",
+        "Psychoanalysis only"
+      ],
+      "answer": "C",
+      "explanation": "Watson's manifesto attacked consciousness and introspection."
+    },
+    {
+      "id": "early-schools-of-psychology-013",
+      "type": "direct",
+      "concept": "ego",
+      "source": "ai",
+      "question": "In Freud's model, the ego acts as:",
+      "options": [
+        "The unconscious store of memories",
+        "The conscience",
+        "The referee between the id's wants and the superego's conscience",
+        "The source of instinctive drives"
+      ],
+      "answer": "C",
+      "explanation": "Id = 'I want it now'; superego = 'that's wrong'; ego = referee."
+    },
+    {
+      "id": "early-schools-of-psychology-014",
+      "type": "direct",
+      "concept": "free-association",
+      "source": "ai",
+      "question": "The main method of psychoanalysis was:",
+      "options": [
+        "Controlled laboratory experiments",
+        "Psychophysical thresholds",
+        "Free association and dream analysis",
+        "Trained introspection"
+      ],
+      "answer": "C",
+      "explanation": "It grew from treating patients (clinical case studies)."
+    },
+    {
+      "id": "early-schools-of-psychology-015",
+      "type": "direct",
+      "concept": "popper",
+      "source": "ai",
+      "question": "Karl Popper criticised psychoanalysis because it was:",
+      "options": [
+        "Too mathematical",
+        "Unfalsifiable – it could explain any behaviour after the event",
+        "Based only on animals",
+        "Too focused on conscious experience"
+      ],
+      "answer": "B",
+      "explanation": "No observation could ever prove it wrong."
+    }
+  ]
+}

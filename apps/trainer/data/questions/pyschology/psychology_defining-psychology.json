@@ -1,0 +1,157 @@
+{
+  "subject": "psychology",
+  "topic": "defining-psychology",
+  "title": "Defining Psychology",
+  "questions": [
+    {
+      "id": "defining-psychology-001",
+      "type": "direct",
+      "concept": "modern-definition",
+      "source": "ai",
+      "question": "Which is the standard modern definition of psychology?",
+      "options": [
+        "The study of conscious experience through introspection",
+        "The study of the soul",
+        "The study of observable behaviour only",
+        "The scientific study of behaviour and mental processes"
+      ],
+      "answer": "D",
+      "explanation": "Since the 1960s cognitive revolution, psychology studies both behaviour (what can be seen) and mental processes (what goes on inside)."
+    },
+    {
+      "id": "defining-psychology-002",
+      "type": "direct",
+      "concept": "william-james",
+      "source": "ai",
+      "question": "Who defined psychology as 'the science of mental life'?",
+      "options": [
+        "Robert Baron",
+        "Wilhelm Wundt",
+        "William James",
+        "J.B. Watson"
+      ],
+      "answer": "C",
+      "explanation": "William James (1890). Watson (1913) defined it as the study of behaviour only."
+    },
+    {
+      "id": "defining-psychology-003",
+      "type": "direct",
+      "concept": "behaviour",
+      "source": "ai",
+      "question": "Which of these is NOT 'behaviour' in the scientific sense?",
+      "options": [
+        "A rise in heart rate recorded on a monitor",
+        "A frown on the face",
+        "Dilation of the pupils",
+        "Silently recalling your first day at school"
+      ],
+      "answer": "D",
+      "explanation": "Behaviour is anything that can be observed or measured, including recordable bodily responses. Silent recall is a mental process: it can only be inferred."
+    },
+    {
+      "id": "defining-psychology-004",
+      "type": "direct",
+      "concept": "psyche-logos",
+      "source": "ai",
+      "question": "The word 'psychology' comes from psyche + logos. What did it originally mean?",
+      "options": [
+        "Study of the brain",
+        "Study of behaviour",
+        "Study of the soul",
+        "Study of the mind's illnesses"
+      ],
+      "answer": "C",
+      "explanation": "Psyche = soul/breath, logos = study. The Greeks studied the soul, which can't be seen or measured."
+    },
+    {
+      "id": "defining-psychology-005",
+      "type": "direct",
+      "concept": "history-sequence",
+      "source": "ai",
+      "question": "Which sequence correctly shows how psychology's subject matter changed?",
+      "options": [
+        "Mind → soul → behaviour → consciousness → mental processes",
+        "Soul → consciousness → mind → behaviour → mental processes",
+        "Consciousness → soul → mind → behaviour → behaviour + mental processes",
+        "Soul → mind → consciousness → behaviour → behaviour + mental processes"
+      ],
+      "answer": "D",
+      "explanation": "Hook: S – M – C – B – B+M. 'First psychology lost its soul, then its mind, then consciousness…'"
+    },
+    {
+      "id": "defining-psychology-006",
+      "type": "direct",
+      "concept": "watson-1913",
+      "source": "ai",
+      "question": "In which year did J.B. Watson launch behaviourism with his 'behaviourist manifesto'?",
+      "options": [
+        "1879",
+        "1960",
+        "1890",
+        "1913"
+      ],
+      "answer": "D",
+      "explanation": "1913. 1879 = Wundt's lab; 1890 = James's Principles of Psychology; 1960s = cognitive revolution."
+    },
+    {
+      "id": "defining-psychology-007",
+      "type": "direct",
+      "concept": "why-consciousness-dropped",
+      "source": "ai",
+      "question": "Why was 'consciousness studied through introspection' dropped as psychology's main approach?",
+      "options": [
+        "It studied only animals",
+        "It had no laboratory",
+        "Nobody could check whose inner report was right",
+        "It ignored the soul"
+      ],
+      "answer": "C",
+      "explanation": "The 4 'can'ts': soul – can't see; mind – can't test; consciousness – can't CHECK; behaviour only – can't explain thinking."
+    },
+    {
+      "id": "defining-psychology-008",
+      "type": "direct",
+      "concept": "why-behaviourism-dropped",
+      "source": "ai",
+      "question": "Why was the 'behaviour only' definition finally replaced?",
+      "options": [
+        "It was not objective",
+        "It relied too much on introspection",
+        "It could not explain thinking, e.g. how a child produces sentences never heard before",
+        "It could not be tested in laboratories"
+      ],
+      "answer": "C",
+      "explanation": "Behaviourism was objective and testable, but ignored mental processes (Chomsky's criticism)."
+    },
+    {
+      "id": "defining-psychology-009",
+      "type": "direct",
+      "concept": "morgan-king",
+      "source": "ai",
+      "question": "Which definition explicitly includes 'the application of this science to human problems'?",
+      "options": [
+        "Morgan and King",
+        "Robert Baron",
+        "NCERT",
+        "William James"
+      ],
+      "answer": "A",
+      "explanation": "Morgan and King: the science of human and animal behaviour, including its application to human problems. Use it for application questions."
+    },
+    {
+      "id": "defining-psychology-010",
+      "type": "direct",
+      "concept": "mental-processes-inferred",
+      "source": "ai",
+      "question": "How do psychologists study mental processes such as remembering?",
+      "options": [
+        "Only by brain surgery",
+        "They cannot study them at all",
+        "By inferring them from what people say and do",
+        "By directly observing them"
+      ],
+      "answer": "C",
+      "explanation": "Mental processes are private, so they're inferred from behaviour: like judging a car's engine from how the car runs."
+    }
+  ]
+}
