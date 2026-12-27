@@ -1,18 +1,21 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
+import { useProgress } from "../hooks/useProgress";
+import { topicProgress } from "../lib/progress";
+import TopicList from "./TopicList";
 
 export interface Subject {
   id: string;
   name: string;
-  topics: { id: string; title: string; questions: number }[];
+  topics: { id: string; title: string; questionIds: string[] }[];
 }
 
 /** Title search over every subject, then a sidebar of subjects with the picked one's topics beside it. */
 export default function TopicMap({ subjects }: { subjects: Subject[] }) {
   const [picked, setPicked] = useState(subjects[0]?.id);
   const [search, setSearch] = useState("");
+  const saved = useProgress();
   const shown = subjects.find((subject) => subject.id === picked) ?? subjects[0];
   if (!shown) return null;
 
@@ -49,7 +52,7 @@ export default function TopicMap({ subjects }: { subjects: Subject[] }) {
               <button key={id} type="button" className="subject" aria-pressed={!searching && id === shown.id} onClick={() => pick(id)}>
                 <strong>{name}</strong>
                 <span>
-                  {topics.length} {topics.length === 1 ? "topic" : "topics"}, {topics.reduce((sum, topic) => sum + topic.questions, 0)} questions
+                  {topics.length} {topics.length === 1 ? "topic" : "topics"}, {topics.reduce((sum, topic) => sum + topic.questionIds.length, 0)} questions
                 </span>
               </button>
             ))}
@@ -59,22 +62,18 @@ export default function TopicMap({ subjects }: { subjects: Subject[] }) {
         <section className="sheet" aria-label={searching ? "Search results" : shown.name}>
           <h2 aria-live="polite">{heading}</h2>
           {topics.length === 0 && <p className="no-results">No topic title matches “{search.trim()}”.</p>}
-          <ul className="topics">
-            {topics.map(({ id, title, questions, subject }) => (
-              <li key={`${subject.id}/${id}`}>
-                <span className="topic-name">
-                  <strong>{title}</strong>
-                  <small>
-                    {searching && `${subject.name}, `}
-                    {questions} questions
-                  </small>
-                </span>
-                <Link href={`/practice/${subject.id}/${id}`} className="open" aria-label={`Practise ${title}`}>
-                  Practise
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {saved && (
+            <TopicList
+              showSubject={searching}
+              topics={topics.map(({ id, title, subject, questionIds }) => ({
+                id,
+                title,
+                subject,
+                questions: questionIds.length,
+                progress: topicProgress(questionIds, saved.progress, saved.today),
+              }))}
+            />
+          )}
         </section>
       </div>
     </>
