@@ -1,0 +1,1507 @@
+{
+  "subject": "polity",
+  "topic": "constitution-articles",
+  "title": "100 Important Articles of the Constitution",
+  "questions": [
+    {
+      "id": "constitution-articles-001",
+      "type": "statements",
+      "concept": "article-1-union-of-states",
+      "source": "ai",
+      "question": "With reference to Article 1 of the Constitution of India, consider the following statements:\n1. It describes India, that is Bharat, as a Union of States.\n2. The territory of India includes the States, the Union territories and such other territories as may be acquired.\n3. Union territories are inside the territory of India but are not members of the Union of States.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 1 calls India a 'Union of States', and only the States are members of that Union. The 'territory of India' is wider: States, Union territories and any acquired territory. So a Union territory is inside the territory of India but is not a member of the federal Union."
+    },
+    {
+      "id": "constitution-articles-002",
+      "type": "order",
+      "concept": "article-3-altering-state-name",
+      "source": "ai",
+      "question": "The name of a State was changed from Kerala to Keralam in 2026. Arrange the following steps under Article 3 in the correct order:\n1. Parliament passes the Bill by a simple majority\n2. The President refers the Bill to the State Legislature for its views\n3. The Bill is introduced in Parliament on the President's recommendation\n4. The period given to the State Legislature to express its views expires\nSelect the correct order using the code given below:",
+      "options": [
+        "1-4-3-2",
+        "2-4-3-1",
+        "3-4-2-1",
+        "4-2-3-1"
+      ],
+      "answer": "B",
+      "explanation": "Under Article 3 the Bill needs the President's recommendation and must first be referred to the affected State Legislature. Once the period for its views is over, the Bill can be introduced. Parliament is not bound by those views, and a simple majority is enough. In news: Keralam became the official name on 25 August 2026."
+    },
+    {
+      "id": "constitution-articles-003",
+      "type": "direct",
+      "concept": "article-11-citizenship-law",
+      "source": "ai",
+      "question": "The Citizenship (Amendment) Act, 2019 changed the rules for acquiring Indian citizenship. Which Article gives Parliament the power to make any provision on the acquisition and termination of citizenship?",
+      "options": [
+        "Article 9",
+        "Article 10",
+        "Article 5",
+        "Article 11"
+      ],
+      "answer": "D",
+      "explanation": "Article 11 gives Parliament full power over citizenship, and the Citizenship Act, 1955 rests on it. Article 5 deals with citizenship at the commencement of the Constitution, Article 9 with people who voluntarily acquire foreign citizenship, and Article 10 with continuance of citizenship rights."
+    },
+    {
+      "id": "constitution-articles-004",
+      "type": "statements",
+      "concept": "article-12-definition-of-state",
+      "source": "ai",
+      "question": "With reference to the definition of 'the State' in Article 12, consider the following statements:\n1. It includes the Government and Parliament of India and the Government and Legislature of each State.\n2. It includes local authorities such as municipalities and panchayats.\n3. A body can be 'the State' only if it is created by a statute.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 12 covers governments, legislatures, local authorities and 'other authorities'. A body need not be created by statute: courts look at whether the government has deep financial, functional and administrative control (Ajay Hasia, Pradeep Kumar Biswas). In news: in 2026 the Supreme Court held the Air Force Group Insurance Society to be 'State'."
+    },
+    {
+      "id": "constitution-articles-005",
+      "type": "how-many",
+      "concept": "article-13-laws-inconsistent-with-fr",
+      "source": "ai",
+      "question": "Which of the following can count as 'law' under Article 13(3) and be tested against the Fundamental Rights?\n1. An Ordinance\n2. A notification issued by a government department\n3. A custom having the force of law\nHow many of the above apply?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "C",
+      "explanation": "Article 13(3) defines 'law' widely: Ordinances, orders, bye-laws, rules, regulations, notifications, and customs or usages having the force of law. All three are covered. By contrast, Article 13(4) keeps constitutional amendments made under Article 368 outside Article 13."
+    },
+    {
+      "id": "constitution-articles-006",
+      "type": "assertion",
+      "concept": "article-14-equality-before-law",
+      "source": "ai",
+      "question": "Consider the following statements about Article 14:\nStatement-I: Article 14 permits the State to treat different classes of persons differently in law.\nStatement-II: Article 14 forbids class legislation but allows reasonable classification based on an intelligible differentia that has a rational link with the object of the law.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Equality means like should be treated alike, not that everyone must get identical treatment. That is why reasonable classification is allowed, so Statement-II explains Statement-I. Article 14 protects 'any person', including foreigners. A law or action that is manifestly arbitrary can also violate it."
+    },
+    {
+      "id": "constitution-articles-007",
+      "type": "statements",
+      "concept": "article-15-non-discrimination",
+      "source": "ai",
+      "question": "With reference to Article 15, consider the following statements:\n1. It protects every person in India, whether a citizen or a foreigner.\n2. It allows special provisions for women and children.\n3. Reservation for economically weaker sections under it can extend to private unaided institutions, other than minority institutions.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 15 protects citizens only. Clause (3) allows special provisions for women and children. Clause (6), added by the 103rd Amendment (2019), allows up to 10% reservation for economically weaker sections in admissions, including private unaided institutions but not minority institutions covered by Article 30(1)."
+    },
+    {
+      "id": "constitution-articles-008",
+      "type": "pairs",
+      "concept": "article-16-reservation-in-public-jobs",
+      "source": "ai",
+      "question": "Consider the following pairs on Article 16:\n1. Article 16(4) : Reservation of posts for backward classes not adequately represented\n2. Article 16(4A) : Reservation in promotion for Scheduled Castes and Scheduled Tribes\n3. Article 16(4B) : Reservation for economically weaker sections\n4. Article 16(3) : Residence requirement for certain posts, prescribed by a State Legislature\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "answer": "B",
+      "explanation": "Article 16: Clauses (4) and (4A) are correctly matched. Clause (4B) is about carrying forward unfilled reserved vacancies; reservation for economically weaker sections is clause (6). A residence requirement under clause (3) can be prescribed only by Parliament, not by a State Legislature."
+    },
+    {
+      "id": "constitution-articles-009",
+      "type": "statements",
+      "concept": "article-17-untouchability",
+      "source": "ai",
+      "question": "With reference to Article 17, consider the following statements:\n1. It abolishes untouchability and forbids its practice in any form.\n2. The term 'untouchability' is defined in the Constitution itself.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Article 17 abolishes untouchability, forbids its practice and makes enforcing any disability from it a punishable offence. Neither the Constitution nor the Protection of Civil Rights Act, 1955 defines the word. The right is also available against private individuals, not just the State."
+    },
+    {
+      "id": "constitution-articles-010",
+      "type": "statements",
+      "concept": "article-18-abolition-of-titles",
+      "source": "ai",
+      "question": "With reference to Article 18, consider the following statements:\n1. The State may confer military and academic distinctions.\n2. A citizen of India may accept a title from a foreign State with the consent of the President.\n3. The Supreme Court has held that the Bharat Ratna and Padma awards are not 'titles' under this Article.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 18: A citizen cannot accept any foreign title at all. The President's consent matters only for a non-citizen who holds an office of profit or trust under the State. In Balaji Raghavan (1996) the Supreme Court upheld the national awards but said they must not be used as prefixes or suffixes to a name."
+    },
+    {
+      "id": "constitution-articles-011",
+      "type": "direct",
+      "concept": "article-19-freedom-of-movement",
+      "source": "ai",
+      "question": "In June 2026 the Supreme Court recognised a right to walk, with a duty on authorities to provide footpaths. Which freedom did it chiefly link this to, along with Article 21?",
+      "options": [
+        "Freedom to assemble peaceably and without arms, Article 19(1)(b)",
+        "Freedom to move freely throughout the territory of India, Article 19(1)(d)",
+        "Freedom of speech and expression, Article 19(1)(a)",
+        "Freedom to reside and settle in any part of India, Article 19(1)(e)"
+      ],
+      "answer": "B",
+      "explanation": "Movement is Article 19(1)(d). The six freedoms are speech (a), assembly (b), association (c), movement (d), residence (e) and profession (g). Clause (f), on property, was removed by the 44th Amendment. All six belong to citizens only and are subject to reasonable restrictions."
+    },
+    {
+      "id": "constitution-articles-012",
+      "type": "how-many",
+      "concept": "article-20-protection-in-conviction",
+      "source": "ai",
+      "question": "Which of the following protections are given by Article 20?\n1. No conviction except for violation of a law in force when the act was done\n2. No prosecution and punishment for the same offence more than once\n3. No detention beyond 24 hours without a magistrate's authority\nHow many of the above apply?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "Article 20 gives three protections: no retrospective criminal punishment, no double jeopardy and no compelled self-incrimination. The 24-hour rule is in Article 22(2). Article 20 cannot be suspended even during a National Emergency (Article 359, after the 44th Amendment)."
+    },
+    {
+      "id": "constitution-articles-013",
+      "type": "statements",
+      "concept": "article-21-life-and-personal-liberty",
+      "source": "ai",
+      "question": "With reference to Article 21, consider the following statements:\n1. It is available to citizens as well as foreigners.\n2. The words used in the Article are 'due process of law'.\n3. The Supreme Court has read into it a right to die with dignity, which can cover passive euthanasia subject to safeguards.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 21: The text says 'procedure established by law'; after Maneka Gandhi (1978) that procedure must also be fair, just and reasonable. Common Cause (2018) recognised passive euthanasia under safeguards. In news: in Harish Rana (March 2026) the Supreme Court actually applied it for a man in a permanent vegetative state."
+    },
+    {
+      "id": "constitution-articles-014",
+      "type": "statements",
+      "concept": "article-21a-right-to-education",
+      "source": "ai",
+      "question": "With reference to Article 21A, consider the following statements:\n1. It was part of the original Constitution of 1950.\n2. It covers all children from birth up to the age of 14 years.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "D",
+      "explanation": "Article 21A covers children aged 6 to 14 years. Early childhood care below six is a Directive Principle under Article 45. The same 86th Amendment (2002) inserted Article 21A, reworded Article 45 and added the parents' duty in Article 51A(k)."
+    },
+    {
+      "id": "constitution-articles-015",
+      "type": "statements",
+      "concept": "article-22-arrest-and-detention",
+      "source": "ai",
+      "question": "With reference to Article 22, consider the following statements:\n1. An arrested person must be told the grounds of arrest as soon as may be.\n2. A person arrested under a preventive detention law must be produced before a magistrate within 24 hours.\n3. Detention under a preventive detention law beyond three months generally needs the opinion of an Advisory Board.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 22: The 24-hour rule and the right to a lawyer in clauses (1) and (2) do not apply to enemy aliens or to those held under preventive detention. Such detention beyond three months generally needs an Advisory Board's opinion. In Mihir Rajesh Shah (2025) the Supreme Court said grounds of arrest must be given in writing in a language the person understands."
+    },
+    {
+      "id": "constitution-articles-016",
+      "type": "assertion",
+      "concept": "article-23-forced-labour",
+      "source": "ai",
+      "question": "Consider the following statements about Article 23:\nStatement-I: The State can impose compulsory service on citizens for public purposes.\nStatement-II: Article 23 prohibits traffic in human beings, begar and other similar forms of forced labour only when practised by the State.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Statement-I is correct: Article 23(2) allows compulsory public service, without discrimination on grounds only of religion, race, caste or class. Statement-II is wrong because Article 23 also binds private persons. In PUDR (1982) the Supreme Court treated work paid below the minimum wage as forced labour."
+    },
+    {
+      "id": "constitution-articles-017",
+      "type": "statements",
+      "concept": "article-24-child-labour",
+      "source": "ai",
+      "question": "With reference to Article 24, consider the following statements:\n1. It bars employment of children below 14 years in factories, mines and other hazardous employment.\n2. It expressly bars employment of adolescents aged 14 to 18 years in hazardous work.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Article 24 stops at 14 years. The bar on adolescents aged 14 to 18 in hazardous occupations comes from an ordinary law, the Child and Adolescent Labour (Prohibition and Regulation) Act, as amended in 2016. Do not mix up what the Constitution says with what the statute adds."
+    },
+    {
+      "id": "constitution-articles-018",
+      "type": "statements",
+      "concept": "article-25-freedom-of-religion",
+      "source": "ai",
+      "question": "With reference to Article 25, consider the following statements:\n1. It is available to all persons and not only to citizens.\n2. It is subject to public order, morality, health and the other provisions of Part III.\n3. It prevents the State from regulating any economic activity associated with religious practice.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 25(2) expressly lets the State regulate economic, financial, political or other secular activity linked to religion, and make laws for social reform. In news: a nine-judge bench heard the Sabarimala reference on Articles 25 and 26 and reserved its judgment on 14 May 2026."
+    },
+    {
+      "id": "constitution-articles-019",
+      "type": "direct",
+      "concept": "article-26-religious-denominations",
+      "source": "ai",
+      "question": "Article 25 is subject to public order, morality, health and 'the other provisions of this Part'. Article 26, which gives religious denominations the right to manage their own affairs in matters of religion, is by its text subject to:",
+      "options": [
+        "public order and morality only",
+        "public order, morality and health only",
+        "reasonable restrictions in the interests of the general public",
+        "public order, morality, health and the other provisions of Part III"
+      ],
+      "answer": "B",
+      "explanation": "Article 26 opens with 'Subject to public order, morality and health' and leaves out 'the other provisions of this Part'. How denominational rights under Article 26 relate to other Fundamental Rights is one of the questions in the Sabarimala reference. Article 26 protects groups, while Article 25 protects individuals."
+    },
+    {
+      "id": "constitution-articles-020",
+      "type": "assertion",
+      "concept": "article-29-protection-of-culture",
+      "source": "ai",
+      "question": "Consider the following statements about Article 29:\nStatement-I: The right to conserve a distinct language, script or culture under Article 29(1) is available even to a section of the majority community.\nStatement-II: Article 29(1) uses the words 'any section of the citizens', although the heading of the Article mentions minorities.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "The text of Article 29(1) covers 'any section of the citizens' with a distinct language, script or culture, so it is not limited to minorities. Statement-II is the reason for Statement-I. Compare Article 30, where the text itself is limited to religious and linguistic minorities."
+    },
+    {
+      "id": "constitution-articles-021",
+      "type": "statements",
+      "concept": "article-30-minority-institutions",
+      "source": "ai",
+      "question": "With reference to Article 30, consider the following statements:\n1. It covers minorities based on religion as well as language.\n2. An institution necessarily loses its minority character if it is incorporated by a statute.\n3. The State cannot discriminate in granting aid on the ground that an institution is under minority management.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "In the Aligarh Muslim University case (2024) a seven-judge bench overruled Azeez Basha on this point: being created by a statute does not by itself end minority character, and courts must see who founded the institution. Article 30(2) bars discrimination in aid. 'Minority' is not defined in the Constitution."
+    },
+    {
+      "id": "constitution-articles-022",
+      "type": "statements",
+      "concept": "article-32-constitutional-remedies",
+      "source": "ai",
+      "question": "With reference to Article 32, consider the following statements:\n1. The right to move the Supreme Court under it is itself a Fundamental Right.\n2. Under it the Supreme Court can issue writs to enforce any legal right, including ordinary statutory rights.\n3. Parliament may by law empower any other court to issue such writs within its local limits.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 32 works only for the enforcement of Fundamental Rights. High Courts under Article 226 have wider scope because they can also act 'for any other purpose'. Article 32(3) lets Parliament empower other courts. Dr Ambedkar called Article 32 the heart and soul of the Constitution."
+    },
+    {
+      "id": "constitution-articles-023",
+      "type": "direct",
+      "concept": "article-39-material-resources",
+      "source": "ai",
+      "question": "In Property Owners Association (2024), a nine-judge bench held that not every privately owned resource is a 'material resource of the community'. Which provision was it interpreting?",
+      "options": [
+        "Article 39(c)",
+        "Article 300A",
+        "Article 38(2)",
+        "Article 39(b)"
+      ],
+      "answer": "D",
+      "explanation": "Article 39(b) asks the State to distribute ownership and control of the material resources of the community to serve the common good. The bench said some private resources may qualify, depending on their nature and impact, but not all. Article 39(c) deals with concentration of wealth, and Article 39(d) with equal pay for equal work."
+    },
+    {
+      "id": "constitution-articles-024",
+      "type": "statements",
+      "concept": "article-39a-free-legal-aid",
+      "source": "ai",
+      "question": "With reference to Article 39A, consider the following statements:\n1. It was added by the 42nd Constitutional Amendment.\n2. The Legal Services Authorities Act, 1987 gives effect to it.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "Article 39A, on equal justice and free legal aid, was added in 1976 by the 42nd Amendment. The 1987 Act set up NALSA and the State and district authorities, and gave Lok Adalats statutory status. The 42nd Amendment also added Articles 43A and 48A and reworded Article 39(f)."
+    },
+    {
+      "id": "constitution-articles-025",
+      "type": "direct",
+      "concept": "article-40-village-panchayats",
+      "source": "ai",
+      "question": "Which one of the following is a Gandhian Directive Principle that asks the State to organise village panchayats as units of self-government?",
+      "options": [
+        "Article 47",
+        "Article 40",
+        "Article 243B",
+        "Article 43B"
+      ],
+      "answer": "B",
+      "explanation": "Article 40 is the Directive Principle. Article 243B, in Part IX, is the binding provision added by the 73rd Amendment that actually constitutes Panchayats, so it is not a Directive Principle. Article 43B promotes co-operative societies, and Article 47 deals with nutrition, public health and prohibition."
+    },
+    {
+      "id": "constitution-articles-026",
+      "type": "statements",
+      "concept": "article-44-uniform-civil-code",
+      "source": "ai",
+      "question": "With reference to Article 44, consider the following statements:\n1. It directs the State to endeavour to secure a uniform civil code throughout the territory of India.\n2. A citizen can approach a court to compel the State to enact such a code under this Article.\n3. Marriage, divorce and succession are in the Concurrent List, so both Parliament and State Legislatures can make laws on them.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 44 is a Directive Principle, and Article 37 says Directive Principles are not enforceable by any court. Personal law subjects are in Entry 5 of the Concurrent List, which is how a State such as Uttarakhand could bring in its own code, in force from January 2025."
+    },
+    {
+      "id": "constitution-articles-027",
+      "type": "pairs",
+      "concept": "article-48a-environment-provisions",
+      "source": "ai",
+      "question": "Consider the following pairs:\n1. Article 48A : State to protect and improve the environment and safeguard forests and wild life\n2. Article 51A(g) : Citizen's duty to protect the natural environment and have compassion for living creatures\n3. Article 48 : Protection of monuments of national importance\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "All three pairs",
+        "None of the pairs"
+      ],
+      "answer": "B",
+      "explanation": "Article 48A is the State's directive and Article 51A(g) is the citizen's duty; the 42nd Amendment added both. Article 48 is about organising agriculture and animal husbandry, including prohibiting cow slaughter. Monuments of national importance are covered by Article 49."
+    },
+    {
+      "id": "constitution-articles-028",
+      "type": "direct",
+      "concept": "article-50-separation-of-judiciary",
+      "source": "ai",
+      "question": "Which Article directs the State to take steps to separate the judiciary from the executive in the public services of the State?",
+      "options": [
+        "Article 50",
+        "Article 49",
+        "Article 36",
+        "Article 51"
+      ],
+      "answer": "A",
+      "explanation": "Article 50 is the only place where the Constitution expressly directs such a separation, and it is a Directive Principle. This links with the topic of separation of powers: India follows functional overlap with checks and balances, not strict separation. Article 51 is about international peace, and Article 36 defines 'the State' for Part IV."
+    },
+    {
+      "id": "constitution-articles-029",
+      "type": "how-many",
+      "concept": "article-51a-fundamental-duties",
+      "source": "ai",
+      "question": "Which of the following are Fundamental Duties under Article 51A?\n1. To develop the scientific temper, humanism and the spirit of inquiry and reform\n2. To vote in public elections\n3. To pay taxes honestly\nHow many of the above apply?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "A",
+      "explanation": "Article 51A: Only the first is a Fundamental Duty, under clause (h). The Swaran Singh Committee had suggested a duty to pay taxes, but it was not accepted. Voting is not a duty under the Constitution either. There are 11 duties: ten from the 42nd Amendment and the eleventh from the 86th. They apply to citizens only."
+    },
+    {
+      "id": "constitution-articles-030",
+      "type": "statements",
+      "concept": "article-54-presidents-electoral-college",
+      "source": "ai",
+      "question": "As the Constitution stands after the 107th Amendment (2026), who among the following can vote in the election of the President of India?\n1. Elected members of the Legislative Assembly of the Union territory of Jammu and Kashmir\n2. Members nominated to the Rajya Sabha\n3. Elected members of State Legislative Councils\nSelect the correct answer using the code given below:",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Article 54 includes only elected MPs and elected MLAs. Nominated members and members of Legislative Councils have no vote. Delhi and Puducherry MLAs were already included, and the 107th Amendment added Jammu and Kashmir. Older books list only Delhi and Puducherry, so update your notes."
+    },
+    {
+      "id": "constitution-articles-031",
+      "type": "statements",
+      "concept": "article-55-value-of-votes",
+      "source": "ai",
+      "question": "With reference to the manner of electing the President under Article 55, consider the following statements:\n1. The election uses proportional representation by means of the single transferable vote, with a secret ballot.\n2. The population used to work out the value of an MLA's vote is that of the 1971 Census.\n3. Every MLA in the country has the same vote value.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 55: An MLA's vote value depends on the State's population and the number of elected MLAs, so it differs from State to State. All MPs, however, have the same value. The 107th Amendment (2026) continues the use of 1971 Census population for this purpose until the year 2051."
+    },
+    {
+      "id": "constitution-articles-032",
+      "type": "order",
+      "concept": "article-61-impeachment-of-president",
+      "source": "ai",
+      "question": "Arrange the following steps in the impeachment of the President under Article 61 in the correct order:\n1. The other House investigates the charge\n2. At least one-fourth of the members of a House sign a notice, given 14 days in advance\n3. The second House passes a resolution by two-thirds of its total membership, removing the President\n4. The first House passes the charge by two-thirds of its total membership\nSelect the correct order using the code given below:",
+      "options": [
+        "1-4-2-3",
+        "2-3-1-4",
+        "2-4-1-3",
+        "2-4-3-1"
+      ],
+      "answer": "C",
+      "explanation": "Article 61: notice signed by one-fourth of the members, passage by two-thirds of the total membership, investigation by the other House, then the same majority there. The only ground is violation of the Constitution. Nominated MPs take part in this process even though they do not vote in the President's election."
+    },
+    {
+      "id": "constitution-articles-033",
+      "type": "statements",
+      "concept": "article-72-pardoning-power-president",
+      "source": "ai",
+      "question": "With reference to the pardoning power of the President under Article 72, consider the following statements:\n1. It covers sentences passed by a Court Martial.\n2. It covers all cases in which the sentence is a sentence of death.\n3. The President exercises it entirely at personal discretion.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 2 only"
+      ],
+      "answer": "D",
+      "explanation": "The President acts on the advice of the Council of Ministers here too (Maru Ram, Kehar Singh). Court Martial cases are covered by Article 72 but not by the Governor's power under Article 161. Courts can review the decision only on limited grounds, such as mala fides or irrelevant considerations."
+    },
+    {
+      "id": "constitution-articles-034",
+      "type": "statements",
+      "concept": "article-74-aid-and-advice",
+      "source": "ai",
+      "question": "With reference to Article 74, consider the following statements:\n1. The President may ask the Council of Ministers to reconsider its advice once, but must act on the advice given after that.\n2. A court cannot inquire into what advice was tendered by Ministers to the President.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "The 42nd Amendment made ministerial advice binding, and the 44th Amendment added the power to send it back for reconsideration. Article 74(2) bars courts from asking what advice was given. In S. R. Bommai, however, the Supreme Court said it can examine the material on which that advice was based."
+    },
+    {
+      "id": "constitution-articles-035",
+      "type": "statements",
+      "concept": "article-75-union-ministers",
+      "source": "ai",
+      "question": "The Constitution (130th Amendment) Bill, 2025 proposes to amend Article 75, among others. With reference to Article 75 as it stands now, consider the following statements:\n1. The Council of Ministers is collectively responsible to both Houses of Parliament.\n2. The total number of Ministers, including the Prime Minister, cannot exceed 15% of the total membership of the Lok Sabha.\n3. A Minister who is not a member of either House for six consecutive months ceases to be a Minister.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 75: Collective responsibility is to the Lok Sabha alone. The 15% cap came from the 91st Amendment (2003). In news: the 130th Amendment Bill would remove a Prime Minister, Chief Minister or Minister held in custody for 30 consecutive days on serious charges. It is with a Joint Parliamentary Committee and is not yet law."
+    },
+    {
+      "id": "constitution-articles-036",
+      "type": "statements",
+      "concept": "article-76-attorney-general",
+      "source": "ai",
+      "question": "With reference to the Attorney-General for India under Article 76, consider the following statements:\n1. The Attorney-General must be qualified to be appointed a Judge of the Supreme Court.\n2. The Attorney-General holds office during the pleasure of the President.\n3. The Attorney-General has the right of audience in all courts in the territory of India.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 76: The Constitution fixes no term for the Attorney-General. Under Article 88 the Attorney-General can also speak and take part in both Houses of Parliament, but cannot vote. The Advocate-General of a State is the matching office under Article 165."
+    },
+    {
+      "id": "constitution-articles-037",
+      "type": "statements",
+      "concept": "article-80-rajya-sabha-composition",
+      "source": "ai",
+      "question": "With reference to the Rajya Sabha under Article 80, consider the following statements:\n1. Its maximum strength is 250, of whom 12 are nominated by the President.\n2. Sports is one of the fields expressly listed for nomination.\n3. Representatives of the States are elected by the elected members of the State Legislative Assemblies.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 80(3) lists literature, science, art and social service. Sports is not named. The limit is 238 representatives plus 12 nominated members. The seat allocation among States and Union territories is in the Fourth Schedule. The 107th Amendment (2026) raised the Lok Sabha limit but did not touch Article 80."
+    },
+    {
+      "id": "constitution-articles-038",
+      "type": "direct",
+      "concept": "article-81-lok-sabha-strength",
+      "source": "ai",
+      "question": "After the Constitution (One Hundred and Seventh Amendment) Act, 2026, what is the maximum number of members of the Lok Sabha that Article 81 allows?",
+      "options": [
+        "850: up to 815 from the States and 35 from the Union territories",
+        "815: up to 780 from the States and 35 from the Union territories",
+        "550: up to 530 from the States and 20 from the Union territories",
+        "850: up to 820 from the States and 30 from the Union territories"
+      ],
+      "answer": "A",
+      "explanation": "Article 81: The 107th Amendment, in force from 12 December 2026, raised the limit from 550 (530 + 20) to 850 (815 + 35). This is a maximum. The actual number of seats will change only after a fresh delimitation, and until 2051 the States' shares are protected on the basis of the 1971 Census."
+    },
+    {
+      "id": "constitution-articles-039",
+      "type": "statements",
+      "concept": "article-82-delimitation",
+      "source": "ai",
+      "question": "With reference to Article 82 as amended in 2026, consider the following statements:\n1. It deals with readjustment of Lok Sabha seats and constituencies after each census.\n2. A readjustment takes effect at once and changes the membership of the existing Lok Sabha.\n3. After the readjustment linked to Article 334A, further readjustment is not required until the year 2051.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Readjustment never affects the sitting House; it applies only after that House is dissolved. The 107th Amendment moved the freeze to 2051. Do not confuse Article 82 with the proposed Article 82A, which is part of the pending 129th Amendment Bill on simultaneous elections."
+    },
+    {
+      "id": "constitution-articles-040",
+      "type": "statements",
+      "concept": "article-85-sessions-of-parliament",
+      "source": "ai",
+      "question": "With reference to Article 85, consider the following statements:\n1. The gap between two sessions of a House cannot exceed six months.\n2. The Constitution requires Parliament to hold three sessions every year.\n3. The President can prorogue either House but can dissolve only the Lok Sabha.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "The Budget, Monsoon and Winter sessions are a matter of convention, not a constitutional rule. Article 85 only says six months shall not intervene between the last sitting of one session and the first sitting of the next. The Rajya Sabha is a permanent House and is never dissolved."
+    },
+    {
+      "id": "constitution-articles-041",
+      "type": "pairs",
+      "concept": "article-102-disqualification-of-mps",
+      "source": "ai",
+      "question": "Consider the following pairs of a ground of disqualification and where it is found:\n1. Holding an office of profit : Article 102(1)(a)\n2. Defection : Tenth Schedule, through Article 102(2)\n3. Conviction with a sentence of two years or more : Representation of the People Act, 1951\n4. Being an undischarged insolvent : Representation of the People Act, 1951\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "answer": "C",
+      "explanation": "Being an undischarged insolvent is in the Constitution itself, under Article 102(1)(c). Under Article 103 the President decides disqualification questions on the opinion of the Election Commission, but defection cases are decided by the Speaker or Chairman. Article 191 is the matching provision for State Legislatures."
+    },
+    {
+      "id": "constitution-articles-042",
+      "type": "assertion",
+      "concept": "article-105-parliamentary-privilege",
+      "source": "ai",
+      "question": "Consider the following statements about Article 105:\nStatement-I: A Member of Parliament who takes a bribe to vote in a particular way in the House can be prosecuted.\nStatement-II: In Sita Soren (2024), the Supreme Court held that bribery is not protected by the privileges in Articles 105 and 194.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Article 105: Sita Soren (2024), a seven-judge decision, overruled P. V. Narasimha Rao (1998). The offence of bribery is complete when the bribe is accepted, so it has no link with the freedom to speak or vote in the House. Article 194 is the matching provision for State Legislatures."
+    },
+    {
+      "id": "constitution-articles-043",
+      "type": "statements",
+      "concept": "article-108-joint-sitting",
+      "source": "ai",
+      "question": "With reference to a joint sitting of the two Houses under Article 108, consider the following statements:\n1. It can be called to resolve a deadlock on a Money Bill.\n2. It can be called to resolve a deadlock on a Constitution Amendment Bill.\n3. A Bill is passed at it by a majority of the total number of members of both Houses present and voting.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "A",
+      "explanation": "Article 108 excludes Money Bills. Article 368 requires each House to pass an amendment separately, so there is no joint sitting for amendments either. The President summons the joint sitting and the Lok Sabha Speaker presides. One trigger is more than six months passing after the other House receives the Bill."
+    },
+    {
+      "id": "constitution-articles-044",
+      "type": "statements",
+      "concept": "article-110-money-bill",
+      "source": "ai",
+      "question": "With reference to Money Bills under Article 110, consider the following statements:\n1. If a question arises whether a Bill is a Money Bill, the decision of the Speaker of the Lok Sabha is final under the Constitution.\n2. A Bill is a Money Bill merely because it provides for the imposition of fines or licence fees.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Article 110(3) makes the Speaker's decision final, though the Supreme Court has said it is not wholly beyond judicial review (Aadhaar case, 2018). Article 110(2) says fines, penalties, licence fees and local taxes do not by themselves make a Bill a Money Bill. The Bill must contain only the matters listed in Article 110(1)."
+    },
+    {
+      "id": "constitution-articles-045",
+      "type": "pairs",
+      "concept": "article-112-budget-articles",
+      "source": "ai",
+      "question": "Consider the following pairs on the budget process:\n1. Article 112 : Annual financial statement\n2. Article 113 : Demands for grants\n3. Article 114 : Vote on account\n4. Article 115 : Supplementary, additional or excess grants\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "answer": "C",
+      "explanation": "Article 114 is on Appropriation Bills; vote on account is in Article 116. The word 'budget' does not appear in Article 112, which speaks of the 'annual financial statement'. It also separates charged expenditure, which is not put to vote, from other expenditure."
+    },
+    {
+      "id": "constitution-articles-046",
+      "type": "statements",
+      "concept": "article-123-ordinance-president",
+      "source": "ai",
+      "question": "With reference to the President's power to issue Ordinances under Article 123, consider the following statements:\n1. An Ordinance can be issued when only one House of Parliament is in session.\n2. An Ordinance ceases to operate six months after Parliament reassembles, unless approved earlier.\n3. An Ordinance cannot make a provision that Parliament itself is not competent to enact.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 123: The bar applies only when both Houses are in session, so an Ordinance is possible if just one is sitting. It lapses six weeks (not six months) after Parliament reassembles, or earlier if both Houses disapprove it. In Krishna Kumar Singh (2017) the Supreme Court called repeated re-promulgation a fraud on the Constitution."
+    },
+    {
+      "id": "constitution-articles-047",
+      "type": "statements",
+      "concept": "article-124-supreme-court-judges",
+      "source": "ai",
+      "question": "With reference to Article 124 and the Supreme Court, consider the following statements:\n1. The number of judges is increased by amending the Constitution.\n2. A judge holds office until the age of 65 years.\n3. A judge can be removed only on the ground of proved misbehaviour or incapacity.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 124: Parliament raises the number by ordinary law. In news: the Supreme Court (Number of Judges) law was amended in 2026 to allow 37 judges besides the Chief Justice, making 38 in all. Removal needs an address passed by each House with a special majority in the same session."
+    },
+    {
+      "id": "constitution-articles-048",
+      "type": "direct",
+      "concept": "article-129-court-of-record",
+      "source": "ai",
+      "question": "The Supreme Court's power to punish for contempt of itself is expressly recognised in the Article that declares it a court of record. Which Article is it?",
+      "options": [
+        "Article 129",
+        "Article 215",
+        "Article 141",
+        "Article 144"
+      ],
+      "answer": "A",
+      "explanation": "Article 129 is for the Supreme Court, and Article 215 is the matching provision for High Courts. A court of record keeps its judgments as evidence and precedent and can punish for its own contempt. Article 144 requires all civil and judicial authorities to act in aid of the Supreme Court."
+    },
+    {
+      "id": "constitution-articles-049",
+      "type": "statements",
+      "concept": "article-131-original-jurisdiction",
+      "source": "ai",
+      "question": "Which of the following disputes fall within the exclusive original jurisdiction of the Supreme Court under Article 131?\n1. A dispute between the Government of India and a State involving a legal right\n2. A dispute between two States involving a legal right\n3. A dispute between a private company and a State government\nSelect the correct answer using the code given below:",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Article 131 covers only disputes between governments: Centre and States, or States among themselves. A private party cannot use it. River water disputes can be kept out by a law made under Article 262. Enforcing Fundamental Rights under Article 32 is also original jurisdiction, but it is not exclusive."
+    },
+    {
+      "id": "constitution-articles-050",
+      "type": "statements",
+      "concept": "article-136-special-leave-petition",
+      "source": "ai",
+      "question": "With reference to special leave to appeal under Article 136, consider the following statements:\n1. It is a discretionary power of the Supreme Court and not a right of the party.\n2. It can be used against the order of a tribunal.\n3. It cannot be used against the order of a court constituted under a law relating to the Armed Forces.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 136 covers any judgment, decree, determination, sentence or order of any court or tribunal in India, but clause (2) excludes courts and tribunals under laws relating to the Armed Forces. 'Discretion' is the key word: the Court may refuse leave."
+    },
+    {
+      "id": "constitution-articles-051",
+      "type": "assertion",
+      "concept": "article-141-binding-precedent",
+      "source": "ai",
+      "question": "Consider the following statements about Article 141:\nStatement-I: The Supreme Court is bound by its own earlier decisions under Article 141 and cannot depart from them.\nStatement-II: Article 141 says the law declared by the Supreme Court shall be binding on all courts within the territory of India.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "D",
+      "explanation": "Statement-II is the text of Article 141. Statement-I is wrong because 'all courts' has been read as courts other than the Supreme Court itself, so a larger bench can overrule an earlier view (Bengal Immunity, 1955). Only the ratio, the reasoning that decides the case, is binding; passing remarks are not."
+    },
+    {
+      "id": "constitution-articles-052",
+      "type": "statements",
+      "concept": "article-142-complete-justice",
+      "source": "ai",
+      "question": "With reference to Article 142, consider the following statements:\n1. It allows the Supreme Court to pass any order necessary for doing complete justice in a matter pending before it.\n2. High Courts have the same power under this Article.\n3. In its 2025 opinion on assent to Bills, the Supreme Court held that Article 142 can be used to deem a Bill as assented to.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Article 142 belongs to the Supreme Court alone. In its November 2025 advisory opinion, the Court said there is no 'deemed assent' and that Article 142 cannot replace the constitutional role of the Governor or President. It has been used, for example, to dissolve marriages that have irretrievably broken down."
+    },
+    {
+      "id": "constitution-articles-053",
+      "type": "statements",
+      "concept": "article-143-advisory-jurisdiction",
+      "source": "ai",
+      "question": "With reference to the President's power to consult the Supreme Court under Article 143, consider the following statements:\n1. Only a question of law, and not one of fact, can be referred.\n2. The opinion given by the Supreme Court is binding on the President.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "D",
+      "explanation": "Article 143 lets the President refer a question of law or fact of public importance. The opinion is advisory. The Court may decline a reference under clause (1), while under clause (2), on pre-Constitution treaties and agreements, it 'shall' report. In news: the 2025 reference on the Governor's and President's assent to Bills was made under Article 143(1)."
+    },
+    {
+      "id": "constitution-articles-054",
+      "type": "statements",
+      "concept": "article-148-cag",
+      "source": "ai",
+      "question": "With reference to the Comptroller and Auditor-General of India under Article 148, consider the following statements:\n1. The CAG can be removed only in the manner and on the grounds applicable to a Supreme Court judge.\n2. After leaving office, the CAG can be appointed to an office under a State government but not under the Union.\n3. The administrative expenses of the CAG's office are charged on the Consolidated Fund of India.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Article 148: After leaving office the CAG is not eligible for further office under either the Union or any State. The President appoints the CAG. Under Article 151, reports on Union accounts go to the President and reports on State accounts go to the Governor."
+    },
+    {
+      "id": "constitution-articles-055",
+      "type": "assertion",
+      "concept": "article-161-pardoning-power-governor",
+      "source": "ai",
+      "question": "Consider the following statements about Article 161:\nStatement-I: A Governor cannot pardon a sentence passed by a Court Martial.\nStatement-II: Article 161 extends only to offences against laws on matters to which the executive power of the State extends.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Military law is a Union subject, so it lies outside the State's executive power and outside Article 161. The Governor also cannot pardon a death sentence, though the Governor may suspend, remit or commute it (Article 72(3)). In Perarivalan (2022) the Supreme Court held the Governor is bound by the State Cabinet's advice on remission."
+    },
+    {
+      "id": "constitution-articles-056",
+      "type": "statements",
+      "concept": "article-163-governors-discretion",
+      "source": "ai",
+      "question": "With reference to Article 163, consider the following statements:\n1. The Constitution expressly recognises that a Governor may have to act in his discretion in some matters.\n2. The Constitution contains a matching provision giving the President express discretionary powers.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Article 163 mentions the Governor's discretion; Article 74 has no such words for the President. This is a favourite comparison. Discretion is still not unlimited: in Nabam Rebia (2016) the Supreme Court held that a Governor cannot use it to summon the Assembly against the advice of the Council of Ministers."
+    },
+    {
+      "id": "constitution-articles-057",
+      "type": "statements",
+      "concept": "article-164-state-ministers",
+      "source": "ai",
+      "question": "With reference to the Council of Ministers in a State under Article 164, consider the following statements:\n1. Its size cannot exceed 15% of the total membership of the Legislative Assembly.\n2. The number of Ministers, including the Chief Minister, cannot be less than 12.\n3. It is collectively responsible to the Legislative Assembly.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 164: Ministers hold office during the pleasure of the Governor, but collective responsibility is to the Assembly. The minimum of 12 helps small States; there is no such minimum for the Union in Article 75. The Article also requires a Minister for tribal welfare in Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha. Bihar was dropped by the 94th Amendment."
+    },
+    {
+      "id": "constitution-articles-058",
+      "type": "statements",
+      "concept": "article-169-legislative-councils",
+      "source": "ai",
+      "question": "With reference to the creation or abolition of a State Legislative Council under Article 169, consider the following statements:\n1. The State Assembly itself can create or abolish the Council by passing a resolution.\n2. The Assembly resolution needs a majority of its total membership and two-thirds of the members present and voting.\n3. The law made for this purpose is not treated as a constitutional amendment under Article 368.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Article 169: The Assembly only passes the resolution by special majority; Parliament then makes the law by simple majority. Parliament may do so but is not bound to. Similarly, laws under Articles 2 and 3 are not treated as amendments under Article 368 because of Article 4."
+    },
+    {
+      "id": "constitution-articles-059",
+      "type": "direct",
+      "concept": "article-170-assembly-strength",
+      "source": "ai",
+      "question": "After the 107th Amendment (2026), Article 170 says that a State Legislative Assembly shall ordinarily consist of:",
+      "options": [
+        "not more than 500 and not less than 60 members",
+        "not more than 650 and not less than 60 members",
+        "not more than 650 and not less than 40 members",
+        "not more than 550 and not less than 60 members"
+      ],
+      "answer": "B",
+      "explanation": "Article 170: The upper limit rose from 500 to 650, while the minimum stays at 60. Some smaller States, such as Goa, Sikkim and Mizoram, have fewer than 60 under special provisions. Most books printed before December 2026 will still say 500."
+    },
+    {
+      "id": "constitution-articles-060",
+      "type": "statements",
+      "concept": "article-174-sessions-of-state-legislature",
+      "source": "ai",
+      "question": "With reference to Article 174, consider the following statements:\n1. The Governor summons and prorogues the Houses of the State Legislature.\n2. The Governor may dissolve the Legislative Assembly as well as the Legislative Council.\n3. The gap between two sessions cannot exceed six months.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Only the Assembly can be dissolved. The Legislative Council, like the Rajya Sabha, is a permanent House, with one-third of its members retiring every second year (Article 172). Article 174 mirrors Article 85. On summoning, the Governor ordinarily acts on the advice of the Council of Ministers."
+    },
+    {
+      "id": "constitution-articles-061",
+      "type": "statements",
+      "concept": "article-200-governors-assent",
+      "source": "ai",
+      "question": "In its November 2025 advisory opinion, the Supreme Court considered the Governor's role under Article 200. Which of the following statements are in line with that opinion?\n1. The Governor may assent, reserve the Bill for the President, or withhold assent and return it to the Legislature with comments.\n2. If the Governor does not act within three months, the Bill is deemed to have received assent.\n3. Courts may issue a limited direction to act where there is prolonged and unexplained inaction.\nSelect the correct answer using the code given below:",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Article 200: The Court said that the Constitution fixes no time limit, that courts cannot impose one across the board, and that there is no 'deemed assent'. But a Governor cannot simply sit on a Bill or withhold it without returning it. A Money Bill cannot be returned for reconsideration."
+    },
+    {
+      "id": "constitution-articles-062",
+      "type": "statements",
+      "concept": "article-201-bills-reserved-for-president",
+      "source": "ai",
+      "question": "With reference to Bills reserved for the President under Article 201, consider the following statements:\n1. The President must give assent if the State Legislature passes the Bill again after reconsideration.\n2. When a Bill is returned, the State Legislature has to reconsider it within six months.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "B",
+      "explanation": "Article 201: Unlike the Governor under the first proviso to Article 200, the President is not bound to assent even after the State Legislature passes the Bill again. The six-month limit is for the Legislature's reconsideration, not for the President's decision. This difference between Articles 200 and 201 is often tested."
+    },
+    {
+      "id": "constitution-articles-063",
+      "type": "assertion",
+      "concept": "article-213-ordinance-governor",
+      "source": "ai",
+      "question": "Consider the following statements about Article 213:\nStatement-I: In some cases a Governor cannot promulgate an Ordinance without instructions from the President.\nStatement-II: A Governor can promulgate an Ordinance only when the President has declared an Emergency in the State.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Statement-I is correct: instructions are needed where a similar Bill would have required the President's previous sanction, reservation or assent. Statement-II is wrong because Article 213 needs only that the Legislature is not in session and that immediate action is necessary. Article 123 has no such requirement of instructions."
+    },
+    {
+      "id": "constitution-articles-064",
+      "type": "statements",
+      "concept": "article-217-high-court-judges",
+      "source": "ai",
+      "question": "With reference to High Court judges under Article 217, consider the following statements:\n1. They hold office until the age of 62 years.\n2. A distinguished jurist can be appointed directly as a High Court judge on that ground.\n3. They are removed in the same manner as a Supreme Court judge.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Article 217: The 'distinguished jurist' route exists only for the Supreme Court under Article 124(3). A High Court judge needs ten years in judicial office or ten years as a High Court advocate. In news: Justice Yashwant Varma of the Allahabad High Court resigned in 2026 while removal proceedings were under way."
+    },
+    {
+      "id": "constitution-articles-065",
+      "type": "direct",
+      "concept": "article-224a-ad-hoc-high-court-judges",
+      "source": "ai",
+      "question": "In 2026 the Supreme Court Collegium cleared retired judges to sit as ad hoc judges of the Allahabad High Court to help reduce pending cases. Which Article allows this?",
+      "options": [
+        "Article 224A",
+        "Article 224",
+        "Article 127",
+        "Article 128"
+      ],
+      "answer": "A",
+      "explanation": "Article 224A lets retired judges sit in a High Court with their own consent. Article 224 is about additional and acting High Court judges. Article 127 covers ad hoc judges of the Supreme Court, and Article 128 covers retired judges sitting in the Supreme Court."
+    },
+    {
+      "id": "constitution-articles-066",
+      "type": "statements",
+      "concept": "article-226-high-court-writs",
+      "source": "ai",
+      "question": "With reference to the writ jurisdiction of High Courts under Article 226, consider the following statements:\n1. It can be used to enforce Fundamental Rights and also for any other purpose.\n2. A High Court can issue a writ to an authority outside its territory if the cause of action arises, even in part, within its territory.\n3. The remedy under Article 226 is not itself a Fundamental Right.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 226 is a constitutional right but not a Fundamental Right, since it is outside Part III. In subject matter it is wider than Article 32, because it also covers other legal rights. The cause of action rule is in clause (2). High Courts may refuse relief if there is an adequate alternative remedy."
+    },
+    {
+      "id": "constitution-articles-067",
+      "type": "statements",
+      "concept": "article-233-district-judges",
+      "source": "ai",
+      "question": "With reference to the appointment of district judges under Article 233, consider the following statements:\n1. They are appointed by the Governor in consultation with the High Court.\n2. A person not already in the service of the Union or the State needs at least seven years as an advocate or pleader and a recommendation by the High Court.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "Both follow the text of Article 233. In Rejanish K. V. (October 2025) a Constitution Bench held that serving judicial officers can also compete for direct recruitment as district judges if they have seven years of combined experience as advocate and judicial officer."
+    },
+    {
+      "id": "constitution-articles-068",
+      "type": "how-many",
+      "concept": "article-239aa-delhi-special-provisions",
+      "source": "ai",
+      "question": "Which of the following State List subjects are kept outside the law-making power of the Delhi Legislative Assembly by Article 239AA?\n1. Public order\n2. Police\n3. Land\nHow many of the above apply?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "C",
+      "explanation": "All three (Entries 1, 2 and 18 of the State List) are excluded. The 69th Amendment (1991) inserted Article 239AA. In 2023 a Constitution Bench gave Delhi control over 'services' other than those linked to these three subjects. Parliament then passed a 2023 law setting up the National Capital Civil Service Authority."
+    },
+    {
+      "id": "constitution-articles-069",
+      "type": "direct",
+      "concept": "article-240-regulations-for-uts",
+      "source": "ai",
+      "question": "For which one of the following Union territories does Article 240 NOT name a power of the President to make regulations?",
+      "options": [
+        "Chandigarh",
+        "Andaman and Nicobar Islands",
+        "Lakshadweep",
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "answer": "A",
+      "explanation": "Article 240 names Andaman and Nicobar Islands, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, and Puducherry (only when its legislature is dissolved or suspended). Chandigarh is not in the list. A regulation under Article 240 has the same force as an Act of Parliament and can even repeal one."
+    },
+    {
+      "id": "constitution-articles-070",
+      "type": "statements",
+      "concept": "article-243d-panchayat-reservation",
+      "source": "ai",
+      "question": "With reference to reservation in Panchayats under Article 243D, consider the following statements:\n1. Seats for Scheduled Castes and Scheduled Tribes are reserved in proportion to their population in the Panchayat area.\n2. The Constitution fixes 50% reservation for women in Panchayats.\n3. Reservation for backward classes is left to the State Legislature.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 243D: The Constitution guarantees women not less than one-third of the seats and of the offices of chairpersons. Several States have raised it to 50% through their own laws. This reservation for women in Panchayats has worked since the 73rd Amendment, well before the reservation in Lok Sabha and Assemblies under Article 334A."
+    },
+    {
+      "id": "constitution-articles-071",
+      "type": "statements",
+      "concept": "article-243k-state-election-commission",
+      "source": "ai",
+      "question": "With reference to the State Election Commissioner under Article 243K, consider the following statements:\n1. The State Election Commissioner is appointed by the Governor.\n2. The State Election Commissioner can be removed only in the manner and on the grounds applicable to a High Court judge.\n3. The State Election Commission conducts elections to the State Legislative Assembly.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Article 243K: The State Election Commission conducts elections to Panchayats and, under Article 243ZA, to Municipalities. Elections to the Legislative Assembly are held by the Election Commission of India under Article 324. The two are separate constitutional bodies."
+    },
+    {
+      "id": "constitution-articles-072",
+      "type": "statements",
+      "concept": "article-244-scheduled-and-tribal-areas",
+      "source": "ai",
+      "question": "With reference to Article 244, consider the following statements:\n1. The Fifth Schedule deals with Scheduled Areas and Scheduled Tribes in States other than Assam, Meghalaya, Tripura and Mizoram.\n2. The Sixth Schedule applies to tribal areas in Assam, Manipur, Tripura and Mizoram.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "A",
+      "explanation": "Article 244: The Sixth Schedule covers Assam, Meghalaya, Tripura and Mizoram (AMTM). Manipur is the usual trap. The Sixth Schedule provides Autonomous District Councils, while the Fifth provides Tribes Advisory Councils. In news: Ladakh groups have been demanding Sixth Schedule protection."
+    },
+    {
+      "id": "constitution-articles-073",
+      "type": "pairs",
+      "concept": "article-246-seventh-schedule-lists",
+      "source": "ai",
+      "question": "Consider the following pairs of a subject and its List in the Seventh Schedule, read with Article 246:\n1. Police : State List\n2. Forests : Concurrent List\n3. Education : State List\n4. Census : Union List\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "answer": "C",
+      "explanation": "Article 246: The 42nd Amendment moved five subjects from the State List to the Concurrent List: education, forests, weights and measures, protection of wild animals and birds, and administration of justice (other than the Supreme Court and High Courts). So education is now concurrent. Census is a Union subject."
+    },
+    {
+      "id": "constitution-articles-074",
+      "type": "assertion",
+      "concept": "article-246a-gst-power",
+      "source": "ai",
+      "question": "Consider the following statements about Article 246A:\nStatement-I: Both Parliament and State Legislatures can make laws on goods and services tax.\nStatement-II: Article 246A gives State Legislatures the power to levy GST on supplies made in the course of inter-State trade.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Article 246A, added by the 101st Amendment (2016), gives simultaneous power to Parliament and the States over GST. But for supplies in inter-State trade or commerce, Parliament alone can make laws, so Statement-II is wrong. Article 269A then provides how the tax on inter-State supplies is shared."
+    },
+    {
+      "id": "constitution-articles-075",
+      "type": "direct",
+      "concept": "article-248-residuary-powers",
+      "source": "ai",
+      "question": "A new subject that is in neither the State List nor the Concurrent List needs a law, including a tax on it. Under Article 248, who can make this law?",
+      "options": [
+        "The State Legislatures alone",
+        "Parliament alone",
+        "Both Parliament and the State Legislatures",
+        "Parliament, but only after a Rajya Sabha resolution"
+      ],
+      "answer": "B",
+      "explanation": "Article 248 gives residuary power, including the power to impose a tax not mentioned in those Lists, to Parliament exclusively. This follows the Canadian model; in the USA and Australia residuary powers lie with the States. The Rajya Sabha resolution belongs to Article 249, which is about the State List."
+    },
+    {
+      "id": "constitution-articles-076",
+      "type": "statements",
+      "concept": "article-249-rajya-sabha-national-interest",
+      "source": "ai",
+      "question": "With reference to Article 249, consider the following statements:\n1. It allows Parliament to make laws on a State List subject after the Rajya Sabha passes a resolution.\n2. The resolution needs a majority of the total membership of the Rajya Sabha.\n3. The resolution remains in force for up to one year at a time.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "3 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "C",
+      "explanation": "Article 249: The resolution must be supported by not less than two-thirds of the members present and voting. It can be renewed for one year at a time. Laws made under it cease to have effect six months after the resolution ends. The Rajya Sabha has another special power under Article 312, with the same majority."
+    },
+    {
+      "id": "constitution-articles-077",
+      "type": "assertion",
+      "concept": "article-253-international-agreements",
+      "source": "ai",
+      "question": "Consider the following statements about Article 253:\nStatement-I: Parliament can make a law on a State List subject to implement an international treaty.\nStatement-II: Article 253 requires the consent of at least half of the States before such a law is made.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "C",
+      "explanation": "Article 253 lets Parliament legislate for the whole or any part of India to implement treaties, agreements, conventions and decisions of international conferences, without the consent of States. So Statement-II is wrong. The Environment (Protection) Act, 1986 was linked to the Stockholm Conference of 1972 in this way."
+    },
+    {
+      "id": "constitution-articles-078",
+      "type": "statements",
+      "concept": "article-254-repugnancy",
+      "source": "ai",
+      "question": "A State law and a central law on the same Concurrent List subject conflict. With reference to Article 254, consider the following statements:\n1. As a general rule the central law prevails, even if it was passed after the State law.\n2. The State law can prevail in that State if it was reserved for the President and received assent.\n3. Once the State law has the President's assent, Parliament can no longer override it.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answer": "C",
+      "explanation": "The proviso to Article 254(2) lets Parliament later add to, amend, vary or repeal even a State law that received the President's assent. The State law is void only to the extent of the repugnancy, not as a whole."
+    },
+    {
+      "id": "constitution-articles-079",
+      "type": "statements",
+      "concept": "article-262-river-water-disputes",
+      "source": "ai",
+      "question": "With reference to Article 262, consider the following statements:\n1. Parliament may by law provide for adjudication of disputes over the waters of inter-State rivers.\n2. Parliament may by law bar the jurisdiction of even the Supreme Court in such disputes.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "Article 262: Both powers are in the text. Parliament used them to pass the Inter-State River Water Disputes Act, 1956 (tribunals) and the River Boards Act, 1956. Even so, the Supreme Court has heard appeals from tribunal awards under Article 136, as in the Cauvery case (2018)."
+    },
+    {
+      "id": "constitution-articles-080",
+      "type": "direct",
+      "concept": "article-263-inter-state-council",
+      "source": "ai",
+      "question": "Which body did the President set up in 1990 under Article 263, following the Sarkaria Commission's recommendation, to improve coordination between the Centre and the States?",
+      "options": [
+        "National Development Council",
+        "Zonal Councils",
+        "NITI Aayog",
+        "Inter-State Council"
+      ],
+      "answer": "D",
+      "explanation": "Article 263: The Inter-State Council is a constitutional body created by presidential order and chaired by the Prime Minister. Zonal Councils are statutory, under the States Reorganisation Act, 1956. The National Development Council and NITI Aayog were created by executive resolution."
+    },
+    {
+      "id": "constitution-articles-081",
+      "type": "statements",
+      "concept": "article-279a-gst-council",
+      "source": "ai",
+      "question": "With reference to the GST Council under Article 279A, consider the following statements:\n1. The Union Finance Minister is its Chairperson.\n2. Its decisions need at least three-fourths of the weighted votes of the members present and voting.\n3. The Centre's vote has a weight of one-half of the total votes cast.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 279A: The Centre's vote has a weight of one-third and all the States together have two-thirds. So the Centre can block a decision, but it cannot pass one alone. In Mohit Minerals (2022) the Supreme Court held that the Council's recommendations have persuasive value and do not bind Parliament and the States."
+    },
+    {
+      "id": "constitution-articles-082",
+      "type": "statements",
+      "concept": "article-280-finance-commission",
+      "source": "ai",
+      "question": "With reference to the Finance Commission under Article 280, consider the following statements:\n1. It consists of a Chairman and four other members appointed by the President.\n2. Its recommendations are binding on the Union Government.\n3. It also recommends measures to supplement the resources of Panchayats and Municipalities.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 280: The recommendations are advisory; under Article 281 they are laid before Parliament with an explanatory memorandum on the action taken. In news: the 16th Finance Commission, covering 2026-31, kept the States' share of the divisible pool of taxes at 41%."
+    },
+    {
+      "id": "constitution-articles-083",
+      "type": "statements",
+      "concept": "article-293-state-borrowing",
+      "source": "ai",
+      "question": "With reference to borrowing by States under Article 293, consider the following statements:\n1. A State can borrow directly from foreign lenders on the security of its Consolidated Fund.\n2. A State needs the consent of the Government of India to raise a loan if it still owes any part of an earlier loan from the Centre.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "B",
+      "explanation": "Article 293(1) limits State borrowing to 'within the territory of India'. Clause (3) requires the Centre's consent while any central loan or centrally guaranteed loan is outstanding, and clause (4) allows conditions. In news: Kerala's challenge to borrowing limits was referred to a Constitution Bench in 2024."
+    },
+    {
+      "id": "constitution-articles-084",
+      "type": "statements",
+      "concept": "article-300a-right-to-property",
+      "source": "ai",
+      "question": "With reference to the right to property under Article 300A, consider the following statements:\n1. It is a Fundamental Right.\n2. A person can be deprived of property only by authority of law.\n3. It was inserted by the 44th Constitutional Amendment.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "2 only",
+        "3 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "The 44th Amendment (1978) removed Articles 19(1)(f) and 31 and placed property in Article 300A as a constitutional right. A mere executive order is not enough to take property; there must be a law. In 2024 (Bimal Kumar Shah) the Supreme Court listed seven procedural rights, such as notice, hearing and fair compensation."
+    },
+    {
+      "id": "constitution-articles-085",
+      "type": "how-many",
+      "concept": "article-311-civil-servants-safeguards",
+      "source": "ai",
+      "question": "Under Article 311, in which of the following situations can a civil servant be dismissed without the usual inquiry?\n1. Conduct that has led to conviction on a criminal charge\n2. The authority records in writing that an inquiry is not reasonably practicable\n3. The President or Governor is satisfied that an inquiry is not expedient in the interest of the security of the State\nHow many of the above apply?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "C",
+      "explanation": "All three are exceptions in the second proviso to Article 311(2). Normally there must be an inquiry with charges and a reasonable hearing, and dismissal cannot be ordered by an authority subordinate to the appointing one. These safeguards do not cover members of the defence services. Article 310 contains the 'pleasure' doctrine."
+    },
+    {
+      "id": "constitution-articles-086",
+      "type": "order",
+      "concept": "article-312-all-india-services",
+      "source": "ai",
+      "question": "Arrange the following steps for creating a new All India Service under Article 312 in the correct order:\n1. Parliament makes a law creating the service\n2. Recruitment and conditions of service are regulated under that law\n3. The Rajya Sabha passes a resolution, supported by two-thirds of the members present and voting, that it is in the national interest\nSelect the correct order using the code given below:",
+      "options": [
+        "1-3-2",
+        "2-1-3",
+        "3-1-2",
+        "3-2-1"
+      ],
+      "answer": "C",
+      "explanation": "The process must start in the Rajya Sabha because it represents the States. The IAS and IPS were deemed to be created under this Article, and the Indian Forest Service was added in 1966. Article 312 also allows an all-India judicial service, but not for posts below district judge."
+    },
+    {
+      "id": "constitution-articles-087",
+      "type": "statements",
+      "concept": "article-324-election-commission",
+      "source": "ai",
+      "question": "With reference to the Election Commission of India under Article 324, consider the following statements:\n1. The Chief Election Commissioner can be removed only in the manner and on the grounds applicable to a Supreme Court judge.\n2. Another Election Commissioner can be removed only on the recommendation of the Chief Election Commissioner.\n3. The number of Election Commissioners other than the Chief Election Commissioner is fixed by the President.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 324: The Constitution does not fix the number; since 1993 there have been two Election Commissioners besides the Chief. In news: in May 2026 the Supreme Court upheld the Commission's power to conduct the Special Intensive Revision of electoral rolls, and the challenge to the 2023 law on appointing Commissioners is still pending before a Constitution Bench."
+    },
+    {
+      "id": "constitution-articles-088",
+      "type": "statements",
+      "concept": "article-326-adult-suffrage",
+      "source": "ai",
+      "question": "With reference to Article 326, consider the following statements:\n1. Elections to the Lok Sabha and State Legislative Assemblies are on the basis of adult suffrage.\n2. The voting age was lowered from 21 to 18 years by the 61st Constitutional Amendment.\n3. Only citizens of India can be registered as voters.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Only citizens of India who are at least 18 and not otherwise disqualified can be registered. Grounds for disqualification include non-residence, unsoundness of mind, crime, and corrupt or illegal practice. The 61st Amendment came in 1988. Citizenship under Article 326 was central to the debate on the Special Intensive Revision of rolls."
+    },
+    {
+      "id": "constitution-articles-089",
+      "type": "statements",
+      "concept": "article-329-bar-on-courts-in-elections",
+      "source": "ai",
+      "question": "With reference to Article 329, consider the following statements:\n1. The validity of a delimitation law cannot be called in question in any court.\n2. An election to Parliament can be challenged only through an election petition.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "C",
+      "explanation": "Article 329: Both bars are in the text. Election petitions for Parliament and State Legislatures go to the High Court under the Representation of the People Act, 1951. In Kishorchandra Rathod (2024) the Supreme Court said the bar does not stop courts from examining a delimitation order that is manifestly arbitrary. This matters for the coming delimitation."
+    },
+    {
+      "id": "constitution-articles-090",
+      "type": "statements",
+      "concept": "article-334a-womens-reservation",
+      "source": "ai",
+      "question": "With reference to Article 334A, as substituted by the 107th Amendment (2026), consider the following statements:\n1. Reservation of seats for women takes effect after the first delimitation undertaken after the amendment commences.\n2. It does not provide for reservation in the Rajya Sabha.\n3. That delimitation is to increase the seats of each State and Union territory by 50%.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "D",
+      "explanation": "Article 334A: The reservation covers the Lok Sabha, State Assemblies and the Assemblies of Delhi, Puducherry and Jammu and Kashmir, but not the Rajya Sabha or Legislative Councils. It lasts 15 years from the commencement of the 106th Amendment, unless Parliament extends it, and reserved seats rotate."
+    },
+    {
+      "id": "constitution-articles-091",
+      "type": "direct",
+      "concept": "article-338b-backward-classes-commission",
+      "source": "ai",
+      "question": "Which amendment gave the National Commission for Backward Classes constitutional status by inserting Article 338B?",
+      "options": [
+        "102nd Constitutional Amendment",
+        "89th Constitutional Amendment",
+        "105th Constitutional Amendment",
+        "103rd Constitutional Amendment"
+      ],
+      "answer": "A",
+      "explanation": "Article 338B: The 102nd Amendment (2018) inserted Articles 338B and 342A. The 103rd (2019) brought reservation for economically weaker sections, the 105th (2021) restored the States' power to keep their own lists, and the 89th (2003) split the SC and ST commissions into Articles 338 and 338A."
+    },
+    {
+      "id": "constitution-articles-092",
+      "type": "statements",
+      "concept": "article-341-scheduled-castes-list",
+      "source": "ai",
+      "question": "With reference to the list of Scheduled Castes under Article 341, consider the following statements:\n1. The President specifies Scheduled Castes for a State after consulting the Governor.\n2. Once notified, the list can be changed by a State Legislature.\n3. In 2026 the Supreme Court held that a person who converts to Christianity ceases to have Scheduled Caste status.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Article 341: After the first notification only Parliament can include or exclude a caste, by law. In March 2026 the Supreme Court relied on Clause 3 of the 1950 Order, which limits the status to Hindus, Sikhs and Buddhists. Separately, Davinder Singh (2024) allowed States to sub-classify Scheduled Castes for reservation."
+    },
+    {
+      "id": "constitution-articles-093",
+      "type": "assertion",
+      "concept": "article-342a-obc-lists",
+      "source": "ai",
+      "question": "Consider the following statements about Article 342A:\nStatement-I: A State can prepare and maintain its own list of socially and educationally backward classes, which may differ from the Central List.\nStatement-II: The 105th Constitutional Amendment (2021) added clause (3) to Article 342A.\nWhich one of the following is correct?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is not correct",
+        "Statement-I is not correct but Statement-II is correct"
+      ],
+      "answer": "A",
+      "explanation": "Article 342A: In the Maratha reservation case (2021) the Supreme Court read the 102nd Amendment as leaving States without the power to identify backward classes. Parliament responded with the 105th Amendment, which added clause (3) and restored that power. The Central List is still changed only by Parliament."
+    },
+    {
+      "id": "constitution-articles-094",
+      "type": "order",
+      "concept": "article-352-national-emergency",
+      "source": "ai",
+      "question": "Arrange the following steps for a National Emergency under Article 352 in the correct order:\n1. Both Houses approve the Proclamation by special majority within one month\n2. The Union Cabinet communicates its decision to the President in writing\n3. The Emergency is renewed for a further six months\n4. The President issues the Proclamation\nSelect the correct order using the code given below:",
+      "options": [
+        "2-1-4-3",
+        "2-3-1-4",
+        "2-4-1-3",
+        "2-4-3-1"
+      ],
+      "answer": "C",
+      "explanation": "Article 352: The 44th Amendment added the written Cabinet decision, cut the approval period from two months to one, required a special majority and introduced renewal every six months. It also replaced 'internal disturbance' with 'armed rebellion' as a ground. The other two grounds are war and external aggression."
+    },
+    {
+      "id": "constitution-articles-095",
+      "type": "statements",
+      "concept": "article-356-presidents-rule",
+      "source": "ai",
+      "question": "With reference to President's Rule under Article 356, consider the following statements:\n1. The Proclamation must be approved by both Houses within two months.\n2. The President can act only on a report from the Governor.\n3. The President cannot assume the powers of the High Court of that State.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Article 356: The words are 'on receipt of a report from the Governor or otherwise', so a report is not essential. Approval needs only a simple majority, and S. R. Bommai (1994) made the Proclamation open to judicial review. In news: President's Rule in Manipur, imposed in February 2025, was revoked on 4 February 2026."
+    },
+    {
+      "id": "constitution-articles-096",
+      "type": "statements",
+      "concept": "article-360-financial-emergency",
+      "source": "ai",
+      "question": "With reference to a Financial Emergency under Article 360, consider the following statements:\n1. It has been proclaimed once in India, in 1991.\n2. Salaries of judges of the Supreme Court and High Courts can be reduced while it is in force.\n3. Once approved by Parliament, it continues until revoked, without repeated approval.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Article 360: A Financial Emergency has never been declared, not even during the 1991 balance of payments crisis. Approval by both Houses is needed within two months by simple majority. After that, unlike Articles 352 and 356, there is no six-monthly renewal and no maximum period."
+    },
+    {
+      "id": "constitution-articles-097",
+      "type": "statements",
+      "concept": "article-361-immunity-of-president-and-governor",
+      "source": "ai",
+      "question": "With reference to the protection given to the President and Governors by Article 361, consider the following statements:\n1. No criminal proceedings can be started or continued against them in any court during their term of office.\n2. Civil proceedings for personal acts can be started during their term after two months' written notice.\n3. The protection stops courts from examining the validity of the Governor's official action.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "The immunity is personal to the office-holder. The action itself can still be reviewed, for example through a case against the government (Rameshwar Prasad, 2006). In its November 2025 opinion the Supreme Court repeated that Article 361 cannot be used to defeat the limited review of prolonged inaction on Bills."
+    },
+    {
+      "id": "constitution-articles-098",
+      "type": "order",
+      "concept": "article-368-amendment-procedure",
+      "source": "ai",
+      "question": "The 107th Amendment (2026) changed the representation of States in Parliament. Arrange the following steps under Article 368 in the correct order:\n1. Legislatures of at least half of the States ratify the Bill\n2. Each House passes the Bill by special majority\n3. The President gives assent\n4. The Bill is introduced in either House of Parliament\nSelect the correct order using the code given below:",
+      "options": [
+        "1-2-4-3",
+        "3-2-1-4",
+        "4-1-2-3",
+        "4-2-1-3"
+      ],
+      "answer": "D",
+      "explanation": "Ratification must come before the Bill goes to the President, who is bound to give assent (24th Amendment). A State Legislature ratifies by simple majority, and the Constitution sets no time limit for it. Changes to Articles 54 and 55, the Seventh Schedule Lists and Article 368 itself also need ratification."
+    },
+    {
+      "id": "constitution-articles-099",
+      "type": "statements",
+      "concept": "article-370-jammu-and-kashmir",
+      "source": "ai",
+      "question": "With reference to Article 370, consider the following statements:\n1. In December 2023 the Supreme Court struck down the 2019 presidential order that made it inoperative.\n2. The Supreme Court held that Article 370 was a permanent provision.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "answer": "D",
+      "explanation": "A five-judge bench upheld the 2019 order. It unanimously held that Article 370 was a temporary provision and that Jammu and Kashmir kept no internal sovereignty after accession. The Article sits in Part XXI, on temporary, transitional and special provisions. The Court also asked for statehood to be restored as early as possible."
+    },
+    {
+      "id": "constitution-articles-100",
+      "type": "pairs",
+      "concept": "article-371-special-provisions-for-states",
+      "source": "ai",
+      "question": "Consider the following pairs of special provisions and States:\n1. Article 371 : Maharashtra and Gujarat\n2. Article 371A : Nagaland\n3. Article 371F : Goa\n4. Article 371J : Karnataka\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "answer": "C",
+      "explanation": "Article 371F is for Sikkim; Goa is covered by Article 371-I. Article 371J, for the Hyderabad-Karnataka region, was added by the 98th Amendment. In news: in 2026 the Centre and Ladakh groups discussed safeguards for Ladakh on the lines of Article 371."
+    }
+  ]
+}

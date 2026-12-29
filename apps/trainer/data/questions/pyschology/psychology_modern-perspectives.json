@@ -1,0 +1,262 @@
+{
+  "subject": "psychology",
+  "topic": "modern-perspectives",
+  "title": "Modern Perspectives in Psychology",
+  "questions": [
+    {
+      "id": "modern-perspectives-001",
+      "type": "direct",
+      "concept": "school-vs-perspective",
+      "source": "ai",
+      "question": "How do modern 'perspectives' differ from the old 'schools' of psychology?",
+      "options": [
+        "There is no difference",
+        "Perspectives reject experiments",
+        "Perspectives coexist and complement each other; schools were rivals",
+        "Schools used many methods; perspectives use one"
+      ],
+      "answer": "C",
+      "explanation": "Like backend, frontend and network engineers each seeing one layer of the same crash."
+    },
+    {
+      "id": "modern-perspectives-002",
+      "type": "direct",
+      "concept": "information-processing",
+      "source": "ai",
+      "question": "The cognitive perspective's information-processing model compares the mind to:",
+      "options": [
+        "A black box that should not be opened",
+        "An iceberg",
+        "A stream",
+        "A computer – input, process, store, output"
+      ],
+      "answer": "D",
+      "explanation": "Request → process → DB → response."
+    },
+    {
+      "id": "modern-perspectives-003",
+      "type": "direct",
+      "concept": "miller",
+      "source": "ai",
+      "question": "George Miller (1956) showed that short-term memory holds about:",
+      "options": [
+        "Unlimited items",
+        "7 ± 2 items",
+        "20 items",
+        "1–2 items"
+      ],
+      "answer": "B",
+      "explanation": "Later research (Cowan, 2001) suggests nearer 4 ± 1 chunks."
+    },
+    {
+      "id": "modern-perspectives-004",
+      "type": "direct",
+      "concept": "neisser",
+      "source": "ai",
+      "question": "Who named the field with the book 'Cognitive Psychology' (1967)?",
+      "options": [
+        "Aaron Beck",
+        "Noam Chomsky",
+        "Ulric Neisser",
+        "George Miller"
+      ],
+      "answer": "C",
+      "explanation": "Chomsky (1959) attacked behaviourism; Miller measured memory limits; Beck built cognitive therapy."
+    },
+    {
+      "id": "modern-perspectives-005",
+      "type": "direct",
+      "concept": "computer-weakness",
+      "source": "ai",
+      "question": "Which is a valid weakness of the computer analogy of the mind?",
+      "options": [
+        "It ignores memory",
+        "Computers have no emotions, fatigue or fear",
+        "Computers cannot store information",
+        "It relies on introspection"
+      ],
+      "answer": "B",
+      "explanation": "Chomsky's 'new sentences' point is a criticism of behaviourism, not of the computer analogy."
+    },
+    {
+      "id": "modern-perspectives-006",
+      "type": "direct",
+      "concept": "third-force",
+      "source": "ai",
+      "question": "Humanistic psychology is called the 'third force' because:",
+      "options": [
+        "It focuses on three needs",
+        "It has three founders",
+        "It came after, and rejected, psychoanalysis (first) and behaviourism (second)",
+        "It was the third school founded by Freud"
+      ],
+      "answer": "C",
+      "explanation": "Psychoanalysis = too pessimistic; behaviourism = too mechanical."
+    },
+    {
+      "id": "modern-perspectives-007",
+      "type": "direct",
+      "concept": "rogers-gap",
+      "source": "ai",
+      "question": "According to Carl Rogers, psychological distress arises mainly from:",
+      "options": [
+        "Low serotonin",
+        "Lack of reinforcement",
+        "Unconscious sexual conflict",
+        "A gap between the real self and the ideal self"
+      ],
+      "answer": "D",
+      "explanation": "Fix: unconditional positive regard, empathy, genuineness."
+    },
+    {
+      "id": "modern-perspectives-008",
+      "type": "direct",
+      "concept": "maslow",
+      "source": "ai",
+      "question": "In Maslow's hierarchy, which need is at the top?",
+      "options": [
+        "Belonging",
+        "Self-actualisation",
+        "Safety",
+        "Esteem"
+      ],
+      "answer": "B",
+      "explanation": "Physiological → safety → belonging → esteem → self-actualisation (1943)."
+    },
+    {
+      "id": "modern-perspectives-009",
+      "type": "direct",
+      "concept": "hm",
+      "source": "ai",
+      "question": "What did patient H.M. prove?",
+      "options": [
+        "The amygdala controls fear",
+        "Language has two centres",
+        "Memory has separate systems – short-term worked but new long-term memories could not form",
+        "Neurons that fire together wire together"
+      ],
+      "answer": "C",
+      "explanation": "Hippocampus removed: RAM works, DB writes fail."
+    },
+    {
+      "id": "modern-perspectives-010",
+      "type": "direct",
+      "concept": "double-dissociation",
+      "source": "ai",
+      "question": "Broca's patients cannot speak fluently but understand; Wernicke's patients speak fluently but cannot understand. This is an example of:",
+      "options": [
+        "Neuroplasticity",
+        "Mismatch",
+        "Preparedness",
+        "Double dissociation"
+      ],
+      "answer": "D",
+      "explanation": "Production and comprehension use separate systems – cognitive neuropsychology (UPSC 2021)."
+    },
+    {
+      "id": "modern-perspectives-011",
+      "type": "direct",
+      "concept": "hebb",
+      "source": "ai",
+      "question": "'Neurons that fire together wire together' was proposed by:",
+      "options": [
+        "David Buss",
+        "Donald Hebb (1949)",
+        "Roger Sperry",
+        "Paul Broca"
+      ],
+      "answer": "B",
+      "explanation": "Basis of neuroplasticity."
+    },
+    {
+      "id": "modern-perspectives-012",
+      "type": "direct",
+      "concept": "how-vs-why",
+      "source": "ai",
+      "question": "Which pairing is correct?",
+      "options": [
+        "Evolution studies brain scans",
+        "Neuroscience explains WHY; evolution explains HOW",
+        "Both explain only WHY",
+        "Neuroscience explains HOW (mechanism); evolution explains WHY (function)"
+      ],
+      "answer": "D",
+      "explanation": "Amygdala + adrenaline = how; ancestors who feared fast survived = why. (UPSC 2018)"
+    },
+    {
+      "id": "modern-perspectives-013",
+      "type": "direct",
+      "concept": "mismatch",
+      "source": "ai",
+      "question": "Craving sugar in an age of fast-food delivery is an example of:",
+      "options": [
+        "Scaffolding",
+        "Double dissociation",
+        "Mismatch – an ancient adaptation misfiring in a modern environment",
+        "Preparedness"
+      ],
+      "answer": "C",
+      "explanation": "Same for the demo freeze: the lion alarm firing at a client panel."
+    },
+    {
+      "id": "modern-perspectives-014",
+      "type": "direct",
+      "concept": "just-so",
+      "source": "ai",
+      "question": "A major criticism of the evolutionary perspective is that its explanations can be:",
+      "options": [
+        "Too mathematical",
+        "Limited to animals",
+        "'Just-so stories' – easy to invent after the fact, hard to test",
+        "Based only on introspection"
+      ],
+      "answer": "C",
+      "explanation": "It may also be misused to justify inequality."
+    },
+    {
+      "id": "modern-perspectives-015",
+      "type": "direct",
+      "concept": "zpd",
+      "source": "ai",
+      "question": "Vygotsky's 'zone of proximal development' refers to tasks a learner:",
+      "options": [
+        "Can already do alone",
+        "Learns only through punishment",
+        "Can never learn",
+        "Cannot yet do alone but can do with guidance"
+      ],
+      "answer": "D",
+      "explanation": "A senior's pair programming = scaffolding, removed once you can do it alone."
+    },
+    {
+      "id": "modern-perspectives-016",
+      "type": "direct",
+      "concept": "weird",
+      "source": "ai",
+      "question": "Why is the sociocultural perspective important for India?",
+      "options": [
+        "Many findings come from WEIRD (Western) samples and may not apply to India's diverse, often collectivist culture",
+        "India has no culture-specific behaviour",
+        "It replaces biology entirely",
+        "It is based on introspection"
+      ],
+      "answer": "A",
+      "explanation": "Same freeze, different cause: family honour vs personal image. (UPSC 2021)"
+    },
+    {
+      "id": "modern-perspectives-017",
+      "type": "direct",
+      "concept": "eclectic",
+      "source": "ai",
+      "question": "The eclectic approach in psychology means:",
+      "options": [
+        "Systematically combining the perspectives that best fit the problem, based on evidence",
+        "Rejecting all perspectives",
+        "Mixing any ideas at random",
+        "Using only the newest perspective"
+      ],
+      "answer": "A",
+      "explanation": "Examples: CBT, cognitive neuroscience, the biopsychosocial model (Engel, 1977)."
+    }
+  ]
+}

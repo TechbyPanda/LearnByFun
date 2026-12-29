@@ -17,30 +17,54 @@ Run from the repo root: `npm run dev -w trainer`, then open http://localhost:300
 - Dashboard order: not attempted, ready again, done for now. A topic practised today is done until at least tomorrow.
 - Question order in a topic: new, then wrong, then right.
 
-## Paper format
-```json
+## Question format
+Copy this into any AI chat with your own prompt. Save the reply as `data/questions/<subject>/<topic>.json`.
+
+````text
+Reply with only one valid JSON object of type Paper.
+
+type Paper = {
+  subject: string;    // "polity"
+  topic: string;      // "fundamental-rights"
+  title: string;      // "Fundamental Rights"
+  questions: Question[];
+};
+
+type Question = {
+  id: string;         // topic + number, never repeated
+  type: "direct" | "statements" | "how-many" | "pairs" | "assertion" | "order";
+  concept: string;    // the one idea tested
+  source: string;     // "ai" or "pyq-2023"
+  question: string;   // \n for a new line
+  options: [string, string, string, string]; // no "A." in front
+  answer: "A" | "B" | "C" | "D";
+  explanation: string;
+};
+
+Example:
 {
-  "subject": "history",
-  "topic": "buddhism",
-  "title": "Buddhism",
+  "subject": "polity",
+  "topic": "fundamental-rights",
+  "title": "Fundamental Rights",
   "questions": [
     {
-      "id": "buddhism-001",
-      "type": "direct",
-      "concept": "buddhist-councils",
+      "id": "fundamental-rights-001",
+      "type": "statements",
+      "concept": "rights-of-non-citizens",
       "source": "ai",
-      "question": "Where was the First Buddhist Council held?",
-      "options": ["Vaishali", "Rajagriha", "Pataliputra", "Kashmir"],
-      "answer": "B",
-      "explanation": "It was held at Rajagriha, soon after the Buddha's death."
+      "question": "Consider the following statements:\n1. Article 14 protects both citizens and foreigners.\n2. Article 19 protects both citizens and foreigners.\nWhich of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      "answer": "A",
+      "explanation": "Article 14 applies to any person. The freedoms in Article 19 belong only to citizens."
     }
   ]
 }
-```
-- `id`: never change or reuse one. New questions take the next number.
+````
+
+## Format rules in the app
+- `lib/questions.ts` checks these rules. If a type or field changes there, change the format above too.
+- `id`: never change or reuse one, in any file. Saved progress depends on it. New questions take the next number.
 - Every question must be at real UPSC Prelims standard, so there is no level.
-- `type`: `direct`, `statements`, `how-many`, `pairs`, `assertion` or `order`.
-- `concept`: the one idea tested. Reuse a concept already in the file where one fits.
 - `concept` and `explanation` can be `null` for past papers that don't have them yet.
 - A question with `"answer": null` or fewer than 4 options stays in the file but is left out of practice.
 - A malformed file is skipped. The dashboard shows its error under "Question files to fix".
