@@ -1,0 +1,27 @@
+services:
+  trainer:
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:${TRAINER_PORT:-3006}:3006"
+    develop:
+      watch:
+        - action: sync
+          path: ./apps/trainer
+          target: /workspace/apps/trainer
+          ignore:
+            - package.json
+        - action: sync
+          path: ./packages
+          target: /workspace/packages
+          ignore:
+            - "*/package.json"
+        - action: rebuild
+          path: ./package.json
+        - action: rebuild
+          path: ./package-lock.json
+        - action: rebuild
+          path: ./apps/trainer/package.json
+        - action: rebuild
+          path: ./packages
+          include: "*/package.json"

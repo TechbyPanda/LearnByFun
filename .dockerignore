@@ -1,0 +1,12 @@
+.git
+.aws
+.agents
+.codex
+**/node_modules
+**/.next
+**/.turbo
+**/dist
+**/build
+**/.env*
+**/.npmrc
+**/*.pem
